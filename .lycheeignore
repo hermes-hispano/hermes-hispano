@@ -1,0 +1,3 @@
+# Webs que bloquean a los robots (responden 403 aunque el enlace funciona)
+^https?://(www\.)?x\.com/
+^https?://(www\.)?twitter\.com/
