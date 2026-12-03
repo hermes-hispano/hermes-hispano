@@ -1,3 +1,13 @@
+---
+titulo: "Cuánto cuesta una tarea sencilla con cuatro modelos"
+etiqueta: probado
+version_hermes: v0.23.5
+modelo: claude-sonnet-5-5, openai/gpt-6.1-sol, deepseek/deepseek-v4.1-flash, z-ai/glm-5.3-flash
+sistema: Linux (contenedor Docker, kernel 6.8, 4 núcleos, 7 GB de RAM)
+fecha: 2026-12-01
+autor: hermes-hispano
+---
+
 # Laboratorio 01-12-2026: cuánto cuesta una tarea sencilla con cuatro modelos
 
 Medimos el coste, el tiempo y el acierto de tres tareas cotidianas en Hermes con los cuatro modelos de nuestra selección (ver [cómo trabajamos](../COMO-TRABAJAMOS.md)). Resumen para leer sin tablas: [guía 04](../guias/04-cuanto-cuesta-cada-modelo.md).

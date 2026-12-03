@@ -40,14 +40,24 @@ for f in RAIZ.rglob("*"):
         if re.search(patron, texto):
             errores.append(f"{f.relative_to(RAIZ)}: parece contener {nombre}. Quítalo y revócalo cuanto antes.")
 
-for f in (RAIZ / "guias").glob("*.md"):
+# Campos obligatorios de la cabecera en cada carpeta de contenido (la web los usa).
+COMPLETA = ("titulo", "etiqueta", "version_hermes", "modelo", "sistema", "fecha")
+CARPETAS = {
+    "guias": COMPLETA, "laboratorio": COMPLETA, "casos": COMPLETA,
+    "articulos": ("titulo", "etiqueta", "fecha"), "informes": ("titulo", "etiqueta", "fecha"),
+    "noticias": ("titulo", "etiqueta", "version_hermes", "fecha", "fuente"),
+}
+for carpeta, campos in CARPETAS.items():
+  for f in (RAIZ / carpeta).glob("*.md") if (RAIZ / carpeta).exists() else []:
     if f.name == "README.md":
         continue
     c = cabecera(f.read_text(encoding="utf-8"))
     if c is None:
         errores.append(f"{f.relative_to(RAIZ)}: falta la cabecera (ver CONTRIBUTING.md).")
         continue
-    for campo in ("titulo", "etiqueta", "version_hermes", "modelo", "sistema", "fecha"):
+    if not re.match(r"^\d{4}-\d{2}-\d{2}$", c.get("fecha", "")):
+        errores.append(f"{f.relative_to(RAIZ)}: «fecha» debe ir como AAAA-MM-DD.")
+    for campo in campos:
         if not c.get(campo):
             errores.append(f"{f.relative_to(RAIZ)}: falta el campo «{campo}» en la cabecera.")
     if c.get("etiqueta") not in ("probado", "datos-publicos"):

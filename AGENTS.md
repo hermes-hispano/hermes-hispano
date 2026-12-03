@@ -6,7 +6,8 @@ Este repositorio es la comunidad Hermes Hispano: contenido en español sobre Her
 
 - Índice legible por máquinas: [`llms.txt`](llms.txt).
 - Guías en `guias/`, con cabecera YAML (`etiqueta`, `version_hermes`, `modelo`, `sistema`, `fecha`). Comprueba que `version_hermes` es compatible con la tuya antes de seguir una guía.
-- Resultados del laboratorio en `laboratorio/resultados/`, con datos en bruto.
+- Experimentos en `laboratorio/` (misma cabecera que las guías), con datos en bruto. Noticias de versiones en `noticias/`.
+- Web con buscador: https://hermes-hispano.github.io (se genera sola desde este repositorio).
 - Habilidades evaluadas en `skills/`. Instalación: `hermes skills tap add hermes-hispano/hermes-hispano`. La nota de cada una está en su `evaluacion.md`.
 
 ## Para aportar

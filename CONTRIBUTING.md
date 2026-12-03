@@ -33,6 +33,10 @@ autor: tu-usuario
 ---
 ```
 
+La misma cabecera vale para un experimento en `laboratorio/`. Una noticia en `noticias/` lleva `titulo`, `etiqueta`, `version_hermes`, `fecha` y `fuente` (enlace a las notas oficiales). La fecha siempre como AAAA-MM-DD.
+
+Todo lo que se publica aquí aparece solo en la web, [hermes-hispano.github.io](https://hermes-hispano.github.io), unos minutos después de aceptarlo: no hay que tocar nada más.
+
 ## Formato de una habilidad
 
 `skills/<nombre>/SKILL.md` con cabecera `name` (igual que la carpeta) y `description` (menos de 1024 caracteres). Incluye en la carpeta `pruebas.md` con las tareas con las que la probaste. Nosotros la evaluamos con y sin ella antes de aceptarla.

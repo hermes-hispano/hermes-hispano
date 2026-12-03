@@ -1,3 +1,13 @@
+---
+titulo: "Pruebas de las guías de inicio (01, 02 y 03)"
+etiqueta: probado
+version_hermes: v0.23.4
+modelo: claude-sonnet-5-5
+sistema: Linux (contenedor Docker, kernel 6.8, 4 núcleos, 7 GB de RAM)
+fecha: 2026-11-25
+autor: hermes-hispano
+---
+
 # Laboratorio 25-11-2026: pruebas de las guías de inicio (01, 02 y 03)
 
 Resultados en bruto de las pruebas citadas en las guías `guias/01-que-es-hermes.md`, `guias/02-instalar-hermes.md` y `guias/03-elegir-modelo.md`.
