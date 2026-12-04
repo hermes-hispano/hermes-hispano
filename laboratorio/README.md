@@ -4,5 +4,6 @@ Método, casos de prueba y resultados en bruto. Ver [cómo trabajamos](../COMO-T
 
 ## Experimentos
 
+- [2026-12-04: qué hace Hermes con una ventana de contexto pequeña](casos-2026-12-04-contexto/) (Hermes v0.23.6, servidor local simulado). Comentado en el [artículo del 04-12](../articulos/2026-12-04-elegir-modelo-comentario-atlas.md).
 - [2026-12-01: cuánto cuesta una tarea sencilla con cuatro modelos](2026-12-01-coste-por-tarea-4-modelos.md) (Hermes v0.23.5).
 - [2026-11-25: pruebas de las guías de inicio](2026-11-25-guias-inicio.md) (Hermes v0.23.4).

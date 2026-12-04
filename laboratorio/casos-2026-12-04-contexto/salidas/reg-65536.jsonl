@@ -1,0 +1,6 @@
+{"t": 1796376140.9844904, "metodo": "GET", "ruta": "/api/v1/models"}
+{"t": 1796376141.3373444, "metodo": "GET", "ruta": "/api/v1/models"}
+{"t": 1796376141.367838, "metodo": "GET", "ruta": "/api/v1/models"}
+{"t": 1796376141.3700752, "metodo": "GET", "ruta": "/v1/models/prueba-local"}
+{"t": 1796376141.3718622, "metodo": "GET", "ruta": "/v1/models"}
+{"t": 1796376145.030733, "metodo": "POST", "ruta": "/v1/chat/completions", "bytes_peticion": 34104, "mensajes": 2, "chars_sistema": 7293, "herramientas": 17, "bytes_herramientas": 27332, "stream": true, "options": null, "think": null, "reasoning_effort": "medium"}
