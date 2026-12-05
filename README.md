@@ -48,4 +48,4 @@ Nos regimos por el [código de conducta](CODE_OF_CONDUCT.md).
 
 ---
 
-<sub>Esta comunidad la impulsa [EvyAgent](https://evyagent.ai). Contenido bajo licencia MIT.</sub>
+<sub>Patrocina: [EvyAgent](https://evyagent.ai). Contenido bajo licencia MIT.</sub>
