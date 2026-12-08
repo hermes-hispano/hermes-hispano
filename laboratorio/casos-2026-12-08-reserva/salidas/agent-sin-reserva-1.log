@@ -1,0 +1,231 @@
+2026-12-08 09:24:55,799 INFO hermes_cli.boot_bootstrap: home maintenance: code changed to a6d60eda2aa6, running steps
+2026-12-08 09:24:55,805 WARNING hermes_cli.post_update: config migration skipped: This config predates version 12 (~2 years old) and can no longer be auto-migrated. Back up ~/.hermes/config.yaml and run `hermes setup` to regenerate, or manually set _config_version: 12 after reviewing the changelog.
+2026-12-08 09:25:01,344 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-08 09:25:01,366 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-08 09:25:01,393 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-08 09:25:01,877 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-08 09:25:01,901 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-08 09:25:01,983 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-08 09:25:01,998 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-08 09:25:02,029 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-08 09:25:02,040 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-08 09:25:02,056 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-08 09:25:02,101 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-08 09:25:02,102 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-08 09:25:02,126 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-08 09:25:02,305 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-08 09:25:02,326 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-08 09:25:02,367 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-08 09:25:02,383 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-08 09:25:02,426 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-08 09:25:02,445 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-08 09:25:02,470 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-08 09:25:02,522 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-08 09:25:02,550 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-08 09:25:02,581 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-08 09:25:02,595 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-08 09:25:02,615 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-08 09:25:02,638 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-08 09:25:02,661 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-08 09:25:02,673 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-08 09:25:02,675 INFO hermes_cli.plugins: Plugin discovery complete: 55 found, 53 enabled
+2026-12-08 09:25:02,750 INFO hermes_cli.gateway_multiplex_mode: Single-profile install: gateway.multiplex_profiles unset, serving the default profile only.
+2026-12-08 09:25:03,051 WARNING hermes.security_audit: Security posture audit found 1 issue(s) — review your deployment:
+2026-12-08 09:25:03,051 WARNING hermes.security_audit:   [security 1/1] Running as ROOT. The agent's terminal/file tools execute with full root privileges — a single prompt-injection or exposed endpoint is a full host compromise. Run Hermes as an unprivileged user (or in a sandboxed terminal backend / container with a non-root user).
+2026-12-08 09:25:09,290 INFO gateway.control_socket: Gateway control socket listening at /tmp/tmp.Pu4tRdUK3v/.hermes/gateway.sock
+2026-12-08 09:25:09,354 ERROR gateway.run_runtime: Webapp unavailable: could not listen on 127.0.0.1:9120 (Address already in use)
+2026-12-08 09:25:09,673 INFO gateway.run: Starting Hermes Gateway...
+2026-12-08 09:25:09,749 INFO gateway.run: Session storage: /tmp/tmp.Pu4tRdUK3v/.hermes/sessions
+2026-12-08 09:25:09,827 INFO gateway.run: Agent budget: max_iterations=3 (agent.max_turns from config.yaml, else the HERMES_MAX_ITERATIONS bridge)
+2026-12-08 09:25:09,828 INFO gateway.run: Secret redaction: ENABLED (tool output, logs, and chat responses are scrubbed before delivery)
+2026-12-08 09:25:10,541 WARNING gateway.run: No messaging platforms enabled.
+2026-12-08 09:25:10,541 INFO gateway.run: Gateway will continue running for cron job execution.
+2026-12-08 09:25:10,567 INFO run_agent: No .env file found. Using system environment variables.
+2026-12-08 09:25:10,940 INFO gateway.run: Channel directory built: 0 target(s)
+2026-12-08 09:25:11,207 INFO tools.registry: check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn
+2026-12-08 09:25:11,208 INFO tools.registry: check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn
+2026-12-08 09:25:11,346 INFO tools.registry: check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn
+2026-12-08 09:25:11,385 INFO tools.registry: check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-12-08 09:25:11,389 INFO tools.registry: check_fn <lambda> returned False; dependent tools will be unavailable this turn
+2026-12-08 09:25:11,460 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (modelo-lab)
+2026-12-08 09:25:11,739 INFO agent.model_metadata: Could not detect context length for model 'modelo-lab' at http://127.0.0.1:18009/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-12-08 09:25:11,740 WARNING agent.model_metadata: Could not determine context length for model 'modelo-lab' (base_url=http://127.0.0.1:18009/v1) — falling back to 256,000 tokens. Set model.context_length in config.yaml to override.
+2026-12-08 09:25:11,744 INFO tools.deferral: tool_search activated (tier 1): 15 core/visible tools kept, 6 deferred (~4645 tokens), listing full (budget ~4000 tokens)
+2026-12-08 09:25:11,816 INFO agent.model_metadata: Could not detect context length for model 'modelo-lab' at http://127.0.0.1:18009/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-12-08 09:25:11,816 INFO gateway.run: Model context warmed: modelo-lab -> 256000 tokens (default)
+2026-12-08 09:25:11,820 INFO gateway.run: Turn machinery warmed in 1.3s (18 tool schema(s) materialized)
+2026-12-08 09:25:11,870 INFO gateway.run: Press Ctrl+C to stop
+2026-12-08 09:25:11,878 INFO gateway.run: kanban dispatcher: holding singleton dispatcher lock (/tmp/tmp.Pu4tRdUK3v/.hermes/kanban/.dispatcher.lock)
+2026-12-08 09:25:11,880 INFO gateway.run: kanban dispatcher: kanban.max_in_progress unset; using memory-derived default max_in_progress=8 (set kanban.max_in_progress in config.yaml to override)
+2026-12-08 09:25:12,401 INFO gateway.run: Cron scheduler will tick 1 profile(s): ['default']
+2026-12-08 09:25:12,407 INFO cron.scheduler_provider: In-process cron scheduler started (interval=60s)
+2026-12-08 09:25:12,412 INFO gateway.run: Auto-started gateway: exits after 600s with no clients, adapters, cron/kanban work or admissions (gateway.unmanaged_idle_exit_seconds)
+2026-12-08 09:25:12,412 INFO gateway.run: Gateway housekeeping started (interval=60s)
+2026-12-08 09:25:12,422 INFO cron.scheduler_provider: Multiplex cron scheduler started for 1 profile(s): ['default'] (re-enumerated every cycle)
+2026-12-08 09:25:12,533 INFO tui_gateway.ws: ws accepted peer=127.0.0.1:37466
+2026-12-08 09:25:13,617 INFO hermes_cli.mem_trim: memory trim: reason=messaging gateway housekeeping malloc_trim=1 collected=False rss_kib=299400->282132 rss_anon_kib=272872->255604 threads=26 duration_ms=3.7
+2026-12-08 09:25:13,789 INFO agent.model_metadata: Could not detect context length for model 'modelo-lab' at http://127.0.0.1:18009/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-12-08 09:25:13,791 INFO tools.deferral: tool_search activated (tier 1): 14 core/visible tools kept, 6 deferred (~4645 tokens), listing full (budget ~4000 tokens)
+2026-12-08 09:25:13,796 INFO tools.registry: check_fn _a2a_tools_available returned False; dependent tools will be unavailable this turn
+2026-12-08 09:25:13,801 INFO tools.registry: check_fn check_discord_tool_requirements returned False; dependent tools will be unavailable this turn
+2026-12-08 09:25:13,905 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (modelo-lab)
+2026-12-08 09:25:13,924 INFO agent.credential_pool: credential pool xai-oauth: no available entries (all exhausted or empty)
+2026-12-08 09:25:13,929 INFO tools.registry: check_fn check_video_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-12-08 09:25:13,932 INFO tools.registry: check_fn _check_xai_video_requirements returned False; dependent tools will be unavailable this turn
+2026-12-08 09:25:13,936 INFO agent.credential_pool: credential pool xai-oauth: no available entries (all exhausted or empty)
+2026-12-08 09:25:13,944 INFO tools.registry: check_fn check_x_search_requirements returned False; dependent tools will be unavailable this turn
+2026-12-08 09:25:14,240 INFO gateway.run: inbound message: platform=local user=h:7821182480 chat=h:74ea7a07c0 msg_len=16 reply_to_id=None
+2026-12-08 09:25:14,725 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-08 09:25:14,739 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-08 09:25:14,758 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-08 09:25:14,948 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-08 09:25:14,965 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-08 09:25:14,988 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-08 09:25:15,012 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-08 09:25:15,025 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-08 09:25:15,036 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-08 09:25:15,048 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-08 09:25:15,415 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-08 09:25:15,416 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-08 09:25:15,461 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-08 09:25:15,500 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-08 09:25:15,524 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-08 09:25:15,536 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-08 09:25:15,552 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-08 09:25:15,565 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-08 09:25:15,579 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-08 09:25:15,594 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-08 09:25:15,601 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-08 09:25:15,612 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-08 09:25:15,633 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-08 09:25:15,644 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-08 09:25:15,652 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-08 09:25:15,671 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-08 09:25:15,689 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-08 09:25:15,712 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-08 09:25:15,803 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-08 09:25:15,901 INFO hermes_cli.plugins: Plugin discovery complete: 56 found, 54 enabled
+2026-12-08 09:25:15,946 INFO gateway.run_plugin_rewire: Re-wired plugin handlers on 1 adapter(s)
+2026-12-08 09:25:16,583 INFO run_agent: OpenAI client created (agent_init, shared=True) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:16,714 INFO agent.model_metadata: Could not detect context length for model 'modelo-lab' at http://127.0.0.1:18009/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-12-08 09:25:16,715 INFO tools.deferral: tool_search activated (tier 1): 14 core/visible tools kept, 6 deferred (~4645 tokens), listing full (budget ~4000 tokens)
+2026-12-08 09:25:16,770 INFO agent.model_metadata: Could not detect context length for model 'modelo-lab' at http://127.0.0.1:18009/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-12-08 09:25:16,888 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)
+2026-12-08 09:25:17,019 INFO [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.turn_context: conversation turn: session=local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc model=modelo-lab provider=custom platform=cli history=0 msg='[Tue 2026-12-08 09:25:14 UTC] Responde solo OK'
+2026-12-08 09:25:17,339 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-9 (<lambda>):129744377968320 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:18,076 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:25:18,077 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-9 (<lambda>):129744377968320 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:18,091 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 1/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:25:18,095 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 2.2682066342296223s (attempt 1/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:25:20,524 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-10 (<lambda>):129744345454272 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:20,535 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:25:20,536 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-10 (<lambda>):129744345454272 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:20,541 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 2/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:25:20,543 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 5.156832808567378s (attempt 2/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:25:25,795 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-11 (<lambda>):129744334964416 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:25,803 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:25:25,804 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-11 (<lambda>):129744334964416 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:25,811 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 3/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:25:25,834 INFO [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] run_agent: Shared OpenAI client retired (primary_recovery, tcp_shutdown=0, fd_release=deferred_to_gc) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:25,866 INFO [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] run_agent: OpenAI client created (primary_recovery, shared=True) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:31,887 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-12 (<lambda>):129744326571712 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:31,894 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:25:31,895 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-12 (<lambda>):129744326571712 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:31,913 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 1/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:25:31,944 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 2.5277971336813536s (attempt 1/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:25:34,566 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-13 (<lambda>):129744512890560 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:34,570 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:25:34,571 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-13 (<lambda>):129744512890560 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:34,579 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 2/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:25:34,582 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 4.901200796544693s (attempt 2/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:25:39,609 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-14 (<lambda>):129744317130432 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:39,620 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:25:39,621 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-14 (<lambda>):129744317130432 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:39,628 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 3/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:25:39,709 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Provider unavailable (timeout) — auto-recovery cycle 1/5, retrying in 17s thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:57,351 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-15 (<lambda>):129744512890560 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:57,361 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:25:57,362 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-15 (<lambda>):129744512890560 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:25:57,369 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 1/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:25:57,372 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 2.8117466540940246s (attempt 1/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:26:00,404 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-16 (<lambda>):129744621242048 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:26:00,422 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:26:00,424 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-16 (<lambda>):129744621242048 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:26:00,448 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 2/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:26:00,455 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 5.427274764231894s (attempt 2/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:26:06,108 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-17 (<lambda>):129744334964416 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:26:06,115 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:26:06,116 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-17 (<lambda>):129744334964416 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:26:06,121 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 3/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:26:06,124 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Provider unavailable (timeout) — auto-recovery cycle 2/5, retrying in 34s thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:26:13,643 INFO hermes_cli.mem_trim: memory trim: reason=messaging gateway housekeeping malloc_trim=1 collected=False rss_kib=370424->358588 rss_anon_kib=327516->315680 threads=30 duration_ms=5.1
+2026-12-08 09:26:40,799 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-18 (<lambda>):129744621242048 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:26:40,806 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:26:40,807 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-18 (<lambda>):129744621242048 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:26:40,813 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 1/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:26:40,814 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 2.852443369496625s (attempt 1/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:26:43,857 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-19 (<lambda>):129744512890560 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:26:43,863 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:26:43,864 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-19 (<lambda>):129744512890560 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:26:43,869 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 2/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:26:43,871 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 4.305062569974561s (attempt 2/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:26:48,294 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-20 (<lambda>):129744345454272 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:26:48,302 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:26:48,303 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-20 (<lambda>):129744345454272 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:26:48,309 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 3/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:26:48,311 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Provider unavailable (timeout) — auto-recovery cycle 3/5, retrying in 63s thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:27:13,671 INFO hermes_cli.mem_trim: memory trim: reason=messaging gateway housekeeping malloc_trim=1 collected=False rss_kib=360352->358456 rss_anon_kib=317444->315548 threads=30 duration_ms=2.3
+2026-12-08 09:27:51,448 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-21 (<lambda>):129744512890560 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:27:51,456 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:27:51,457 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-21 (<lambda>):129744512890560 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:27:51,462 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 1/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:27:51,465 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 2.3905254737992956s (attempt 1/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:27:53,910 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-22 (<lambda>):129744306640576 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:27:53,919 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:27:53,920 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-22 (<lambda>):129744306640576 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:27:53,926 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 2/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:27:53,927 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 4.382055545143837s (attempt 2/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:27:58,345 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-23 (<lambda>):129744298247872 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:27:58,354 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:27:58,355 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-23 (<lambda>):129744298247872 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:27:58,363 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 3/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:27:58,404 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Provider unavailable (timeout) — auto-recovery cycle 4/5, retrying in 67s thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:28:13,689 INFO hermes_cli.mem_trim: memory trim: reason=messaging gateway housekeeping malloc_trim=1 collected=False rss_kib=359828->358524 rss_anon_kib=316920->315616 threads=30 duration_ms=0.8
+2026-12-08 09:29:05,903 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-24 (<lambda>):129744306640576 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:29:05,913 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:29:05,915 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-24 (<lambda>):129744306640576 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:29:05,954 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 1/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:29:05,956 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 2.001343752079948s (attempt 1/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:29:07,975 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-25 (<lambda>):129744512890560 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:29:07,982 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:29:07,982 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-25 (<lambda>):129744512890560 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:29:07,990 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 2/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:29:07,994 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 4.741411449156207s (attempt 2/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:29:12,815 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-26 (<lambda>):129744289855168 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:29:12,823 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:29:12,823 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-26 (<lambda>):129744289855168 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:29:12,828 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 3/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:29:12,831 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Provider unavailable (timeout) — auto-recovery cycle 5/5, retrying in 67s thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:29:13,727 INFO hermes_cli.mem_trim: memory trim: reason=messaging gateway housekeeping malloc_trim=1 collected=False rss_kib=360696->358648 rss_anon_kib=317788->315740 threads=30 duration_ms=4.9
+2026-12-08 09:30:10,361 INFO tui_gateway.server: Reclaimed 1 orphaned active-session lease(s)
+2026-12-08 09:30:13,753 INFO hermes_cli.mem_trim: memory trim: reason=messaging gateway housekeeping malloc_trim=1 collected=False rss_kib=359212->358616 rss_anon_kib=316304->315708 threads=30 duration_ms=1.7
+2026-12-08 09:30:19,929 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-27 (<lambda>):129744298247872 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:30:19,939 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:30:19,939 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-27 (<lambda>):129744298247872 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:30:19,946 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 1/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:30:19,972 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 2.3691512297355133s (attempt 1/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:30:22,417 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-28 (<lambda>):129744345454272 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:30:22,428 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:30:22,429 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-28 (<lambda>):129744345454272 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:30:22,435 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 2/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:30:22,437 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: Retrying API call in 5.369736205241649s (attempt 2/3) thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=default error=Connection error.
+2026-12-08 09:30:27,867 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-29 (<lambda>):129744621242048 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:30:27,876 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+2026-12-08 09:30:27,877 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-29 (<lambda>):129744621242048 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab
+2026-12-08 09:30:27,883 WARNING [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed (attempt 3/3) error_type=APIConnectionError thread=hermes-gateway_1:129744641173184 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab summary=Connection error.
+2026-12-08 09:30:27,931 ERROR [local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc] agent.conversation_loop: API call failed after 3 retries. Connection error. | provider=custom model=modelo-lab msgs=2 tokens=~1,945
+2026-12-08 09:30:28,414 INFO gateway.run: response ready: platform=local chat=local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc session=agent:main:local:dm:local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc time=314.2s api_calls=1 response=256 chars
+2026-12-08 09:30:28,415 INFO gateway.run: Transient agent failure in session local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc — persisting user message so conversation context is preserved on retry.
+2026-12-08 09:30:28,428 INFO gateway.run: Skipping duplicate user turn (message_id=6345564ae0904afba52a1f62f965656a) in session local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc
+2026-12-08 09:30:28,492 INFO gateway.platforms.base: [Local] Sending response (341 chars) to local-3b4fc836856f9c712165d3ffaed734bb17c04992d84af46f8c9e272c4b4a62fc
+2026-12-08 09:30:28,518 INFO tui_gateway.ws: ws closed peer=127.0.0.1:37466 reason=client_disconnect(code=1000,reason=) messages=4 parse_errors=0 dispatch_crashes=0 send_failures=0 reaped_sessions=0 detached_sessions=0

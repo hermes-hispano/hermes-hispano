@@ -1,0 +1,12 @@
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796722552.713, "puerto": 18001, "modo": "401"}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796722553.102, "puerto": 18001, "modo": "401"}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796722553.132, "puerto": 18001, "modo": "401"}
+{"metodo": "GET", "ruta": "/v1/models/modelo-lab", "t": 1796722553.135, "puerto": 18001, "modo": "401"}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796722553.138, "puerto": 18001, "modo": "401"}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "modelo-lab", "t": 1796722559.959, "puerto": 18001, "modo": "401"}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796722560.144, "puerto": 18002, "modo": "ok"}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796722560.177, "puerto": 18002, "modo": "ok"}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796722560.193, "puerto": 18002, "modo": "ok"}
+{"metodo": "GET", "ruta": "/v1/models/modelo-lab", "t": 1796722560.195, "puerto": 18002, "modo": "ok"}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796722560.197, "puerto": 18002, "modo": "ok"}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "modelo-lab", "t": 1796722560.266, "puerto": 18002, "modo": "ok"}

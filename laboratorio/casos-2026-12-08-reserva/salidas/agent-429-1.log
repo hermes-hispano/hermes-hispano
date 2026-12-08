@@ -1,0 +1,121 @@
+2026-12-08 09:15:29,850 INFO hermes_cli.boot_bootstrap: home maintenance: code changed to a6d60eda2aa6, running steps
+2026-12-08 09:15:29,858 WARNING hermes_cli.post_update: config migration skipped: This config predates version 12 (~2 years old) and can no longer be auto-migrated. Back up ~/.hermes/config.yaml and run `hermes setup` to regenerate, or manually set _config_version: 12 after reviewing the changelog.
+2026-12-08 09:15:36,955 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-08 09:15:36,976 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-08 09:15:37,001 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-08 09:15:37,423 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-08 09:15:37,498 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-08 09:15:37,523 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-08 09:15:37,552 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-08 09:15:37,563 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-08 09:15:37,588 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-08 09:15:37,603 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-08 09:15:37,621 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-08 09:15:37,621 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-08 09:15:37,651 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-08 09:15:37,832 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-08 09:15:37,856 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-08 09:15:37,896 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-08 09:15:37,923 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-08 09:15:37,957 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-08 09:15:37,976 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-08 09:15:37,993 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-08 09:15:38,045 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-08 09:15:38,078 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-08 09:15:38,102 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-08 09:15:38,130 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-08 09:15:38,156 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-08 09:15:38,164 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-08 09:15:38,171 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-08 09:15:38,181 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-08 09:15:38,183 INFO hermes_cli.plugins: Plugin discovery complete: 55 found, 53 enabled
+2026-12-08 09:15:38,260 INFO hermes_cli.gateway_multiplex_mode: Single-profile install: gateway.multiplex_profiles unset, serving the default profile only.
+2026-12-08 09:15:38,583 WARNING hermes.security_audit: Security posture audit found 1 issue(s) — review your deployment:
+2026-12-08 09:15:38,584 WARNING hermes.security_audit:   [security 1/1] Running as ROOT. The agent's terminal/file tools execute with full root privileges — a single prompt-injection or exposed endpoint is a full host compromise. Run Hermes as an unprivileged user (or in a sandboxed terminal backend / container with a non-root user).
+2026-12-08 09:15:44,483 INFO gateway.control_socket: Gateway control socket listening at /tmp/tmp.OVPx1DDO8F/.hermes/gateway.sock
+2026-12-08 09:15:44,572 ERROR gateway.run_runtime: Webapp unavailable: could not listen on 127.0.0.1:9120 (Address already in use)
+2026-12-08 09:15:44,911 INFO gateway.run: Starting Hermes Gateway...
+2026-12-08 09:15:45,022 INFO gateway.run: Session storage: /tmp/tmp.OVPx1DDO8F/.hermes/sessions
+2026-12-08 09:15:45,033 INFO gateway.run: Agent budget: max_iterations=3 (agent.max_turns from config.yaml, else the HERMES_MAX_ITERATIONS bridge)
+2026-12-08 09:15:45,047 INFO gateway.run: Secret redaction: ENABLED (tool output, logs, and chat responses are scrubbed before delivery)
+2026-12-08 09:15:45,816 WARNING gateway.run: No messaging platforms enabled.
+2026-12-08 09:15:45,816 INFO gateway.run: Gateway will continue running for cron job execution.
+2026-12-08 09:15:45,860 INFO run_agent: No .env file found. Using system environment variables.
+2026-12-08 09:15:46,253 INFO gateway.run: Channel directory built: 0 target(s)
+2026-12-08 09:15:46,478 INFO tools.registry: check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn
+2026-12-08 09:15:46,479 INFO tools.registry: check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn
+2026-12-08 09:15:46,650 INFO tools.registry: check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn
+2026-12-08 09:15:46,679 INFO tools.registry: check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-12-08 09:15:46,682 INFO tools.registry: check_fn <lambda> returned False; dependent tools will be unavailable this turn
+2026-12-08 09:15:46,742 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (modelo-lab)
+2026-12-08 09:15:47,034 INFO agent.model_metadata: Cached context length modelo-lab@http://127.0.0.1:18001/v1 -> 131,072 tokens
+2026-12-08 09:15:47,036 INFO tools.deferral: tool_search activated (tier 1): 15 core/visible tools kept, 6 deferred (~4645 tokens), listing full (budget ~4000 tokens)
+2026-12-08 09:15:47,065 INFO gateway.run: Model context warmed: modelo-lab -> 131072 tokens (detected)
+2026-12-08 09:15:47,065 INFO gateway.run: Turn machinery warmed in 1.2s (18 tool schema(s) materialized)
+2026-12-08 09:15:47,122 INFO gateway.run: Press Ctrl+C to stop
+2026-12-08 09:15:47,128 INFO gateway.run: kanban dispatcher: holding singleton dispatcher lock (/tmp/tmp.OVPx1DDO8F/.hermes/kanban/.dispatcher.lock)
+2026-12-08 09:15:47,131 INFO gateway.run: kanban dispatcher: kanban.max_in_progress unset; using memory-derived default max_in_progress=8 (set kanban.max_in_progress in config.yaml to override)
+2026-12-08 09:15:47,720 INFO gateway.run: Cron scheduler will tick 1 profile(s): ['default']
+2026-12-08 09:15:47,722 INFO cron.scheduler_provider: In-process cron scheduler started (interval=60s)
+2026-12-08 09:15:47,722 INFO cron.scheduler_provider: Multiplex cron scheduler started for 1 profile(s): ['default'] (re-enumerated every cycle)
+2026-12-08 09:15:47,732 INFO gateway.run: Gateway housekeeping started (interval=60s)
+2026-12-08 09:15:47,746 INFO gateway.run: Auto-started gateway: exits after 600s with no clients, adapters, cron/kanban work or admissions (gateway.unmanaged_idle_exit_seconds)
+2026-12-08 09:15:47,804 INFO tui_gateway.ws: ws accepted peer=127.0.0.1:59488
+2026-12-08 09:15:49,320 INFO hermes_cli.mem_trim: memory trim: reason=messaging gateway housekeeping malloc_trim=1 collected=False rss_kib=303276->297644 rss_anon_kib=276732->271100 threads=27 duration_ms=4.6
+2026-12-08 09:15:49,445 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-08 09:15:49,455 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-08 09:15:49,465 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-08 09:15:49,582 INFO tools.deferral: tool_search activated (tier 1): 14 core/visible tools kept, 6 deferred (~4645 tokens), listing full (budget ~4000 tokens)
+2026-12-08 09:15:49,589 INFO tools.registry: check_fn check_discord_tool_requirements returned False; dependent tools will be unavailable this turn
+2026-12-08 09:15:49,669 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-08 09:15:49,675 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-08 09:15:49,683 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-08 09:15:49,691 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-08 09:15:49,699 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-08 09:15:49,709 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-08 09:15:49,715 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-08 09:15:49,723 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-08 09:15:49,723 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-08 09:15:49,733 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-08 09:15:49,755 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-08 09:15:49,762 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-08 09:15:49,770 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-08 09:15:49,781 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-08 09:15:49,788 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-08 09:15:49,794 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-08 09:15:49,801 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-08 09:15:49,807 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-08 09:15:49,813 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-08 09:15:49,818 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-08 09:15:49,823 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-08 09:15:49,828 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-08 09:15:49,832 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-08 09:15:49,838 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-08 09:15:49,843 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-08 09:15:49,953 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-08 09:15:49,994 INFO hermes_cli.plugins: Plugin discovery complete: 56 found, 54 enabled
+2026-12-08 09:15:50,042 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (modelo-lab)
+2026-12-08 09:15:50,056 INFO gateway.run_plugin_rewire: Re-wired plugin handlers on 1 adapter(s)
+2026-12-08 09:15:50,132 INFO agent.credential_pool: credential pool xai-oauth: no available entries (all exhausted or empty)
+2026-12-08 09:15:50,168 INFO tools.registry: check_fn check_video_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-12-08 09:15:50,589 INFO gateway.run: inbound message: platform=local user=h:551304e112 chat=h:445d198453 msg_len=16 reply_to_id=None
+2026-12-08 09:15:52,058 INFO run_agent: OpenAI client created (agent_init, shared=True) thread=hermes-gateway_1:137270154737344 provider=custom base_url=http://127.0.0.1:18001/v1 model=modelo-lab
+2026-12-08 09:15:52,133 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)
+2026-12-08 09:15:52,255 INFO tools.deferral: tool_search activated (tier 1): 14 core/visible tools kept, 6 deferred (~4645 tokens), listing full (budget ~4000 tokens)
+2026-12-08 09:15:52,494 INFO [local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58] agent.turn_context: conversation turn: session=local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58 model=modelo-lab provider=custom platform=cli history=0 msg='[Tue 2026-12-08 09:15:50 UTC] Responde solo OK'
+2026-12-08 09:15:52,866 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-9 (<lambda>):137269883143872 provider=custom base_url=http://127.0.0.1:18001/v1 model=modelo-lab
+2026-12-08 09:15:53,544 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Error code: 429 - {'error': {'message': 'simulado 429', 'type': 'server_error', 'code': '429'}}
+2026-12-08 09:15:53,546 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-9 (<lambda>):137269883143872 provider=custom base_url=http://127.0.0.1:18001/v1 model=modelo-lab
+2026-12-08 09:15:53,558 WARNING [local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58] agent.conversation_loop: API call failed (attempt 1/3) error_type=RateLimitError thread=hermes-gateway_1:137270154737344 provider=custom base_url=http://127.0.0.1:18001/v1 model=modelo-lab summary=HTTP 429: simulado 429
+2026-12-08 09:15:53,562 INFO [local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58] root: Rate-limit backoff level 0: cooldown 1 s (0.0 min, backoff#1, provider reset)
+2026-12-08 09:15:53,799 INFO [local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58] agent.model_metadata: Cached context length modelo-lab@http://127.0.0.1:18002/v1 -> 131,072 tokens
+2026-12-08 09:15:53,805 INFO [local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58] agent.chat_completion_helpers: Fallback modelo-lab: reasoning_config resolved: None
+2026-12-08 09:15:53,805 INFO [local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58] agent.chat_completion_helpers: Fallback modelo-lab: extra_body resolved: None
+2026-12-08 09:15:53,809 INFO [local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58] agent.chat_completion_helpers: Fallback activated: modelo-lab → modelo-lab (custom)
+2026-12-08 09:15:53,839 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-10 (<lambda>):137269850629824 provider=custom base_url=http://127.0.0.1:18002/v1/ model=modelo-lab
+2026-12-08 09:15:53,909 INFO [local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58] agent.conversation_loop: API call #1: model=modelo-lab provider=custom in=8498 out=2 total=8500 latency=0.1s id=x
+2026-12-08 09:15:53,914 INFO [local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58] agent.prompt_cache_lifecycle.warmer: prompt cache warming stopped: cache window not guaranteed warm (refreshes=0, spent=$0.0000)
+2026-12-08 09:15:53,963 INFO [local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58] agent.conversation_loop: Turn ended: reason=text_response(finish_reason=stop) model=modelo-lab api_calls=1/3 budget=1/3 tool_turns=0 last_msg_role=assistant response_len=10 session=local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58
+2026-12-08 09:15:54,065 INFO gateway.run: response ready: platform=local chat=local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58 session=agent:main:local:dm:local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58 time=3.5s api_calls=1 response=10 chars
+2026-12-08 09:15:54,160 INFO gateway.platforms.base: [Local] Sending response (10 chars) to local-94739f50e342757714b62fcd601fdfccda0c9b61c990ae2a3d8b11065419ac58
+2026-12-08 09:15:54,192 INFO tui_gateway.ws: ws closed peer=127.0.0.1:59488 reason=client_disconnect(code=1000,reason=) messages=4 parse_errors=0 dispatch_crashes=0 send_failures=0 reaped_sessions=0 detached_sessions=0

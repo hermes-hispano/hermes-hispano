@@ -1,0 +1,8 @@
+custom didn't respond in time on any of 3 attempts — it looks temporarily unavailable. Wait a minute and send /retry, or switch models with /model. To avoid this in future, add a backup provider with `hermes fallback add`.
+
+Provider said: Connection error.
+
+Your request was not processed. Send it again if you still want me to carry it out.
+EXIT 2
+t0 1796722666122
+milisegundos 332929

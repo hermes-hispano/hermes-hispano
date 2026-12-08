@@ -1,0 +1,7 @@
+2026-12-08 09:35:59,961 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Error code: 401 - {'error': {'message': 'simulado 401', 'type': 'server_error', 'code': '401'}}
+2026-12-08 09:35:59,975 WARNING [local-47aa95aaeabf5d9da611fdaa8ab16112ffde5334aa8a8da2a622be7db4b8ca60] agent.conversation_loop: API call failed (attempt 1/3, not retryable) error_type=AuthenticationError thread=hermes-gateway_1:124663967491776 provider=custom base_url=http://127.0.0.1:18001/v1 mod
+2026-12-08 09:36:00,216 INFO [local-47aa95aaeabf5d9da611fdaa8ab16112ffde5334aa8a8da2a622be7db4b8ca60] agent.chat_completion_helpers: Fallback modelo-lab: reasoning_config resolved: None
+2026-12-08 09:36:00,216 INFO [local-47aa95aaeabf5d9da611fdaa8ab16112ffde5334aa8a8da2a622be7db4b8ca60] agent.chat_completion_helpers: Fallback modelo-lab: extra_body resolved: None
+2026-12-08 09:36:00,221 INFO [local-47aa95aaeabf5d9da611fdaa8ab16112ffde5334aa8a8da2a622be7db4b8ca60] agent.chat_completion_helpers: Fallback activated: modelo-lab → modelo-lab (custom)
+2026-12-08 09:35:59,961 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Error code: 401 - {'error': {'message': 'simulado 401', 'type': 'server_error', 'code': '401'}}
+2026-12-08 09:35:59,975 WARNING [local-47aa95aaeabf5d9da611fdaa8ab16112ffde5334aa8a8da2a622be7db4b8ca60] agent.conversation_loop: API call failed (attempt 1/3, not retryable) error_type=AuthenticationError thread=hermes-gateway_1:124663967491776 provider=custom base_url=http://127.0.0.1:18001/v1 mod

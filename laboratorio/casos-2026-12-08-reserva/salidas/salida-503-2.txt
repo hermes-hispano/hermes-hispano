@@ -1,0 +1,4 @@
+RESERVA-OK
+EXIT 0
+t0 1796722336748
+milisegundos 24904

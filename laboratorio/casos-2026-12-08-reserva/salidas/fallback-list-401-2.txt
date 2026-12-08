@@ -1,0 +1,15 @@
+hermes: preparing dependencies for this data root (the checkout's updates belong to /srv/hh-lab/home/.hermes)...
+Preparing the isolated Hermes runtime…
+  → Installing Python dependencies…
+  ✓ Installing Python dependencies
+  → Installing Python dependencies…
+  ✓ Installing Python dependencies
+
+  Primary:   modelo-lab  (via custom)
+
+  Fallback chain (1 entry):
+    1. modelo-lab  (via custom)  [http://127.0.0.1:18002/v1]
+
+  Tried in order when the primary fails (rate-limit, 5xx, connection errors).
+  Docs: https://hermes-agent.nousresearch.com/docs/user-guide/features/fallback-providers
+

@@ -1,0 +1,20 @@
+2026-12-08 09:37:02,136 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+  File "/tmp/tmp.neXdQOldDr/.hermes/installs/0728d52c60afc16b/environments/20d11f46beb0443bb8d76ffafd297592/venv/lib/python3.14/site-packages/openai/_client.py", line 469, in _send_with_auth_retry
+2026-12-08 09:37:02,152 WARNING [local-69c9684f82d2093f0969f6e4e72ab9f37173ab819cf24dbd4f5726bc630b6972] agent.conversation_loop: API call failed (attempt 1/3) error_type=APIConnectionError thread=hermes-gateway_1:140278705923776 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab su
+2026-12-08 09:37:02,155 WARNING [local-69c9684f82d2093f0969f6e4e72ab9f37173ab819cf24dbd4f5726bc630b6972] agent.conversation_loop: Retrying API call in 2.5917398682483523s (attempt 1/3) thread=hermes-gateway_1:140278705923776 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=
+2026-12-08 09:37:04,799 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+  File "/tmp/tmp.neXdQOldDr/.hermes/installs/0728d52c60afc16b/environments/20d11f46beb0443bb8d76ffafd297592/venv/lib/python3.14/site-packages/openai/_client.py", line 469, in _send_with_auth_retry
+2026-12-08 09:37:04,809 WARNING [local-69c9684f82d2093f0969f6e4e72ab9f37173ab819cf24dbd4f5726bc630b6972] agent.conversation_loop: API call failed (attempt 2/3) error_type=APIConnectionError thread=hermes-gateway_1:140278705923776 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab su
+2026-12-08 09:37:05,128 INFO [local-69c9684f82d2093f0969f6e4e72ab9f37173ab819cf24dbd4f5726bc630b6972] agent.chat_completion_helpers: Fallback modelo-lab: reasoning_config resolved: None
+2026-12-08 09:37:05,128 INFO [local-69c9684f82d2093f0969f6e4e72ab9f37173ab819cf24dbd4f5726bc630b6972] agent.chat_completion_helpers: Fallback modelo-lab: extra_body resolved: None
+2026-12-08 09:37:05,132 INFO [local-69c9684f82d2093f0969f6e4e72ab9f37173ab819cf24dbd4f5726bc630b6972] agent.chat_completion_helpers: Fallback activated: modelo-lab → modelo-lab (custom)
+2026-12-08 09:37:02,136 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+  File "/tmp/tmp.neXdQOldDr/.hermes/installs/0728d52c60afc16b/environments/20d11f46beb0443bb8d76ffafd297592/venv/lib/python3.14/site-packages/openai/_client.py", line 469, in _send_with_auth_retry
+2026-12-08 09:37:02,152 WARNING [local-69c9684f82d2093f0969f6e4e72ab9f37173ab819cf24dbd4f5726bc630b6972] agent.conversation_loop: API call failed (attempt 1/3) error_type=APIConnectionError thread=hermes-gateway_1:140278705923776 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab su
+2026-12-08 09:37:02,155 WARNING [local-69c9684f82d2093f0969f6e4e72ab9f37173ab819cf24dbd4f5726bc630b6972] agent.conversation_loop: Retrying API call in 2.5917398682483523s (attempt 1/3) thread=hermes-gateway_1:140278705923776 provider=custom base_url=http://127.0.0.1:18009/v1 model=modelo-lab policy=
+2026-12-08 09:37:04,799 ERROR agent.chat_completion_helpers: Streaming failed before delivery: Connection error.
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+  File "/tmp/tmp.neXdQOldDr/.hermes/installs/0728d52c60afc16b/environments/20d11f46beb0443bb8d76ffafd297592/venv/lib/python3.14/site-packages/openai/_client.py", line 469, in _send_with_auth_retry

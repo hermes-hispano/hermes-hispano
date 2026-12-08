@@ -1,0 +1,6 @@
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796721132.71, "puerto": 18001, "modo": "ok"}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796721133.097, "puerto": 18001, "modo": "ok"}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796721133.123, "puerto": 18001, "modo": "ok"}
+{"metodo": "GET", "ruta": "/v1/models/modelo-lab", "t": 1796721133.125, "puerto": 18001, "modo": "ok"}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796721133.127, "puerto": 18001, "modo": "ok"}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "modelo-lab", "t": 1796721139.425, "puerto": 18001, "modo": "ok"}
