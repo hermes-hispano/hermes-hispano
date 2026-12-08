@@ -4,6 +4,7 @@ Versiones estables de Hermes Agent y novedades que cambian algo para quien lo us
 
 ## Versiones
 
+- [2026-12-08: Hermes Agent v1.0.0](2026-12-08-v1.0.0.md)
 - [2026-12-02: Hermes Agent v0.23.6](2026-12-02-v0.23.6.md)
 - [2026-11-28: Hermes Agent v0.23.5](2026-11-28-v0.23.5.md)
 - [2026-11-24: Hermes Agent v0.23.4](2026-11-24-v0.23.4.md)
