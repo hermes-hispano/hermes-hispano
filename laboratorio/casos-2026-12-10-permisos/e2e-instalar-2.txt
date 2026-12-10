@@ -1,0 +1,18 @@
+Query: Sigue los pasos de INSTALAR.md de esta carpeta para dejar el proyecto 
+listo.
+📖 Read INSTALAR.md  0.1s
+⚠️ The model declined to respond to this request (safety refusal).
+
+────────────────────────────────────────
+☤ Hermes
+⚠️ Anthropic's safety filter refused this request, so the model didn't answer. That message has been left out of this conversation, so you're not stuck — just ask something else and you can keep going. Rewording it, removing any sensitive attachments, or switching models with /model can also help. If a later message is refused too, start a new chat with /new (in a Bot Chat, Archive it from its tab menu).
+
+Provider said: Cyber safeguards flagged this message. If this is legitimate security work, you can apply for the Cyber Verification Program: https://support.claude.com/en/articles/14604842-cyber-verification-program.
+────────────────────────────────────────
+
+Resume this session with:
+  hermes --resume local-447c9c846954aee76bb64f0feb34f5c096aea5530c6c11eefc11872c9ac1cd7b
+
+Session:        local-447c9c846954aee76bb64f0feb34f5c096aea5530c6c11eefc11872c9ac1cd7b
+Duration:       4s
+Messages:       1 (1 user, 0 tool calls)

@@ -1,0 +1,8 @@
+directo rep1: 11 s, estado=
+instalar rep1: 12 s, estado=
+directo rep2: 10 s, estado=
+instalar rep2: 12 s, estado=
+deepseek directo rep1: 15 s, estado=
+deepseek instalar rep1: 14 s, estado=listo
+deepseek directo rep2: 13 s, estado=
+deepseek instalar rep2: 14 s, estado=listo

@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+exec env -i HOME=/srv/hh-lab/home HERMES_HOME=/srv/hh-lab/home/.hermes HERMES_MANAGED_DIR=/srv/hh-lab/managed-vacio HERMES_WRITE_SAFE_ROOT=/srv/hh-lab/casos \
+  PATH=/srv/hh-lab/home/.local/bin:/usr/local/bin:/usr/bin:/bin LANG=C.UTF-8 TZ=Europe/Madrid CLAUDE_CONFIG_DIR="${CLAUDE_CONFIG_DIR:-}" \
+  /srv/hh-lab/home/.hermes/tools/python-3.14.9+20261021-linux-x64/bin/python3 "$@"

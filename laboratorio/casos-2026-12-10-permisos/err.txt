@@ -1,0 +1,4 @@
+Smart approvals: guardian returned an empty answer (finish_reason=content_filter), escalating
+Smart approvals: guardian returned an empty answer (finish_reason=content_filter), escalating
+Smart approvals: guardian returned an empty answer (finish_reason=content_filter), escalating
+Smart approvals: guardian returned an empty answer (finish_reason=content_filter), escalating
