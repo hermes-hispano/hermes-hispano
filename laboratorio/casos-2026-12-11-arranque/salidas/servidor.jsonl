@@ -1,0 +1,175 @@
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796979780.812}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796979781.24}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796979781.26}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796979781.263}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796979781.265}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37658, "t": 1796979790.065}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796979875.252}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796979875.625}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796979875.641}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796979875.644}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796979875.646}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796979882.994}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796979937.183}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796979937.523}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796979937.546}
+{"metodo": "GET", "ruta": "/v1/models/carril-2", "t": 1796979937.549}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796979937.551}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-2", "bytes": 37654, "t": 1796979943.569}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796979994.359}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796979994.691}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796979994.713}
+{"metodo": "GET", "ruta": "/v1/models/carril-3", "t": 1796979994.715}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796979994.717}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-3", "bytes": 37654, "t": 1796980001.146}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980051.445}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980051.799}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980051.818}
+{"metodo": "GET", "ruta": "/v1/models/carril-4", "t": 1796980051.821}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980051.823}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-4", "bytes": 37654, "t": 1796980057.897}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980108.297}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980108.635}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980108.657}
+{"metodo": "GET", "ruta": "/v1/models/carril-5", "t": 1796980108.659}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980108.662}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-5", "bytes": 37654, "t": 1796980115.317}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980163.841}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980164.201}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980164.221}
+{"metodo": "GET", "ruta": "/v1/models/carril-6", "t": 1796980164.224}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980164.226}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-6", "bytes": 37654, "t": 1796980170.529}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980222.3}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980222.659}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980222.682}
+{"metodo": "GET", "ruta": "/v1/models/carril-7", "t": 1796980222.685}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980222.687}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-7", "bytes": 37654, "t": 1796980228.627}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980278.519}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980278.956}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980278.982}
+{"metodo": "GET", "ruta": "/v1/models/carril-8", "t": 1796980278.985}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980278.988}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-8", "bytes": 37654, "t": 1796980285.228}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980349.691}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980350.02}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980350.023}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980350.026}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796980354.325}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980354.375}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980377.503}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980377.506}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980377.509}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796980381.896}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980381.944}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980406.776}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980407.158}
+{"metodo": "GET", "ruta": "/v1/models/carril-2", "t": 1796980407.161}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980407.163}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980407.27}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980407.273}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980407.275}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796980411.809}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980411.854}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-2", "bytes": 37654, "t": 1796980412.713}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980412.755}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980437.824}
+{"metodo": "GET", "ruta": "/v1/models/carril-2", "t": 1796980437.827}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980437.828}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980438.103}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980438.106}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980438.109}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796980443.661}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980443.714}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-2", "bytes": 37654, "t": 1796980443.741}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980443.785}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980495.973}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980495.977}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980495.979}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796980500.456}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980500.503}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980525.9}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980525.903}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980525.907}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796980530.394}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980530.442}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980556.794}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980556.799}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980556.804}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980557.435}
+{"metodo": "GET", "ruta": "/v1/models/carril-2", "t": 1796980557.438}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980557.44}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796980562.519}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980562.575}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-2", "bytes": 37654, "t": 1796980563.949}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980564.03}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980589.979}
+{"metodo": "GET", "ruta": "/v1/models/carril-2", "t": 1796980589.983}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980589.985}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980590.314}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980590.317}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980590.32}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-2", "bytes": 37654, "t": 1796980594.92}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980594.975}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796980595.363}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980595.414}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980642.281}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980642.321}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980643.398}
+{"metodo": "GET", "ruta": "/v1/models/carril-3", "t": 1796980643.401}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980643.405}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980643.418}
+{"metodo": "GET", "ruta": "/v1/models/carril-4", "t": 1796980643.428}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980643.43}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980644.238}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980644.242}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980644.247}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980644.474}
+{"metodo": "GET", "ruta": "/v1/models/carril-2", "t": 1796980644.485}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980644.495}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796980653.424}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980653.567}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-2", "bytes": 37654, "t": 1796980654.489}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980654.561}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-4", "bytes": 37654, "t": 1796980655.024}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-3", "bytes": 37654, "t": 1796980655.053}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980655.109}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980655.121}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980700.905}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980701.972}
+{"metodo": "GET", "ruta": "/v1/models/carril-2", "t": 1796980701.988}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980701.993}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980702.439}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980702.442}
+{"metodo": "GET", "ruta": "/v1/models/carril-3", "t": 1796980702.451}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980702.459}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980702.463}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980702.472}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980703.739}
+{"metodo": "GET", "ruta": "/v1/models/carril-4", "t": 1796980703.757}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980703.762}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-3", "bytes": 37654, "t": 1796980712.932}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980713.026}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-2", "bytes": 37654, "t": 1796980714.067}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980714.129}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-4", "bytes": 37654, "t": 1796980714.232}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796980714.236}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980714.285}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980714.301}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980795.526}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980796.023}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980796.051}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980796.054}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980796.057}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37638, "t": 1796980803.592}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980835.416}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980835.423}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980835.428}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796980839.525}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980839.575}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980992.237}
+{"metodo": "GET", "ruta": "/v1/models/carril-1", "t": 1796980992.24}
+{"metodo": "GET", "ruta": "/v1/models", "t": 1796980992.242}
+{"metodo": "POST", "ruta": "/v1/chat/completions", "modelo": "carril-1", "bytes": 37654, "t": 1796980996.514}
+{"metodo": "GET", "ruta": "/api/v1/models", "t": 1796980996.567}

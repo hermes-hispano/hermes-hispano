@@ -5,3 +5,5 @@ Explicaciones y comentarios sobre otras fuentes (Hermes Atlas, otras comunidades
 ## Publicados
 
 - [2026-12-04: elegir modelo en Hermes, comentario al capítulo 5 de la guía de Hermes Atlas](2026-12-04-elegir-modelo-comentario-atlas.md) (Hermes v0.23.6).
+- [2026-12-10: aprobar comandos en Hermes, qué protege y qué no](2026-12-10-permisos-en-hermes.md) (Hermes v1.0.0).
+- [2026-12-11: varios Hermes en un servidor pequeño, comentario a la prueba de Mercury repetida en el laboratorio](2026-12-11-varios-hermes-servidor-pequeno.md) (Hermes v1.0.1).

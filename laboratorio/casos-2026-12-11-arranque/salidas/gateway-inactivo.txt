@@ -1,0 +1,18 @@
+Prueba de 2026-12-11 con `hermes -z` y la opción gateway.unmanaged_idle_exit_seconds = 10 en config.yaml
+(Hermes v1.0.1, carpeta de datos ya preparada, 2 CPU con taskset).
+
+Sin la opción (valor por defecto, 600 s), 5 s después de la respuesta seguía vivo un proceso:
+  python3 -m hermes_cli.main --profile default gateway run --quiet --idle-...   Rss 383320 kB, Pss 380141 kB
+
+Con la opción a 10 s:
+OK
+tras +5 s: 1 procesos del laboratorio
+tras +20 s: 0 procesos del laboratorio
+tras +40 s: 0 procesos del laboratorio
+tras +70 s: 0 procesos del laboratorio
+gateway.log:
+INFO gateway.run: Auto-started gateway: exits after 10s with no clients, adapters, cron/kanban work or admissions (gateway.unmanaged_idle_exit_seconds)
+INFO gateway.run: Exiting: auto-started gateway idle for 10s (gateway.unmanaged_idle_exit_seconds); the next client starts a fresh gateway
+INFO gateway.run: Gateway housekeeping stopped (idle-task runs settled: True)
+
+Código (hermes_cli/config_defaults.py): "unmanaged_idle_exit_seconds": 600,  # client-auto-started gateway only; 0 disables
