@@ -1,0 +1,1 @@
+He guardado `acciones.json` con 7 acciones del contrato de local (fianza, seguro, renta, preaviso, obras, revisión eléctrica y rótulo). Hay 0 contradicciones y 7 observaciones, entre ellas que la fecha de firma (2027-01-15) es posterior a hoy y que la actualización de la renta por el INE no se concreta. Dejé `fecha_limite` vacía cuando el documento no fija plazo.

@@ -1,0 +1,1 @@
+He guardado en acciones.json 8 acciones del contrato de arrendamiento (4 obligatorias con fecha, 1 opcional con fecha, 1 obligatoria sin fecha, 1 recomendada y 1 opcional sin fecha) y no he encontrado contradicciones.

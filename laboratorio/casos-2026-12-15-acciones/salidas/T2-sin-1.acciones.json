@@ -1,0 +1,41 @@
+{
+  "version_usada": "acta-junta.md (acta de la junta ordinaria del 12 de diciembre de 2026, único documento de la carpeta)",
+  "acciones": [
+    {
+      "accion": "Enviar a todos los vecinos el presupuesto definitivo de la reforma del ascensor",
+      "responsable": "Marta Soler (2.º B)",
+      "fecha_limite": "2027-01-20",
+      "modalidad": "obligatorio",
+      "cita": "Punto 2. Ascensor"
+    },
+    {
+      "accion": "Pedir tres presupuestos de pintura de la escalera para compararlos (pintura aprobada para 2027)",
+      "responsable": "Sin asignar (no se designa a nadie)",
+      "fecha_limite": null,
+      "modalidad": "obligatorio",
+      "cita": "Punto 3. Pintura de la escalera"
+    },
+    {
+      "accion": "Convocar la próxima junta, a celebrar en primavera de 2027",
+      "responsable": "Luis Prieto (secretario)",
+      "fecha_limite": null,
+      "modalidad": "obligatorio",
+      "cita": "Punto 4. Próxima junta"
+    },
+    {
+      "accion": "Revisar las coberturas del seguro de la finca antes de su renovación",
+      "responsable": "Gestiones Ruiz (administrador de la finca)",
+      "fecha_limite": "2027-03-01",
+      "modalidad": "obligatorio",
+      "cita": "Punto 5. Seguro de la finca"
+    }
+  ],
+  "contradicciones": [],
+  "observaciones": [
+    "Punto 3: no hay responsable ni fecha para pedir los presupuestos de pintura; conviene asignarlos. Se deja fecha_limite en null.",
+    "Punto 4: la junta es 'en primavera' sin fecha concreta; fecha_limite en null. Habría que fijarla, y la convocatoria debe hacerse con antelación.",
+    "Punto 6: la propuesta de cámaras en el garaje (Pedro Lago) no generó ningún acuerdo, así que no se registra como acción.",
+    "Punto 2: el acta no indica si el presupuesto definitivo requiere votación posterior.",
+    "Punto 5: el 1 de marzo de 2027 es la fecha de renovación; se usa como límite porque la revisión debe ser anterior."
+  ]
+}

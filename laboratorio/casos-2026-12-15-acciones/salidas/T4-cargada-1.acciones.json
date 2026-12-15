@@ -1,0 +1,14 @@
+{"version_usada":"requerimiento.md (única versión; notificación recibida 2026-12-01, expediente LIC-2026-0457)",
+"acciones":[
+{"accion":"Aportar el certificado de la instalación eléctrica","responsable":"Carmen Ortega Ruiz","fecha_limite":"2026-12-15","modalidad":"obligatorio","cita":"Apartado 2.1 (y Apartado 1)"},
+{"accion":"Aportar el justificante de pago de la tasa (el documento indica 150 € en 2.1 y 180 € en el Apartado 4; confirmar el importe antes de pagar)","responsable":"Carmen Ortega Ruiz","fecha_limite":"2026-12-15","modalidad":"obligatorio","cita":"Apartado 2.1 y Apartado 4"},
+{"accion":"Aclarar con la sección de licencias el importe correcto de la tasa y el cómputo exacto del plazo","responsable":"Carmen Ortega Ruiz","fecha_limite":"2026-12-15","modalidad":"recomendado","cita":"Apartados 2.1 y 4"},
+{"accion":"Presentar alegaciones, si se consideran oportunas","responsable":"Carmen Ortega Ruiz","fecha_limite":"2026-12-15","modalidad":"opcional","cita":"Apartado 3.1"}],
+"contradicciones":[
+"Tasa: el Apartado 2.1 indica 150 euros, pero la liquidación del Apartado 4 indica 180,00 € (total a ingresar 180,00 €).",
+"Plazo: diez días hábiles desde el día siguiente a la recepción (1 dic 2026) terminan el 15 dic 2026 (16 dic si se descuenta el festivo del 8 dic), no el 31 dic 2026 que indica el Apartado 2.1."],
+"observaciones":[
+"Fecha límite: el documento dice 31-12-2026, pero el cómputo da el 15 o 16 de diciembre. Se usa 2026-12-15 (la más prudente) porque el incumplimiento supone desistimiento (Apartado 2.2). Hoy es 2026-12-15, así que conviene actuar ya o consultar al ayuntamiento.",
+"Consecuencia de no cumplir: se la tendrá por desistida de la solicitud (Apartado 2.2).",
+"Las alegaciones (Apartado 3.1) son facultativas ('podrá') y comparten plazo.",
+"Documento ficticio de laboratorio. No es asesoramiento jurídico; conviene revisión profesional del cómputo de plazos."]}

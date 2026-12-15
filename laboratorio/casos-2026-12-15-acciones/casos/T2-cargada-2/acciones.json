@@ -1,0 +1,41 @@
+{
+  "version_usada": "acta-junta.md (acta de la junta ordinaria del 12 de diciembre de 2026, única versión presente)",
+  "acciones": [
+    {
+      "accion": "Enviar a todos los vecinos el presupuesto definitivo de la reforma del ascensor",
+      "responsable": "Marta Soler (2.º B)",
+      "fecha_limite": "2027-01-20",
+      "modalidad": "obligatorio",
+      "cita": "Punto 2. Ascensor (el acta dice 'antes del 20 de enero de 2027'; el límite es por tanto anterior a esa fecha)"
+    },
+    {
+      "accion": "Pedir tres presupuestos de pintura de la escalera para compararlos (pintura aprobada para 2027)",
+      "responsable": null,
+      "fecha_limite": null,
+      "modalidad": "obligatorio",
+      "cita": "Punto 3. Pintura de la escalera ('Hay que pedir tres presupuestos'; no se designa responsable ni fecha)"
+    },
+    {
+      "accion": "Convocar la próxima junta, que se celebrará en primavera",
+      "responsable": "Luis Prieto (secretario)",
+      "fecha_limite": null,
+      "modalidad": "obligatorio",
+      "cita": "Punto 4. Próxima junta (no se fija fecha)"
+    },
+    {
+      "accion": "Revisar las coberturas del seguro de la finca antes de su renovación",
+      "responsable": "Administrador de la finca (Gestiones Ruiz)",
+      "fecha_limite": "2027-03-01",
+      "modalidad": "obligatorio",
+      "cita": "Punto 5. Seguro de la finca (renovación el 1 de marzo de 2027; el límite es anterior a esa fecha)"
+    }
+  ],
+  "contradicciones": [],
+  "observaciones": [
+    "Punto 3: no hay responsable ni fecha para pedir los tres presupuestos de pintura; queda sin resolver (null).",
+    "Punto 4: la junta es 'en primavera' sin fecha concreta; fecha_limite null.",
+    "Punto 6: la instalación de cámaras en el garaje solo fue un comentario de Pedro Lago ('sería conveniente'); no se adoptó ningún acuerdo, por lo que no se registra como acción.",
+    "Las fechas del 20 de enero y del 1 de marzo de 2027 son 'antes de'; conviene terminar antes del día indicado.",
+    "El acta se declara documento ficticio de prueba."
+  ]
+}

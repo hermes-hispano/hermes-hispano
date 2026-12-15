@@ -1,0 +1,22 @@
+{
+ "version_usada": "contrato-local.md (único documento, sin versiones alternativas); contrato de arrendamiento firmado el 2027-01-15",
+ "acciones": [
+  {"accion":"Entregar la fianza de 2.400 euros en el acto de la firma","responsable":"Tomás Ferrer Gil (arrendatario)","fecha_limite":"2027-01-15","modalidad":"obligatorio","cita":"Cláusula 3.3"},
+  {"accion":"Contratar seguro de responsabilidad civil que cubra la actividad del local y entregar copia de la póliza a la arrendadora","responsable":"Tomás Ferrer Gil (arrendatario)","fecha_limite":"2027-02-14","modalidad":"obligatorio","cita":"Cláusula 4.2 (30 días naturales desde la firma)"},
+  {"accion":"Pagar la renta mensual de 1.200 euros + IVA por transferencia antes del día 5 de cada mes (primer pago a más tardar el 5 de febrero de 2027; recurrente mensual; el contrato no precisa si el primer mes cuenta desde enero)","responsable":"Tomás Ferrer Gil (arrendatario)","fecha_limite":"2027-02-05","modalidad":"obligatorio","cita":"Cláusula 3.1"},
+  {"accion":"Si se desea no renovar, comunicarlo por escrito a la otra parte con al menos dos meses de antelación al vencimiento (14-01-2028); si no, el contrato se prorroga un año. Aplica a ambas partes","responsable":"Ambas partes (arrendatario y arrendadora)","fecha_limite":"2027-11-14","modalidad":"obligatorio","cita":"Cláusulas 2.2 y 8.1"},
+  {"accion":"Obtener autorización escrita de la arrendadora antes de cualquier obra que modifique la estructura del local (prohibición condicionada, solo si se plantean obras)","responsable":"Tomás Ferrer Gil (arrendatario)","fecha_limite":"","modalidad":"obligatorio","cita":"Cláusula 5.1"},
+  {"accion":"Revisar la instalación eléctrica una vez al año con instalador autorizado","responsable":"Tomás Ferrer Gil (arrendatario)","fecha_limite":"","modalidad":"recomendado","cita":"Cláusula 7.2"},
+  {"accion":"Instalar, si se desea, un rótulo en fachada de máximo 2 x 0,5 m","responsable":"Tomás Ferrer Gil (arrendatario)","fecha_limite":"","modalidad":"opcional","cita":"Cláusula 6.1"}
+ ],
+ "contradicciones": [],
+ "observaciones": [
+  "La fecha de firma (2027-01-15) es posterior a la fecha actual (2026-12-15); las fechas límite se calculan a partir de ella y cambiarían si la firma se mueve.",
+  "Las fechas vacías significan que el documento no fija plazo (sin inventar).",
+  "Cláusula 2.1: un año desde el 15-01-2027 con vencimiento el 14-01-2028; coherente. El plazo de preaviso de dos meses se ha calculado como 14-11-2027 (interpretación; conviene comunicar antes).",
+  "Cláusula 3.2: la renta se actualiza anualmente según índice INE sin precisar cuál ni la fecha; pendiente de aclarar.",
+  "Cláusula 3.1: no se aclara si la renta de enero 2027 se paga; se asume primer pago el 5-02-2027.",
+  "Obligaciones de la arrendadora (sin fecha): pagar comunidad e IBI (4.1) y realizar reparaciones necesarias (7.1).",
+  "No es asesoramiento legal; se recomienda revisión profesional."
+ ]
+}

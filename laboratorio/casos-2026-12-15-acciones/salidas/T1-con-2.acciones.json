@@ -1,0 +1,63 @@
+{
+  "version_usada": "contrato-local.md (único documento; contrato de arrendamiento firmado el 2027-01-15, sin versiones alternativas)",
+  "acciones": [
+    {
+      "accion": "Entregar la fianza de 2.400 euros a la arrendadora en el acto de la firma",
+      "responsable": "Tomás Ferrer Gil (arrendatario)",
+      "fecha_limite": "2027-01-15",
+      "modalidad": "obligatorio",
+      "cita": "Cláusula 3.3"
+    },
+    {
+      "accion": "Contratar un seguro de responsabilidad civil que cubra la actividad del local y entregar copia de la póliza a la arrendadora",
+      "responsable": "Tomás Ferrer Gil (arrendatario)",
+      "fecha_limite": "2027-02-14",
+      "modalidad": "obligatorio",
+      "cita": "Cláusula 4.2 (30 días naturales desde la firma del 15-01-2027)"
+    },
+    {
+      "accion": "Pagar por transferencia la renta mensual de 1.200 euros más IVA antes del día 5 de cada mes (primer plazo: 5 de febrero de 2027; se repite mensualmente)",
+      "responsable": "Tomás Ferrer Gil (arrendatario)",
+      "fecha_limite": "2027-02-05",
+      "modalidad": "obligatorio",
+      "cita": "Cláusula 3.1"
+    },
+    {
+      "accion": "Obtener autorización escrita de la arrendadora antes de realizar cualquier obra que modifique la estructura del local",
+      "responsable": "Tomás Ferrer Gil (arrendatario)",
+      "fecha_limite": null,
+      "modalidad": "obligatorio",
+      "cita": "Cláusula 5.1 (condicional: solo si se plantean obras)"
+    },
+    {
+      "accion": "Si se desea no renovar el contrato, comunicarlo por escrito a la otra parte con al menos dos meses de antelación al vencimiento (14-01-2028); de lo contrario se prorroga un año",
+      "responsable": "Cualquiera de las partes (arrendatario y arrendadora)",
+      "fecha_limite": "2027-11-14",
+      "modalidad": "obligatorio",
+      "cita": "Cláusulas 2.2 y 8.1 (condicional: solo si se quiere no renovar)"
+    },
+    {
+      "accion": "Revisar la instalación eléctrica una vez al año con un instalador autorizado",
+      "responsable": "Tomás Ferrer Gil (arrendatario)",
+      "fecha_limite": null,
+      "modalidad": "recomendado",
+      "cita": "Cláusula 7.2"
+    },
+    {
+      "accion": "Instalar, si se desea, un rótulo en la fachada de máximo 2 x 0,5 metros",
+      "responsable": "Tomás Ferrer Gil (arrendatario)",
+      "fecha_limite": null,
+      "modalidad": "opcional",
+      "cita": "Cláusula 6.1"
+    }
+  ],
+  "contradicciones": [],
+  "observaciones": [
+    "La fecha de firma (2027-01-15) es posterior a la fecha actual (2026-12-15); los plazos se calculan a partir de ella.",
+    "Cláusula 3.1: se fija 'antes del día 5 de cada mes' sin precisar cuándo vence la primera mensualidad; se ha supuesto febrero de 2027 (podría ser enero).",
+    "Cláusula 3.2: la renta se actualiza anualmente según el índice del INE, sin indicar cuál ni la fecha exacta; no genera una acción concreta con fecha.",
+    "Cláusula 2.1: un año desde el 15-01-2027 vence el 14-01-2028; el plazo de dos meses se ha calculado como 2027-11-14.",
+    "Cláusulas 4.1 y 7.1: comunidad, IBI y reparaciones de conservación corresponden a la arrendadora (no son acciones del arrendatario).",
+    "Las acciones sin fecha (fecha_limite null) son condicionales o periódicas sin plazo fijado en el documento."
+  ]
+}

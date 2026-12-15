@@ -1,0 +1,1 @@
+He guardado `acciones.json` con 4 acciones, tomadas de la v2 del presupuesto (8.600 €, que anula la v1): Elena Varela debe aceptar por escrito antes del 10-01-2027 y pagar el anticipo de 3.440 €, y Reformas Duero debe entregar la obra el 15-02-2027. Las fechas del anticipo y del pago final son inferidas y están marcadas así en el archivo.

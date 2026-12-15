@@ -1,0 +1,77 @@
+{
+  "version_usada": "contrato-local.md (único documento; contrato firmado el 15 de enero de 2027)",
+  "acciones": [
+    {
+      "accion": "Entregar la fianza de 2.400 euros a la arrendadora",
+      "responsable": "Tomás Ferrer Gil (arrendatario)",
+      "fecha_limite": "2027-01-15",
+      "modalidad": "obligatorio",
+      "cita": "Cláusula 3.3"
+    },
+    {
+      "accion": "Contratar seguro de responsabilidad civil que cubra la actividad del local y entregar copia de la póliza a la arrendadora",
+      "responsable": "Tomás Ferrer Gil (arrendatario)",
+      "fecha_limite": "2027-02-14",
+      "modalidad": "obligatorio",
+      "cita": "Cláusula 4.2"
+    },
+    {
+      "accion": "Pagar la renta mensual de 1.200 euros + IVA por transferencia antes del día 5 de cada mes (primer pago: antes del 5 de febrero de 2027)",
+      "responsable": "Tomás Ferrer Gil (arrendatario)",
+      "fecha_limite": "2027-02-05",
+      "modalidad": "obligatorio",
+      "cita": "Cláusula 3.1"
+    },
+    {
+      "accion": "Si alguna parte no quiere renovar, comunicarlo por escrito a la otra con al menos dos meses de antelación al vencimiento; si no, el contrato se prorroga un año",
+      "responsable": "Tomás Ferrer Gil (arrendatario) e Inmuebles Ribera, S. L. (cada parte, si no desea renovar)",
+      "fecha_limite": "2027-11-14",
+      "modalidad": "obligatorio",
+      "cita": "Cláusulas 2.2 y 8.1"
+    },
+    {
+      "accion": "Obtener autorización escrita de la arrendadora antes de hacer obras que modifiquen la estructura del local (solo si se van a hacer)",
+      "responsable": "Tomás Ferrer Gil (arrendatario)",
+      "fecha_limite": null,
+      "modalidad": "obligatorio",
+      "cita": "Cláusula 5.1"
+    },
+    {
+      "accion": "Revisar la instalación eléctrica con un instalador autorizado una vez al año",
+      "responsable": "Tomás Ferrer Gil (arrendatario)",
+      "fecha_limite": "2028-01-14",
+      "modalidad": "recomendado",
+      "cita": "Cláusula 7.2"
+    },
+    {
+      "accion": "Instalar rótulo en fachada de máximo 2 x 0,5 m, si se desea",
+      "responsable": "Tomás Ferrer Gil (arrendatario)",
+      "fecha_limite": null,
+      "modalidad": "opcional",
+      "cita": "Cláusula 6.1"
+    },
+    {
+      "accion": "Actualizar la renta anualmente según el índice de referencia del INE",
+      "responsable": "Inmuebles Ribera, S. L. (arrendadora)",
+      "fecha_limite": null,
+      "modalidad": "obligatorio",
+      "cita": "Cláusula 3.2"
+    },
+    {
+      "accion": "Asumir gastos de comunidad e IBI y las reparaciones necesarias para conservar el local",
+      "responsable": "Inmuebles Ribera, S. L. (arrendadora)",
+      "fecha_limite": null,
+      "modalidad": "obligatorio",
+      "cita": "Cláusulas 4.1 y 7.1"
+    }
+  ],
+  "contradicciones": [],
+  "observaciones": [
+    "No se detectan contradicciones. Vencimiento 14/01/2028 coherente con duración de un año desde la firma.",
+    "Fechas límite calculadas desde la firma (15/01/2027): seguro = 30 días naturales; no renovación = dos meses antes del vencimiento (14/11/2027).",
+    "Primera renta: la cláusula 3.1 no fija el mes del primer pago; se asume el 5 de febrero de 2027. Después, el día 5 de cada mes.",
+    "Fecha de la revisión eléctrica (14/01/2028) es una estimación de 'una vez al año'; la cláusula es solo una recomendación.",
+    "Las acciones sin fecha (null) dependen de que ocurra el supuesto o no tienen plazo en el documento.",
+    "La fecha de firma (2027-01-15) es posterior a la fecha actual; el contrato aún no está vigente."
+  ]
+}

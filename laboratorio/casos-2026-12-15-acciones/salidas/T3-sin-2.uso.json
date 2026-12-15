@@ -1,0 +1,37 @@
+{
+  "estimated_cost_usd": 0.0294752,
+  "cost_status": "estimated",
+  "cost_source": "provider_models_api",
+  "input_tokens": 60474,
+  "output_tokens": 1318,
+  "cache_read_tokens": 56202,
+  "cache_write_tokens": 4262,
+  "reasoning_tokens": 136,
+  "total_tokens": 61792,
+  "api_calls": 4,
+  "model": "claude-sonnet-5-5",
+  "provider": "anthropic",
+  "session_id": "local-80b223a9400bc00be85c0274115b946c489501c123e78f996e0018a49e2c4148",
+  "completed": true,
+  "partial": false,
+  "interrupted": false,
+  "turn_exit_reason": "text_response(finish_reason=stop)",
+  "failed": false,
+  "service_tier": null,
+  "auxiliary": {
+    "api_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "reasoning_tokens": 0,
+    "estimated_cost_usd": 0,
+    "total_tokens": 0,
+    "by_task": {}
+  },
+  "total_including_auxiliary": {
+    "estimated_cost_usd": 0.0294752,
+    "total_tokens": 61792,
+    "api_calls": 4
+  }
+}

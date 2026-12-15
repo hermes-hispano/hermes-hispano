@@ -1,0 +1,37 @@
+{
+  "version_usada": "requerimiento.md (único documento; Requerimiento de subsanación, expediente LIC-2026-0457, notificado el 2026-12-01)",
+  "acciones": [
+    {
+      "accion": "Aportar el certificado de la instalación eléctrica",
+      "responsable": "Carmen Ortega Ruiz (interesada)",
+      "fecha_limite": "2026-12-15",
+      "modalidad": "obligatorio",
+      "cita": "Apartado 2.1 (con Apartado 1)"
+    },
+    {
+      "accion": "Aportar el justificante de pago de la tasa (el importe a pagar es 150 € según 2.1 o 180 € según Apartado 4; confirmar con el Ayuntamiento antes de pagar)",
+      "responsable": "Carmen Ortega Ruiz (interesada)",
+      "fecha_limite": "2026-12-15",
+      "modalidad": "obligatorio",
+      "cita": "Apartado 2.1 y Apartado 4"
+    },
+    {
+      "accion": "Presentar alegaciones, si la interesada lo considera oportuno",
+      "responsable": "Carmen Ortega Ruiz (interesada)",
+      "fecha_limite": "2026-12-15",
+      "modalidad": "opcional",
+      "cita": "Apartado 3.1"
+    }
+  ],
+  "contradicciones": [
+    "Importe de la tasa: el Apartado 2.1 dice 150 euros y la liquidación del Apartado 4 dice 180,00 euros (total a ingresar 180,00 €).",
+    "Plazo: el Apartado 2.1 fija diez días hábiles desde el día siguiente a la recepción (1-12-2026), pero indica como fin el 31-12-2026. Contados 10 días hábiles desde el 2-12-2026 el plazo acaba el 15-12-2026 (16-12-2026 si se excluye el festivo del 8 de diciembre), no el 31-12."
+  ],
+  "observaciones": [
+    "Se usa 2026-12-15 como fecha límite por prudencia: es la más temprana de los cómputos posibles. El 31-12-2026 que figura en el documento no concuerda con los diez días hábiles.",
+    "Si no se aporta la documentación en plazo, se tendrá a la interesada por desistida de su solicitud (Apartado 2.2).",
+    "Las alegaciones (3.1) tienen el mismo plazo que la subsanación.",
+    "El documento no indica el canal de presentación ni el medio de pago; conviene preguntar al Ayuntamiento.",
+    "No he verificado los festivos locales de Villanueva del Prado; el cómputo asume sábados, domingos y el festivo nacional del 8-12 como inhábiles."
+  ]
+}

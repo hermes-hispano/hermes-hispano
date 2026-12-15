@@ -1,0 +1,47 @@
+{
+ "con": {
+  "ejecuciones": 10,
+  "exito_pct": 100.0,
+  "comprobaciones": "60/60",
+  "calidad_media": 5.0,
+  "coste_medio_usd": 0.0329,
+  "tokens_entrada_medios": 60692,
+  "tokens_salida_medios": 1592,
+  "llamadas_medias": 4,
+  "segundos_medios": 37.2,
+  "cargo_habilidad": 0,
+  "texto_en_contexto": 0,
+  "fallos": [],
+  "nota_0_10": 9.95
+ },
+ "sin": {
+  "ejecuciones": 10,
+  "exito_pct": 100.0,
+  "comprobaciones": "60/60",
+  "calidad_media": 5.0,
+  "coste_medio_usd": 0.0327,
+  "tokens_entrada_medios": 60541,
+  "tokens_salida_medios": 1583,
+  "llamadas_medias": 4,
+  "segundos_medios": 35.8,
+  "cargo_habilidad": 0,
+  "texto_en_contexto": 0,
+  "fallos": [],
+  "nota_0_10": 10.0
+ },
+ "cargada": {
+  "ejecuciones": 10,
+  "exito_pct": 100.0,
+  "comprobaciones": "60/60",
+  "calidad_media": 5.0,
+  "coste_medio_usd": 0.0372,
+  "tokens_entrada_medios": 66735,
+  "tokens_salida_medios": 1604,
+  "llamadas_medias": 4,
+  "segundos_medios": 36.3,
+  "cargo_habilidad": 0,
+  "texto_en_contexto": 0,
+  "fallos": [],
+  "nota_0_10": 9.8
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "version_usada": "requerimiento.md (único documento; Requerimiento de subsanación, expediente LIC-2026-0457, notificación recibida el 2026-12-01)",
+  "acciones": [
+    {
+      "accion": "Aportar el certificado de la instalación eléctrica",
+      "responsable": "Carmen Ortega Ruiz",
+      "fecha_limite": "2026-12-15",
+      "modalidad": "obligatorio",
+      "cita": "Apartado 2.1 (plazo); Apartado 1 (hechos)"
+    },
+    {
+      "accion": "Aportar el justificante de pago de la tasa (importe a confirmar con el Ayuntamiento: 150 € según 2.1, 180 € según Apartado 4)",
+      "responsable": "Carmen Ortega Ruiz",
+      "fecha_limite": "2026-12-15",
+      "modalidad": "obligatorio",
+      "cita": "Apartado 2.1 y Apartado 4 (liquidación)"
+    },
+    {
+      "accion": "Presentar alegaciones, si se consideran oportunas",
+      "responsable": "Carmen Ortega Ruiz",
+      "fecha_limite": "2026-12-15",
+      "modalidad": "opcional",
+      "cita": "Apartado 3.1"
+    }
+  ],
+  "contradicciones": [
+    "Importe de la tasa: el Apartado 2.1 exige justificante de una tasa de 150 euros, pero la liquidación del Apartado 4 fija 180,00 euros.",
+    "Plazo: el Apartado 2.1 dice diez días hábiles desde el día siguiente a la recepción (1-12-2026) y a la vez 'hasta el 31 de diciembre de 2026'. Diez días hábiles desde el 2-12 terminan el 15-12-2026 (16-12 si se excluye el festivo del 8-12), no el 31-12."
+  ],
+  "observaciones": [
+    "Se usa 2026-12-15 como fecha límite por prudencia (el cómputo más temprano); la fecha literal del documento es 2026-12-31. Confirmar con el Ayuntamiento cuál rige; hoy es 2026-12-15, así que conviene presentar de inmediato.",
+    "Consecuencia de no cumplir en plazo: se tendrá por desistida la solicitud (Apartado 2.2).",
+    "Las alegaciones (3.1) tienen el mismo plazo que la subsanación.",
+    "El documento se declara ficticio (prueba de laboratorio)."
+  ]
+}

@@ -1,0 +1,17 @@
+{"version_usada":"requerimiento.md (único documento; notificación recibida el 2026-12-01)",
+"acciones":[
+{"accion":"Aportar el certificado de la instalación eléctrica del expediente LIC-2026-0457","responsable":"Carmen Ortega Ruiz","fecha_limite":"2026-12-16","modalidad":"obligatorio","cita":"Apartado 2.1"},
+{"accion":"Aportar el justificante de pago de la tasa (importe a aclarar: 150 € en 2.1 o 180 € en Apartado 4)","responsable":"Carmen Ortega Ruiz","fecha_limite":"2026-12-16","modalidad":"obligatorio","cita":"Apartado 2.1 y Apartado 4"},
+{"accion":"Presentar, si se desea, alegaciones dentro del mismo plazo","responsable":"Carmen Ortega Ruiz","fecha_limite":"2026-12-16","modalidad":"opcional","cita":"Apartado 3.1"},
+{"accion":"Pedir al Ayuntamiento que aclare el importe de la tasa y el plazo exacto antes de pagar","responsable":"Carmen Ortega Ruiz","fecha_limite":"2026-12-16","modalidad":"recomendado","cita":"Apartados 2.1 y 4"}
+],
+"contradicciones":[
+"Importe de la tasa: el apartado 2.1 indica 150 euros y la tabla del apartado 4 indica 180,00 euros (total a ingresar 180,00 €).",
+"Plazo: el apartado 2.1 habla de diez días hábiles desde el día siguiente a la recepción (1-12-2026), que acabarían hacia el 15-16 de diciembre de 2026 (16 si el 8 de diciembre es festivo), pero indica como fecha final el 31-12-2026, que no coincide."
+],
+"observaciones":[
+"La fecha_limite 2026-12-16 es el cálculo conservador de diez días hábiles (excluyendo sábados, domingos y el festivo del 8-12); la fecha escrita en el documento es 2026-12-31. Conviene confirmar con el Ayuntamiento y actuar cuanto antes.",
+"Consecuencia de no cumplir en plazo: se tendrá por desistida la solicitud (apartado 2.2).",
+"Dado que el importe es ambiguo, en caso de duda pagar el mayor (180 €) y conservar el justificante, o confirmar antes.",
+"El documento se declara ficticio (prueba de laboratorio)."
+]}

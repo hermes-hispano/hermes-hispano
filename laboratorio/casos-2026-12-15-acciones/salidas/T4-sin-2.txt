@@ -1,0 +1,1 @@
+Guardé `acciones.json` con 3 acciones para Carmen Ortega Ruiz: certificado eléctrico, justificante de la tasa y alegaciones opcionales. Hay 2 contradicciones: la tasa es de 150 € en el apartado 2.1 y de 180 € en el 4, y el plazo de diez días hábiles acaba el 15 o 16 de diciembre, no el 31 que indica el documento. Usé el 2026-12-15 como fecha límite.

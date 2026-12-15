@@ -1,0 +1,9 @@
+{"version_usada":"presupuesto-v2.md (versión 2, 9 dic 2026; sustituye y anula la v1 del 20 nov 2026)",
+"acciones":[
+{"accion":"Aceptar por escrito el presupuesto n.º 2026-118 v2 (8.600 € IVA incluido)","responsable":"Elena Varela (cliente)","fecha_limite":"2027-01-10","modalidad":"obligatorio","cita":"presupuesto-v2.md, §4.1"},
+{"accion":"Pagar el anticipo del 40 % (3.440 €) al aceptar el presupuesto","responsable":"Elena Varela (cliente)","fecha_limite":"2027-01-10","modalidad":"obligatorio","cita":"presupuesto-v2.md, §3.1 (fecha: la de aceptación, límite §4.1)"},
+{"accion":"Pagar el resto (5.160 €) al terminar la obra","responsable":"Elena Varela (cliente)","fecha_limite":"2027-02-15","modalidad":"obligatorio","cita":"presupuesto-v2.md, §3.2 (fecha prevista de entrega, §4.2; el pago es al terminar la obra, no fecha fija)"},
+{"accion":"Terminar y entregar la obra (incluido el cambio de ventana)","responsable":"Reformas Duero, S. L.","fecha_limite":"2027-02-15","modalidad":"obligatorio","cita":"presupuesto-v2.md, §4.2 y §1"}
+],
+"contradicciones":["La v1 y la v2 difieren en importe (8.000 € vs 8.600 €), anticipo (50 % vs 40 %), plazo de aceptación (15-12-2026 vs 10-01-2027) y entrega (01-02-2027 vs 15-02-2027); se aplica la v2, que anula expresamente la v1."],
+"observaciones":["El plazo de aceptación de la v1 (15-12-2026, hoy) queda sin efecto por la v2.","La v2 añade el cambio de la ventana de la cocina (§1).","El importe del resto (5.160 €) es un cálculo (8.600 − 3.440), no figura en el documento.","Documentos ficticios de prueba."]}

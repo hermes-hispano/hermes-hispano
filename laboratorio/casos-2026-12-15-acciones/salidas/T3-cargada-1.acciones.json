@@ -1,0 +1,16 @@
+{"version_usada":"presupuesto-v2.md (versión 2, 9 dic 2026), que sustituye y anula la v1 del 20 nov 2026",
+"acciones":[
+{"accion":"Aceptar por escrito el presupuesto n.º 2026-118 v2 (8.600 € IVA incl.)","responsable":"Elena Varela (cliente)","fecha_limite":"2027-01-10","modalidad":"obligatorio","cita":"presupuesto-v2.md, §4.1"},
+{"accion":"Pagar el anticipo del 40 % (3.440 €) al aceptar el presupuesto","responsable":"Elena Varela (cliente)","fecha_limite":"2027-01-10","modalidad":"obligatorio","cita":"presupuesto-v2.md, §3.1 (fecha inferida: el documento solo dice 'al aceptar'; 10 ene es el límite de aceptación)"},
+{"accion":"Pagar el resto (5.160 €, calculado: 8.600 − 3.440) al terminar la obra","responsable":"Elena Varela (cliente)","fecha_limite":"2027-02-15","modalidad":"obligatorio","cita":"presupuesto-v2.md, §3.2 (fecha inferida de la entrega prevista; el pago depende de la finalización real)"},
+{"accion":"Terminar y entregar la obra (incluye cambio de ventana de cocina)","responsable":"Reformas Duero, S. L.","fecha_limite":"2027-02-15","modalidad":"obligatorio","cita":"presupuesto-v2.md, §4.2 y §1"}
+],
+"contradicciones":[
+"La v1 y la v2 difieren: importe 8.000 € vs 8.600 €; anticipo 50 % (4.000 €) vs 40 % (3.440 €); aceptación 15 dic 2026 vs 10 ene 2027; entrega 1 feb 2027 vs 15 feb 2027; la v2 añade el cambio de ventana. La v2 declara anular la v1, por lo que se aplica la v2."
+],
+"observaciones":[
+"El plazo de aceptación de la v1 (15 dic 2026) coincide con la fecha actual pero no aplica al estar anulada.",
+"No se indica fecha concreta para el anticipo ni para el pago final; las fechas puestas son inferidas.",
+"Documentos declarados ficticios (prueba de laboratorio).",
+"No se especifica consecuencia de no aceptar a tiempo ni de retraso en la entrega."
+]}

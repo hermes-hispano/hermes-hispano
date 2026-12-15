@@ -1,0 +1,3 @@
+He guardado `acciones.json` con 7 acciones del contrato de arrendamiento (fianza, seguro, renta, no renovación, obras, rótulo, revisión eléctrica), sin contradicciones y con 6 observaciones; el JSON se valida.
+
+Algunas fechas son supuestos míos, y están anotadas en las observaciones. El primer pago de renta (2027-02-05) y el plazo de no renovación (2027-11-14) los he calculado yo. La firma es el 15/01/2027, posterior a hoy, así que todas las fechas dependen de ella. Dejé `fecha_limite` vacía en las acciones sin fecha en el contrato (obras, rótulo y revisión eléctrica).
