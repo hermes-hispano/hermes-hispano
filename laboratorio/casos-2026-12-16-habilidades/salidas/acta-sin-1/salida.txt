@@ -1,0 +1,5 @@
+He guardado el acta en `/srv/hh-lab/casos/acta-sin-1/acta.txt`.
+
+Recoge los asistentes, los cuatro puntos tratados, la próxima reunión y un resumen de tareas. Del texto de las notas he deducido dos cosas: la próxima reunión es a las 19:00 y en el mismo local, porque las notas dicen "misma hora" y no dan más detalles. El grupo de WhatsApp queda como pendiente y sin responsable, tal como figuraba en las notas.
+
+La carpeta ya tenía un `salida.txt` vacío. No lo he tocado. Si el acta debe ir ahí, dímelo y la copio.

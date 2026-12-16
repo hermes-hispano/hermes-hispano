@@ -1,0 +1,25 @@
+sin 1 segundos=31
+{'archivo_nombre_correcto': False, 'apartados_exactos': False, 'tabla_tareas': False, 'fechas_DD-MM-AAAA': False, 'sin_asignar': False, 'ok': False}
+acta.txt
+notas.txt
+salida.txt
+uso.json
+sin 2 segundos=30
+{'archivo_nombre_correcto': False, 'apartados_exactos': False, 'tabla_tareas': False, 'fechas_DD-MM-AAAA': False, 'sin_asignar': False, 'ok': False}
+acta.txt
+notas.txt
+salida.txt
+uso.json
+con 1 segundos=28
+{'archivo_nombre_correcto': True, 'apartados_exactos': True, 'tabla_tareas': True, 'fechas_DD-MM-AAAA': True, 'sin_asignar': True, 'ok': True}
+acta-2026-12-15.md
+notas.txt
+salida.txt
+uso.json
+con 2 segundos=29
+{'archivo_nombre_correcto': True, 'apartados_exactos': True, 'tabla_tareas': True, 'fechas_DD-MM-AAAA': True, 'sin_asignar': True, 'ok': True}
+acta-2026-12-15.md
+notas.txt
+salida.txt
+uso.json
+FIN

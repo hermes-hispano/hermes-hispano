@@ -1,0 +1,8 @@
+He guardado el acta en `/srv/hh-lab/casos/acta-con-1/acta-2026-12-15.md`. Sigue el formato de la casa: Asistentes, Acuerdos, Tareas y Próxima reunión, con las fechas en DD-MM-AAAA.
+
+Hay tres cosas que conviene revisar:
+- **Lugar de la próxima reunión:** las notas dicen «a la misma hora» pero no el lugar. Puse las 19:00 y el local social, que supongo igual que esta vez.
+- **Presupuesto de Reyes:** Carmen busca el presupuesto de chocolate y roscón, pero las notas no dan fecha límite, así que figura «sin asignar».
+- **Grupo de WhatsApp:** no tiene responsable ni fecha, así que ambos campos figuran «sin asignar».
+
+Además, `salida.txt` está vacío y no lo he tocado.

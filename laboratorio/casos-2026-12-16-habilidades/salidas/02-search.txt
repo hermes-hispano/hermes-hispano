@@ -1,0 +1,130 @@
+
+Searching for: meeting minutes
+                           Skills Hub — 25 result(s)                            
+┏━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━┓
+┃ Name             ┃ Description      ┃ Source  ┃ Trust     ┃ Identifier       ┃
+┡━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━┩
+│ Meeting Minutes  │ Use meeting      │ clawhub │ community │ meeting-minutes- │
+│                  │ minutes for      │         │           │ aipoch           │
+│                  │ other workflows  │         │           │                  │
+│                  │ that need        │         │           │                  │
+│                  │ structured...    │         │           │                  │
+│ Meeting Minutes  │ 会议纪要智能整 … │ clawhub │ community │ mtg-minutes-ai   │
+│ AI               │ 整理会议录音/文… │         │           │                  │
+│                  │ 2)               │         │           │                  │
+│                  │ 提取关键决策和 … │         │           │                  │
+│                  │ 3)               │         │           │                  │
+│                  │ 生成结构化会议 … │         │           │                  │
+│                  │ 4)...            │         │           │                  │
+│ Meeting Minutes  │ Extract action   │ clawhub │ community │ meeting-minutes- │
+│ AI               │ items,           │         │           │ ai               │
+│                  │ decisions, and   │         │           │                  │
+│                  │ key insights     │         │           │                  │
+│                  │ from meeti...    │         │           │                  │
+│ Meeting Minutes  │ Generate         │ clawhub │ community │ meeting-minutes- │
+│ CN               │ structured       │         │           │ cn               │
+│                  │ meeting minutes  │         │           │                  │
+│                  │ from templates,  │         │           │                  │
+│                  │ sync to ...      │         │           │                  │
+│ Meeting Minutes  │ Generate         │ clawhub │ community │ meeting-minutes- │
+│ Pro              │ concise,         │         │           │ pro              │
+│                  │ actionable       │         │           │                  │
+│                  │ meeting minutes  │         │           │                  │
+│                  │ for internal     │         │           │                  │
+│                  │ me...            │         │           │                  │
+│ Meeting Minutes  │ Read meeting     │ clawhub │ community │ meeting-minutes- │
+│ Retriever        │ minutes or notes │         │           │ retriever        │
+│                  │ from a local     │         │           │                  │
+│                  │ file path or     │         │           │                  │
+│                  │ URL,...          │         │           │                  │
+│ Meeting Minutes  │ Free basic       │ clawhub │ community │ meeting-minutes- │
+│ Task Extractor   │ version that     │         │           │ task-extractor   │
+│                  │ extracts         │         │           │                  │
+│                  │ actionable tasks │         │           │                  │
+│                  │ from meeti...    │         │           │                  │
+│ Meeting Minutes  │ Generate         │ clawhub │ community │ meeting-minutes- │
+│ Workflow         │ structured       │         │           │ workflow         │
+│                  │ meeting minutes  │         │           │                  │
+│                  │ from discussion  │         │           │                  │
+│                  │ notes, s...      │         │           │                  │
+│ Meeting Minutes  │ 将会议录音转写 … │ clawhub │ community │ meeting-minutes- │
+│ Zh               │ 适用于周例会、 … │         │           │ zh               │
+│ Meeting Minutes  │ Turn             │ clawhub │ community │ mochi-meeting-ac │
+│ and Action Items │ user-provided    │         │           │ tions            │
+│                  │ meeting text     │         │           │                  │
+│                  │ into             │         │           │                  │
+│                  │ evidence-cited   │         │           │                  │
+│                  │ minutes ...      │         │           │                  │
+│ Andara Meeting   │ Capture meeting  │ clawhub │ community │ andara-meeting-m │
+│ Minutes          │ summaries and    │         │           │ inutes           │
+│                  │ action items     │         │           │                  │
+│                  │ from voice or    │         │           │                  │
+│                  │ tex...           │         │           │                  │
+│ Audio Meeting    │ 熠小听 —         │ clawhub │ community │ audio-meeting-mi │
+│ Minutes          │ 会议录音自动转 … │         │           │ nutes            │
+│                  │ + AI总结 +       │         │           │                  │
+│                  │ 生成会议纪要HTM… │         │           │                  │
+│                  │ 将会议录音文件 … │         │           │                  │
+│ Auto Meeting     │ 会议纪要整理工 … │ clawhub │ community │ auto-meeting-min │
+│ Minutes          │                  │         │           │ utes             │
+│ Bytesagain       │ Record, manage,  │ clawhub │ community │ bytesagain-meeti │
+│ Meeting Minutes  │ and export       │         │           │ ng-minutes       │
+│                  │ meeting minutes  │         │           │                  │
+│                  │ in your          │         │           │                  │
+│                  │ terminal....     │         │           │                  │
+│ Cn Meeting       │ 会议纪要生成工 … │ clawhub │ community │ cn-meeting-minut │
+│ Minutes          │                  │         │           │ es               │
+│ Construction     │ Generate         │ clawhub │ community │ construction-mee │
+│ Meeting Minutes  │ structured       │         │           │ ting-minutes     │
+│ Generator        │ construction     │         │           │                  │
+│                  │ meeting minutes  │         │           │                  │
+│                  │ from rough ...   │         │           │                  │
+│ MeetingClaw -    │ 智能会议纪要生 … │ clawhub │ community │ meeting-claw     │
+│ Intelligent      │ 上传音频文件生 … │         │           │                  │
+│ Meeting Minutes  │                  │         │           │                  │
+│ Assistant        │                  │         │           │                  │
+│ Board Minutes    │ Write formal     │ clawhub │ community │ board-minutes    │
+│                  │ board meeting    │         │           │                  │
+│                  │ minutes from an  │         │           │                  │
+│                  │ agenda, notes,   │         │           │                  │
+│                  │ tr...            │         │           │                  │
+│ Government       │ Use for          │ clawhub │ community │ koompi-governmen │
+│                  │ government and   │         │           │ t                │
+│                  │ public sector    │         │           │                  │
+│                  │ workflows —      │         │           │                  │
+│                  │ formal docu...   │         │           │                  │
+│ JT Meeting       │ Pure prompt      │ clawhub │ community │ jt-meeting-summa │
+│ Summary          │ guidance for     │         │           │ ry               │
+│                  │ generating       │         │           │                  │
+│                  │ faithful meeting │         │           │                  │
+│                  │ and cal...       │         │           │                  │
+│ Meeting Copilot  │ 会议运营 Copilo… │ clawhub │ community │ meeting-copilot  │
+│                  │ — 支持会前       │         │           │                  │
+│                  │ briefing         │         │           │                  │
+│                  │ 生成、会中结构 … │         │           │                  │
+│                  │ follow-up ...    │         │           │                  │
+│ Meeting Notes    │ Generate         │ clawhub │ community │ zcx-meeting-note │
+│                  │ structured       │         │           │ s                │
+│                  │ meeting minutes  │         │           │                  │
+│                  │ from transcripts │         │           │                  │
+│                  │ or raw ...       │         │           │                  │
+│ Meeting QA To    │ Read meeting     │ clawhub │ community │ meeting-minutes- │
+│ Audio            │ minutes, produce │         │           │ qa-tts           │
+│                  │ a short summary  │         │           │                  │
+│                  │ with the         │         │           │                  │
+│                  │ curre...         │         │           │                  │
+│ Minutes Sync     │ Generate         │ clawhub │ community │ minutes-sync     │
+│                  │ structured       │         │           │                  │
+│                  │ meeting minutes  │         │           │                  │
+│                  │ with Feishu      │         │           │                  │
+│                  │ sync. Use wh...  │         │           │                  │
+│ Official Doc     │ 公文写作助手。 … │ clawhub │ community │ official-doc     │
+│                  │ document...      │         │           │                  │
+└──────────────────┴──────────────────┴─────────┴───────────┴──────────────────┘
+Use: hermes skills inspect <identifier> to preview, hermes skills install 
+<identifier> to install (--json for scripting)
+
+
+real	0m8.761s
+user	0m6.472s
+sys	0m1.074s

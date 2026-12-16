@@ -1,0 +1,16 @@
+Creé la habilidad `respuesta-presupuesto`. Cuando le pidas contestar a un cliente que quiere un presupuesto, la respuesta hará lo siguiente:
+
+- Saluda al cliente por su nombre.
+- Confirma lo que ha pedido.
+- Dice que el presupuesto llega en 48 horas.
+- Firma como «Taller Ruiz».
+
+Añadí tres cosas que no pediste:
+
+- **Datos que faltan:** si falta el nombre del cliente o lo que pide, te lo pregunto en vez de inventarlo.
+- **Sin extras:** no añado precios, descuentos ni otros compromisos.
+- **Idioma:** respondo en el del cliente, y en español por defecto.
+
+También incluí un ejemplo de respuesta.
+
+El primer intento falló porque la descripción era demasiado larga, así que la acorté. La herramienta avisó de que faltan campos opcionales (versión, autor, licencia, etiquetas y una sección «When to Use»). No los añadí, y la habilidad se guardó igualmente.

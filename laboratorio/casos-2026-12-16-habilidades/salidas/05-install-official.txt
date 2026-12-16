@@ -1,0 +1,24 @@
+
+Fetching: official/research/llm-wiki
+Quarantined to .hub/quarantine/llm-wiki-z_bagsk3/llm-wiki
+Running security scan...
+Scan: llm-wiki (official/builtin)  Verdict: CAUTION
+  HIGH     privilege_escalation SKILL.md:482                   "sudo loginctl 
+enable-linger $USER"
+  MEDIUM   persistence    SKILL.md:462                   "# 
+~/.config/systemd/user/obsidian-wiki-sync.service"
+  MEDIUM   supply_chain   SKILL.md:441                   "npm install -g 
+obsidian-headless"
+
+Decision: ALLOWED — Allowed (builtin source, caution verdict)
+Scan provenance: fresh; scanner skills-guard-v18; hash 
+sha256:c85d99628bde978d0c4663141fa5c78db424fea5189f65ec5e06cc9705c59ec0
+Source: official/research/llm-wiki; scanned 2026-12-16T09:14:05.485887+00:00; 
+rules: sudo_usage, systemd_service, unpinned_npm_install
+Installed: research/llm-wiki
+Files: SKILL.md, references/typed-graph.md
+
+
+real	0m6.578s
+user	0m5.932s
+sys	0m0.634s

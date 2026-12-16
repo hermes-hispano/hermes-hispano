@@ -1,0 +1,21 @@
+Resolving 'meeting-minutes-ai'...
+Resolved to: meeting-minutes-ai
+
+Fetching: meeting-minutes-ai
+Quarantined to .hub/quarantine/meeting-minutes-ai-xttz7pqn/meeting-minutes-ai
+Running security scan...
+Scan: meeting-minutes-ai (@wulaosiji/meeting-minutes-ai/community)  Verdict: 
+SAFE
+Decision: ALLOWED — Allowed (community source, safe verdict)
+Scan provenance: fresh; scanner skills-guard-v18; hash 
+sha256:0a38be3d740ccd085f07c956cb0c1894f493bfc4f9e6f2c92caa2771112800bf
+Source: @wulaosiji/meeting-minutes-ai; scanned 2026-12-16T09:14:27.510895+00:00;
+rules: none
+Installed: meeting-minutes-ai
+Files: README.md, requirements.txt, scripts/extract_minutes.py, skill-card.md, 
+SKILL.md, _meta.json
+
+
+real	0m9.036s
+user	0m7.234s
+sys	0m0.846s

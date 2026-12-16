@@ -1,0 +1,9 @@
+                          Installed Skills                           
+┏━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┓
+┃ Name                  ┃ Category      ┃ Source ┃ Trust ┃ Status   ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━━━━┩
+│ respuesta-presupuesto │               │ local  │ local │ enabled  │
+│ acta-reunion          │ productividad │ local  │ local │ disabled │
+└───────────────────────┴───────────────┴────────┴───────┴──────────┘
+0 hub-installed, 0 builtin, 2 local — 1 enabled, 1 disabled
+

@@ -1,0 +1,4 @@
+Uninstalled 'meeting-minutes-ai' from meeting-minutes-ai
+
+Uninstalled 'llm-wiki' from research/llm-wiki
+

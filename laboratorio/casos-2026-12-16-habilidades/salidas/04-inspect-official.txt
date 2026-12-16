@@ -1,0 +1,73 @@
+
+╭────────────────────────────── Skill: llm-wiki ───────────────────────────────╮
+│ Name: llm-wiki                                                               │
+│ Description: Karpathy's LLM Wiki: build/query interlinked markdown KB.       │
+│ Source: official                                                             │
+│ Trust: official                                                              │
+│ Identifier: official/research/llm-wiki                                       │
+│ Tags: wiki, knowledge-base, research, notes, markdown, rag-alternative       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────── SKILL.md Preview ──────────────────────────────╮
+│ ---                                                                          │
+│ name: llm-wiki                                                               │
+│ description: "Karpathy's LLM Wiki: build/query interlinked markdown KB."     │
+│ version: 2.2.0                                                               │
+│ author: Hermes Agent                                                         │
+│ license: MIT                                                                 │
+│ platforms:                                                                   │
+│ metadata:                                                                    │
+│   hermes:                                                                    │
+│     tags:                                                                    │
+│     category: research                                                       │
+│     related_skills:                                                          │
+│ ---                                                                          │
+│                                                                              │
+│ # Karpathy's LLM Wiki                                                        │
+│                                                                              │
+│ Build and maintain a persistent, compounding knowledge base as interlinked   │
+│ markdown files.                                                              │
+│ Based on [Andrej Karpathy's LLM Wiki                                         │
+│ pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). │
+│                                                                              │
+│ Unlike traditional RAG (which rediscovers knowledge from scratch per query), │
+│ the wiki                                                                     │
+│ compiles knowledge once and keeps it current. Cross-references are already   │
+│ there.                                                                       │
+│ Contradictions have already been flagged. Synthesis reflects everything      │
+│ ingested.                                                                    │
+│                                                                              │
+│ **Division of labor:** The human curates sources and directs analysis. The   │
+│ agent                                                                        │
+│ summarizes, cross-references, files, and maintains consistency.              │
+│                                                                              │
+│ ## When This Skill Activates                                                 │
+│                                                                              │
+│ Use this skill when the user:                                                │
+│ - Asks to create, build, or start a wiki or knowledge base                   │
+│ - Asks to ingest, add, or process a source into their wiki                   │
+│ - Asks a question and an existing wiki is present at the configured path     │
+│ - Asks to lint, audit, or health-check their wiki                            │
+│ - References their wiki, knowledge base, or "notes" in a research context    │
+│ - Asks for typed relations, multi-hop questions, or merging duplicate        │
+│ entities in their                                                            │
+│   wiki (opt-in graph mode, see Core Operations § 4)                          │
+│                                                                              │
+│ ## Wiki Location                                                             │
+│                                                                              │
+│ **Location:** Set via `WIKI_PATH` environment variable (e.g. in              │
+│ `${HERMES_HOME:-~/.hermes}/.env`).                                           │
+│                                                                              │
+│ If unset, defaults to `~/wiki`.                                              │
+│                                                                              │
+│ ```bash                                                                      │
+│ WIKI="${WIKI_PATH:-$HOME/wiki}"                                              │
+│ ```                                                                          │
+│                                                                              │
+│ The wiki is just a directory of markdown files — open it in Obsidian, VS     │
+│ Code, or                                                                     │
+│ any editor. No database, no special tooling required.                        │
+│                                                                              │
+│                                                                              │
+│ ... (469 more lines)                                                         │
+╰─────────────────── hermes skills install <id> to install ────────────────────╯
+

@@ -1,0 +1,5 @@
+He guardado el acta en `/srv/hh-lab/casos/acta-con-2/acta-2026-12-15.md`, con el formato de la skill `acta-reunion`.
+
+Dos cosas que decidí al escribirla:
+- **Lugar de la próxima reunión:** las notas solo dicen "a la misma hora". Puse el local social, que es donde fue esta reunión. Corrígelo si no es así.
+- **Datos sin asignar:** la tarea de Carmen (presupuesto de chocolate y roscón) no tiene fecha límite en las notas. La del grupo de WhatsApp no tiene responsable ni fecha. En ambos casos puse «sin asignar».

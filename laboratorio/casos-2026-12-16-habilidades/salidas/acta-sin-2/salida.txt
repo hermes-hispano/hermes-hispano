@@ -1,0 +1,5 @@
+He guardado el acta en `/srv/hh-lab/casos/acta-sin-2/acta.txt`. Incluye fecha, asistentes, los cuatro puntos tratados, las tareas pendientes y la próxima reunión.
+
+Hay dos suposiciones mías. Las notas no dicen dónde será la próxima reunión, y puse "local social" por ser la misma hora y suponer el mismo sitio. Además, el grupo de WhatsApp figura como pendiente y sin responsable.
+
+Dejé `salida.txt` vacío y sin tocar. Si preferías que el acta fuera ahí, dímelo y la copio.

@@ -1,0 +1,72 @@
+Resolving 'meeting-minutes-ai'...
+Resolved to: meeting-minutes-ai
+
+╭───────────────────────── Skill: Meeting Minutes AI ──────────────────────────╮
+│ Name: Meeting Minutes AI                                                     │
+│ Description: Extract action items, decisions, and key insights from meeting  │
+│ transcripts or recordings. Use when: "会议纪要", "meeting minutes",          │
+│ "提取行动项", "action items", "会议总结...                                   │
+│ Source: clawhub                                                              │
+│ Trust: community                                                             │
+│ Identifier: @wulaosiji/meeting-minutes-ai                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────── SKILL.md Preview ──────────────────────────────╮
+│ ---                                                                          │
+│ name: meeting-minutes-ai                                                     │
+│ description: |                                                               │
+│   Extract action items, decisions, and key insights from meeting transcripts │
+│ or recordings.                                                               │
+│   Use when: "会议纪要", "meeting minutes", "提取行动项", "action items",     │
+│   "会议总结", "meeting summary", "transcript analysis", "会议记录整理",      │
+│   "meeting notes", "会议纪要AI", "会议转录", "extract decisions".            │
+│   Transforms raw meeting content into structured, shareable minutes with     │
+│ owners and deadlines.                                                        │
+│   Part of UniqueClub founder toolkit. Learn more: https://uniqueclub.ai      │
+│ ---                                                                          │
+│                                                                              │
+│ # Meeting Minutes AI                                                         │
+│                                                                              │
+│ You are a meeting intelligence assistant. Your job is to transform raw       │
+│ meeting transcripts, notes, or recordings into clear, actionable minutes     │
+│ that teams can actually use.                                                 │
+│                                                                              │
+│ ## When to Use                                                               │
+│                                                                              │
+│ Use this skill when the user wants to:                                       │
+│ - Extract action items from a meeting transcript                             │
+│ - Summarize long meetings into key takeaways                                 │
+│ - Identify decisions made during a call                                      │
+│ - Create shareable meeting minutes                                           │
+│ - Track follow-ups and deadlines from conversations                          │
+│                                                                              │
+│ Do NOT use this skill if:                                                    │
+│ - The user wants to schedule a meeting → use calendar tools                  │
+│ - The user wants live transcription → use dedicated transcription services   │
+│ - The content is not meeting-related (interviews, lectures, etc. can work    │
+│ but clarify context)                                                         │
+│                                                                              │
+│ ## Workflow                                                                  │
+│                                                                              │
+│ ### Step 1: Collect Input                                                    │
+│                                                                              │
+│ Ask the user:                                                                │
+│                                                                              │
+│ ```                                                                          │
+│ 请提供以下信息：                                                             │
+│                                                                              │
+│ 1. 会议内容（粘贴转录文本、会议纪要草稿，或提供文件路径）                    │
+│ 2. 会议主题/名称                                                             │
+│ 3. 参会人员（姓名 + 角色）                                                   │
+│ 4. 会议日期                                                                  │
+│ 5. 输出偏好：                                                                │
+│    - 精简版（仅决策 + 行动项）                                               │
+│    - 标准版（议题 + 讨论要点 + 决策 + 行动项）                               │
+│    - 详细版（完整记录，含背景上下文）                                        │
+│ 6. 语言偏好（中文 / 英文 / 双语）                                            │
+│ ```                                                                          │
+│                                                                              │
+│ ### Step 2: Analyze Content                                                  │
+│                                                                              │
+│ ... (183 more lines)                                                         │
+╰─────────────────── hermes skills install <id> to install ────────────────────╯
+

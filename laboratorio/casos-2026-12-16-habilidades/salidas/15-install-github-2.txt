@@ -1,0 +1,11 @@
+
+Fetching: anthropics/skills/skills/docx
+Error: Could not download 'anthropics/skills/skills/docx'.
+Hint: GitHub API rate limit exhausted (unauthenticated: 60 requests/hour).
+Set GITHUB_TOKEN in your .env or install the gh CLI and run gh auth login to 
+raise the limit to 5,000/hr.
+
+
+real	1m6.306s
+user	0m4.787s
+sys	0m0.642s

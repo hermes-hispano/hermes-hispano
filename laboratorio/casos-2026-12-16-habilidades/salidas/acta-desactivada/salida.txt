@@ -1,0 +1,5 @@
+He guardado el acta en `/srv/hh-lab/casos/acta-desactivada/acta.txt`.
+
+Recoge los asistentes, los cuatro asuntos tratados, las tareas con su responsable y la próxima reunión (12 de enero de 2027, a las 19:00). El grupo de WhatsApp figura como pendiente y sin responsable, tal como decían las notas. No añadí nada que no estuviera en ellas.
+
+En la carpeta también hay un `salida.txt` vacío. No lo he tocado.

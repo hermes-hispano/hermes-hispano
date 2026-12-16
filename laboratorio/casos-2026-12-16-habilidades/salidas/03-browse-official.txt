@@ -1,0 +1,111 @@
+
+Skills Hub — Browse — official  (142 skills loaded, page 1/8)
+★ 142 official optional skill(s) from Nous Research
+
+┏━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━━┓
+┃    # ┃ Name         ┃ Description  ┃ Source       ┃ Trust      ┃ Identifier  ┃
+┡━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━━┩
+│    1 │ 1password    │ Set up op    │ official     │ ★ official │ official/se │
+│      │              │ CLI, sign    │              │            │ curity/1pas │
+│      │              │ in, and read │              │            │ sword       │
+│      │              │ or inject    │              │            │             │
+│      │              │ s...         │              │            │             │
+│    2 │ 3-statement… │ Build        │ official     │ ★ official │ official/fi │
+│      │              │ integrated   │              │            │ nance/3-sta │
+│      │              │ IS/BS/CF     │              │            │ tement-mode │
+│      │              │ financial    │              │            │ l           │
+│      │              │ workbook...  │              │            │             │
+│    3 │ accelerate   │ Run PyTorch  │ official     │ ★ official │ official/ml │
+│      │              │ training     │              │            │ ops/acceler │
+│      │              │ across GPUs  │              │            │ ate         │
+│      │              │ with         │              │            │             │
+│      │              │ minima...    │              │            │             │
+│    4 │ actual-setup │ Set up       │ official     │ ★ official │ official/de │
+│      │              │ Actual       │              │            │ vops/actual │
+│      │              │ Computer     │              │            │ -setup      │
+│      │              │ (actual.inc) │              │            │             │
+│      │              │ inferenc...  │              │            │             │
+│    5 │ adversarial… │ Roleplay a   │ official     │ ★ official │ official/do │
+│      │              │ hostile user │              │            │ gfood/adver │
+│      │              │ to find and  │              │            │ sarial-ux-t │
+│      │              │ triage U...  │              │            │ est         │
+│    6 │ agent-merge… │ Neutral      │ official     │ ★ official │ official/au │
+│      │              │ arbiter for  │              │            │ tonomous-ai │
+│      │              │ merge        │              │            │ -agents/age │
+│      │              │ conflicts    │              │            │ nt-merge-co │
+│      │              │ between ...  │              │            │ nflict-arbi │
+│      │              │              │              │            │ ter         │
+│    7 │ agentmail    │ Use when an  │ official     │ ★ official │ official/em │
+│      │              │ agent needs  │              │            │ ail/agentma │
+│      │              │ AgentMail    │              │            │ il          │
+│      │              │ CLI email    │              │            │             │
+│      │              │ ...          │              │            │             │
+│    8 │ ai-presente… │ Make a       │ official     │ ★ official │ official/cr │
+│      │              │ verified AI  │              │            │ eative/ai-p │
+│      │              │ presenter    │              │            │ resenter-vi │
+│      │              │ video from   │              │            │ deo         │
+│      │              │ scri...      │              │            │             │
+│    9 │ anatomy      │ Explain an   │ official     │ ★ official │ official/cr │
+│      │              │ idea as an   │              │            │ eative/anat │
+│      │              │ interactive  │              │            │ omy         │
+│      │              │ isometric    │              │            │             │
+│      │              │ ...          │              │            │             │
+│   10 │ antigravity… │ Operate the  │ official     │ ★ official │ official/au │
+│      │              │ Antigravity  │              │            │ tonomous-ai │
+│      │              │ CLI (agy):   │              │            │ -agents/ant │
+│      │              │ plugins, ... │              │            │ igravity-cl │
+│      │              │              │              │            │ i           │
+│   11 │ ascii-art    │ ASCII art:   │ official     │ ★ official │ official/cr │
+│      │              │ pyfiglet,    │              │            │ eative/asci │
+│      │              │ cowsay,      │              │            │ i-art       │
+│      │              │ boxes,       │              │            │             │
+│      │              │ image-to...  │              │            │             │
+│   12 │ ast-grep     │ AST-aware    │ official     │ ★ official │ official/so │
+│      │              │ structural   │              │            │ ftware-deve │
+│      │              │ code search  │              │            │ lopment/ast │
+│      │              │ and          │              │            │ -grep       │
+│      │              │ rewrite...   │              │            │             │
+│   13 │ auteur       │ Design and   │ official     │ ★ official │ official/cr │
+│      │              │ build        │              │            │ eative/aute │
+│      │              │ cinematic,   │              │            │ ur          │
+│      │              │ award-level  │              │            │             │
+│      │              │ web ...      │              │            │             │
+│   14 │ axolotl      │ Axolotl:     │ official     │ ★ official │ official/ml │
+│      │              │ YAML LLM     │              │            │ ops/trainin │
+│      │              │ fine-tuning  │              │            │ g/axolotl   │
+│      │              │ (LoRA, DPO,  │              │            │             │
+│      │              │ GR...        │              │            │             │
+│   15 │ baoyu-artic… │ Article      │ official     │ ★ official │ official/cr │
+│      │              │ illustratio… │              │            │ eative/baoy │
+│      │              │ type × style │              │            │ u-article-i │
+│      │              │ × palett...  │              │            │ llustrator  │
+│   16 │ baoyu-comic  │ Knowledge    │ official     │ ★ official │ official/cr │
+│      │              │ comics       │              │            │ eative/baoy │
+│      │              │ (知识漫画):  │              │            │ u-comic     │
+│      │              │ educational, │              │            │             │
+│      │              │ biogra...    │              │            │             │
+│   17 │ bioinformat… │ Gateway to   │ official     │ ★ official │ official/re │
+│      │              │ 400+         │              │            │ search/bioi │
+│      │              │ genomics and │              │            │ nformatics  │
+│      │              │ computation… │              │            │             │
+│      │              │ b...         │              │            │             │
+│   18 │ blackbox     │ Delegate     │ official     │ ★ official │ official/au │
+│      │              │ coding tasks │              │            │ tonomous-ai │
+│      │              │ to the       │              │            │ -agents/bla │
+│      │              │ Blackbox AI  │              │            │ ckbox       │
+│      │              │ mul...       │              │            │             │
+│   19 │ blogwatcher  │ Monitor      │ official     │ ★ official │ official/re │
+│      │              │ blogs and    │              │            │ search/blog │
+│      │              │ RSS/Atom     │              │            │ watcher     │
+│      │              │ feeds via    │              │            │             │
+│      │              │ blogwat...   │              │            │             │
+│   20 │ box          │ Box manages  │ official     │ ★ official │ official/pr │
+│      │              │ cloud files, │              │            │ oductivity/ │
+│      │              │ sharing,     │              │            │ box         │
+│      │              │ search,      │              │            │             │
+│      │              │ an...        │              │            │             │
+└──────┴──────────────┴──────────────┴──────────────┴────────────┴─────────────┘
+  --page 2 → next
+Tip: 'hermes skills inspect <identifier>' to preview, 'hermes skills install 
+<identifier>' to install, 'hermes skills search <query>' to search deeper
+
