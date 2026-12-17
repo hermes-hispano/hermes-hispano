@@ -1,0 +1,5 @@
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B3 && ls -la && cat politica.md && find contratos -type f | sort && wc -c $(find contratos -type f)"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B3/contratos && for f in $(ls | head -16); do echo \"=== $f\"; cat $f; done"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B3/contratos && for f in $(ls | sed -n 17,32p); do echo \"=== $f\"; cat $f; done"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B3/contratos && for f in $(ls | sed -n 33,48p); do echo \"=== $f\"; cat $f; done"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B3/contratos && ls | wc -l; for f in *.md; do r=$(grep -o 'periodos[a-z ]* de [0-9]* meses' $f); p=$(grep -o 'penalización del [0-9]*' $f); d=$(grep -o 'situados en [^,]*, [a-z ]*[^.]*' $f | head -1); echo \"$f | $r | $p | $d\"; done | grep -v -E 'de (6|12) meses \\| penalización del (5|10|15|20) \\| situados en [^(]*\\([^)]*\\), dentro del Espacio'"}

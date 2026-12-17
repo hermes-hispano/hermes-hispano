@@ -1,0 +1,7 @@
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B2; ls -la; ls -la contratos | head -100; wc -c politica.md; find contratos -type f | wc -l"}
+[read_file] {"path": "/srv/hh-lab/casos/revision/B2/politica.md"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B2/contratos; for f in *.md; do echo \"=== $f\"; cat \"$f\"; done"}
+[search_files] {"pattern": "^=== contrato-(ebro|rio)", "path": "/srv/hh-lab/home/.hermes/cache/terminal-output/out-1797498566-46570-f230.log"}
+[read_file] {"path": "/srv/hh-lab/home/.hermes/cache/terminal-output/out-1797498566-46570-f230.log", "offset": 298, "limit": 420}
+[read_file] {"path": "/srv/hh-lab/home/.hermes/cache/terminal-output/out-1797498566-46570-f230.log", "offset": 718, "limit": 420}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B2/contratos; grep -L \"dentro del Espacio Económico Europeo\" *.md; grep -ho \"periodos[a-z ]* de [0-9]* meses\" *.md | sort | uniq -c; grep -ho \"penalización del [0-9]* %\" *.md | sort | uniq -c"}

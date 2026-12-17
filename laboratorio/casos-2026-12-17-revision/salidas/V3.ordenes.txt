@@ -1,0 +1,5 @@
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/V3; ls -la; ls -laR contratos | head -100; cat politica.md"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/V3/contratos; cat contrato-acme* contrato-albor*; echo ======; ls | wc -l"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/V3/contratos; for f in *.md; do echo \"### $f\"; sed -n '/^## 2/,/^## 3/p;/^## 4/,/^## 6/p' $f | grep -v '^## [36]' | grep -v '^$'; done"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/V3/contratos; grep -h '^## ' *.md | sort | uniq -c; echo; cat contrato-duero-backup.md; grep -il 'fuera del\\|EEE\\|Singapur\\|Estados Unidos\\|prórroga\\|anexo\\|adenda\\|modific' *.md | head -60"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/V3/contratos; for f in *.md; do echo \"$f $(grep -vc '^$' $f)\"; done | awk '{print $2}' | sort | uniq -c; grep -il 'meses\\|años' *.md | wc -l; grep -h 'renovar\\|prorrog' *.md | grep -v 'se renovará automáticamente por periodos de \\(6\\|12\\) meses' "}

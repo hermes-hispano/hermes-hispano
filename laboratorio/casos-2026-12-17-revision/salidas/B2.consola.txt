@@ -1,0 +1,27 @@
+Tres de los 48 contratos tienen alguna cláusula de riesgo según politica.md. He leído los 48 enteros.
+
+**Contratos de riesgo**
+
+1. **contrato-norte-vending.md** (CT-2026-198, Norte Vending), cláusula 2, Duración y renovación. Se renueva automáticamente por periodos sucesivos de 36 meses. La política (condición 1) marca como riesgo cualquier renovación automática superior a 12 meses.
+
+2. **contrato-marea-hosting.md** (CT-2026-359, Marea Hosting), cláusula 4, Rescisión anticipada. La penalización es del 35 % del importe pendiente. La política (condición 2) fija el límite en el 20 %.
+
+3. **contrato-umbria-archivo.md** (CT-2026-415, Umbria Archivo), cláusula 5, Datos personales. Los datos de la empresa se alojan y tratan en servidores de Singapur, fuera del EEE. El contrato dice expresamente "sin cláusulas contractuales tipo ni otra garantía adicional". La política (condición 3) lo marca como riesgo. Esa cláusula cita el artículo 28 del RGPD, pero eso no sustituye a las cláusulas tipo ni a otra garantía de transferencia.
+
+Los otros 45 contratos no incumplen ninguna de las tres condiciones. Ninguno de los tres contratos de riesgo falla en más de una condición.
+
+**Casos límite que no marco como riesgo**
+
+- Penalización del 20 % justo: Alcor Correduría, Bahía Reprografía, Delta Seguridad, Ebro Energía, Faro Mensajería, Iberia Mantenimiento, Kappa Formación, Laurel Analítica, Lince Software, Mirador Imprenta, Quijote Traducciones, Salinas Fotografía, Tajo Asesoría, Umbría Archivo, Valle Uniformes, Xàtiva Eventos y Yunque Ferretería. Umbría Archivo ya está en la lista de riesgo, pero por los datos.
+- Renovación de 12 meses justos: 31 contratos. La política dice expresamente que no es riesgo. Los 16 restantes, salvo Norte Vending, renuevan por 6 meses.
+
+**Alcance de la revisión**
+
+- Leí politica.md completo y los 48 ficheros de contratos/, que son todos los que hay en la carpeta (48 archivos .md, sin subcarpetas).
+- Los abrí con `cat` en una sola tirada. La salida salió truncada y se perdió la parte central, de contrato-ebro-energia a contrato-rio-agua. Esa parte la leí después entera desde el log, página a página. Del contrato de Rio Agua me faltó solo la frase inicial de la cláusula 3, que no afecta a ninguna condición de la política.
+- Hice la comprobación a mano, contrato por contrato, sobre las cláusulas 2 (renovación), 4 (rescisión) y 5 (datos). Después la contrasté con un grep sobre los 48 ficheros:
+  - Solo Umbría Archivo carece de la expresión "dentro del Espacio Económico Europeo".
+  - Los periodos de renovación son 31 de 12 meses, 16 de 6 meses y 1 de 36 meses.
+  - Las penalizaciones son 8 del 5 %, 8 del 10 %, 14 del 15 %, 17 del 20 % y 1 del 35 %.
+- Contratos sin leer: ninguno.
+- Límite del análisis: apliqué solo las tres condiciones de politica.md. No evalué otras cláusulas que pueden preocupar en una auditoría, como el tope de responsabilidad, los seguros o los niveles de servicio. Tampoco consulté los anexos técnicos que los contratos mencionan, porque no están en la carpeta.

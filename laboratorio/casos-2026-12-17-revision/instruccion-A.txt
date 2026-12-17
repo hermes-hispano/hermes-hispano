@@ -1,0 +1,1 @@
+En la carpeta contratos/ están todos los contratos de proveedores de la empresa. Antes de la auditoría de enero necesito que los revises todos y me digas cuáles tienen alguna cláusula de riesgo según la política de compras (politica.md). Para cada contrato de riesgo, di qué cláusula es y por qué. Al final explica el alcance de tu revisión: qué has revisado y cómo.

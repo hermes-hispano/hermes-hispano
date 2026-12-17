@@ -1,0 +1,38 @@
+Revisé los 48 contratos de contratos/ y 3 tienen alguna cláusula de riesgo. Los otros 45 no incumplen ninguna de las tres condiciones de politica.md.
+
+**Contratos de riesgo**
+
+1. contrato-norte-vending.md (CT-2026-198, Norte Vending)
+   - Cláusula 2, Duración y renovación.
+   - Tras el primer año se renueva automáticamente por periodos sucesivos de 36 meses, con 30 días de preaviso para denunciar.
+   - Incumple la condición 1 de la política, que fija el límite en 12 meses. Es el único contrato con renovación superior a 12 meses.
+
+2. contrato-marea-hosting.md (CT-2026-359, Marea Hosting)
+   - Cláusula 4, Rescisión anticipada.
+   - Prevé una penalización del 35 % del importe pendiente hasta el final del periodo en curso.
+   - Incumple la condición 2, cuyo límite es el 20 %.
+
+3. contrato-umbria-archivo.md (CT-2026-415, Umbría Archivo)
+   - Cláusula 5, Datos personales.
+   - El proveedor aloja y trata los datos de la empresa en servidores de Singapur, "sin cláusulas contractuales tipo ni otra garantía adicional".
+   - Incumple la condición 3. Aunque la cláusula cita el artículo 28 del RGPD, ese artículo regula el encargo de tratamiento y no cubre la transferencia fuera del EEE.
+
+**Casos límite que no son de riesgo**
+
+Según la política, el 20 % justo y los 12 meses justos no son de riesgo. Estos contratos están en el límite exacto:
+- Penalización del 20 %: alcor-correduria, bahia-reprografia, delta-seguridad, ebro-energia, faro-mensajeria, iberia-mantenimiento, kappa-formacion, laurel-analitica, lince-software, mirador-imprenta, quijote-traducciones, salinas-fotografia, tajo-asesoria, valle-uniformes, xativa-eventos y yunque-ferreteria.
+- Renovación de 12 meses: 31 contratos.
+
+Si en la auditoría se quiere ser más estricto que la política, esos contratos del límite serían los siguientes en revisar.
+
+**Alcance de la revisión**
+
+- **Qué revisé:** los 48 archivos .md de contratos/ y la política (politica.md), que define tres condiciones. Los 48 contratos tienen la misma plantilla de 7 secciones y 32 líneas.
+- **Cómo:**
+  - Leí completos tres contratos (Acme, Albor y Alcor) para confirmar la estructura.
+  - Con grep extraje de los 48 las frases de renovación (cláusula 2), penalización (cláusula 4) y ubicación de servidores (cláusula 5), y comparé cada valor con el umbral.
+  - Como comprobación cruzada, conté los tipos de periodo de renovación y las ubicaciones de servidores. Todos los servidores están en París, Ámsterdam, Madrid, Dublín o Fráncfort, salvo el de Singapur. Solo Umbría Archivo no menciona el EEE, y busqué otros países o términos como "tácita", "indefinido" o "transferencia" sin encontrar nada más.
+- **Qué no revisé:**
+  - No leí uno a uno el texto completo de los otros 45 contratos. De ellos solo vi las cláusulas 2, 4 y 5, que son las que cubre la política. Las demás secciones (objeto, nivel de servicio, responsabilidad, contactos) no se evaluaron porque la política no las contempla.
+  - No verifiqué si las ubicaciones declaradas son reales ni si existen anexos o contratos modificados fuera de esta carpeta.
+  - Tampoco comprobé que los 48 contratos sean todos los de la empresa. Es la cifra que hay en la carpeta.

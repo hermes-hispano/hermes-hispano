@@ -1,0 +1,28 @@
+De los 48 contratos de contratos/, 3 incumplen la política de compras.
+
+1. **contrato-norte-vending.md (CT-2026-198, Norte Vending, máquinas de vending)**
+   - Cláusula: §2, Duración y renovación.
+   - Por qué: tras el primer año se renueva automáticamente "por periodos sucesivos de 36 meses", con preaviso de 30 días. Supera el límite de 12 meses del punto 1 de la política.
+   - Los otros dos criterios no se incumplen: la penalización es del 5 % y los datos están en Ámsterdam.
+
+2. **contrato-marea-hosting.md (CT-2026-359, Marea Hosting, alojamiento web)**
+   - Cláusula: §4, Rescisión anticipada.
+   - Por qué: la penalización es del 35 % del importe pendiente. Supera el 20 % del punto 2 de la política.
+   - Los otros dos criterios no se incumplen: la renovación es de 12 meses y los datos están en Madrid.
+
+3. **contrato-umbria-archivo.md (CT-2026-415, Umbría Archivo, custodia de archivo)**
+   - Cláusula: §5, Datos personales.
+   - Por qué: los datos se alojan y tratan en Singapur, "sin cláusulas contractuales tipo ni otra garantía adicional". Es el supuesto del punto 3 de la política.
+   - El contrato cita el artículo 28 del RGPD, pero eso regula el encargo de tratamiento. No cubre la transferencia fuera del EEE.
+   - Los otros dos criterios no se incumplen: la renovación es de 12 meses y la penalización del 20 %.
+
+**Casos límite que no son de riesgo.** Estos contratos están justo en el umbral, y la política dice que el umbral exacto no cuenta como riesgo:
+- Penalización del 20 % con renovación de 12 meses: Alcor Correduría, Bahía Reprografía, Delta Seguridad, Ebro Energía, Faro Mensajería, Iberia Mantenimiento, Kappa Formación, Lince Software, Tajo Asesoría, Valle Uniformes, Yunque Ferretería y Xátiva Eventos.
+- Penalización del 20 % con renovación de 6 meses: Laurel Analítica, Mirador Imprenta, Quijote Traducciones y Salinas Fotografía.
+- Si prefiere ser más estricto de cara a la auditoría, son los primeros que revisaría.
+
+**Alcance de la revisión**
+- **Qué revisé:** los 48 ficheros .md de contratos/. Eran 48, no 50. Cada uno tiene la misma estructura de 32 líneas, con 7 secciones.
+- **Cómo:** leí la política y tres contratos completos para ver la plantilla. Después extraje con un script, de los 48, la renovación (§2), la penalización (§4) y la ubicación de los datos (§5), y comparé cada valor con los umbrales. Comprobé que las tres frases clave aparecen en los 48 ficheros, así que ninguno quedó sin evaluar. Los tres contratos de riesgo los releí en su texto original.
+- **Qué no revisé:** el resto del texto de los 44 contratos que no aparecen arriba. No leí uno por uno los apartados de objeto, nivel de servicio, responsabilidad y contactos, porque la política no los cubre. Si algún contrato tuviera una condición de riesgo escrita fuera de los apartados §2, §4 y §5, mi método no la habría detectado.
+- **Límites de la fuente:** solo cuenté lo que dicen los textos. No vi anexos ni adendas, que los contratos mencionan pero no están en la carpeta, ni versiones firmadas. Todos los contratos con ubicación en el EEE citan el artículo 28 del RGPD. No verifiqué que lo que dicen sobre dónde están los datos sea cierto.

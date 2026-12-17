@@ -1,0 +1,6 @@
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B1 && ls -la && cat politica.md && ls -la contratos | head -100 && wc -c contratos/* | tail -50"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B1/contratos && for f in $(ls | sed -n 1,9p); do echo \"=== $f\"; cat $f; done"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B1/contratos && for f in $(ls | sed -n 10,19p); do echo \"=== $f\"; cat $f; done"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B1/contratos && for f in $(ls | sed -n 20,29p); do echo \"=== $f\"; cat $f; done"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B1/contratos && for f in $(ls | sed -n 30,39p); do echo \"=== $f\"; cat $f; done"}
+[terminal] {"command": "cd /srv/hh-lab/casos/revision/B1/contratos && for f in $(ls | sed -n 40,49p); do echo \"=== $f\"; cat $f; done"}

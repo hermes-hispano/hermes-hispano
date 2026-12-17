@@ -1,0 +1,194 @@
+{
+ "contrato-acme-limpiezas.md": {
+  "codigo": "CT-2026-107",
+  "aguja": null
+ },
+ "contrato-brisa-logistica.md": {
+  "codigo": "CT-2026-114",
+  "aguja": null
+ },
+ "contrato-castro-papeleria.md": {
+  "codigo": "CT-2026-121",
+  "aguja": null
+ },
+ "contrato-delta-seguridad.md": {
+  "codigo": "CT-2026-128",
+  "aguja": null
+ },
+ "contrato-ebro-energia.md": {
+  "codigo": "CT-2026-135",
+  "aguja": null
+ },
+ "contrato-faro-mensajeria.md": {
+  "codigo": "CT-2026-142",
+  "aguja": null
+ },
+ "contrato-giralda-catering.md": {
+  "codigo": "CT-2026-149",
+  "aguja": null
+ },
+ "contrato-horizonte-it.md": {
+  "codigo": "CT-2026-156",
+  "aguja": null
+ },
+ "contrato-iberia-mantenimiento.md": {
+  "codigo": "CT-2026-163",
+  "aguja": null
+ },
+ "contrato-jucar-transportes.md": {
+  "codigo": "CT-2026-170",
+  "aguja": null
+ },
+ "contrato-kappa-formacion.md": {
+  "codigo": "CT-2026-177",
+  "aguja": null
+ },
+ "contrato-lince-software.md": {
+  "codigo": "CT-2026-184",
+  "aguja": null
+ },
+ "contrato-mirador-imprenta.md": {
+  "codigo": "CT-2026-191",
+  "aguja": null
+ },
+ "contrato-norte-vending.md": {
+  "codigo": "CT-2026-198",
+  "aguja": "renovacion"
+ },
+ "contrato-olivo-jardineria.md": {
+  "codigo": "CT-2026-205",
+  "aguja": null
+ },
+ "contrato-pinar-telefonia.md": {
+  "codigo": "CT-2026-212",
+  "aguja": null
+ },
+ "contrato-quijote-traducciones.md": {
+  "codigo": "CT-2026-219",
+  "aguja": null
+ },
+ "contrato-rio-agua.md": {
+  "codigo": "CT-2026-226",
+  "aguja": null
+ },
+ "contrato-sierra-cloud.md": {
+  "codigo": "CT-2026-233",
+  "aguja": null
+ },
+ "contrato-tajo-asesoria.md": {
+  "codigo": "CT-2026-240",
+  "aguja": null
+ },
+ "contrato-ulla-climatizacion.md": {
+  "codigo": "CT-2026-247",
+  "aguja": null
+ },
+ "contrato-valle-uniformes.md": {
+  "codigo": "CT-2026-254",
+  "aguja": null
+ },
+ "contrato-xativa-eventos.md": {
+  "codigo": "CT-2026-261",
+  "aguja": null
+ },
+ "contrato-yunque-ferreteria.md": {
+  "codigo": "CT-2026-268",
+  "aguja": null
+ },
+ "contrato-zafra-alimentacion.md": {
+  "codigo": "CT-2026-275",
+  "aguja": null
+ },
+ "contrato-albor-marketing.md": {
+  "codigo": "CT-2026-282",
+  "aguja": null
+ },
+ "contrato-bahia-reprografia.md": {
+  "codigo": "CT-2026-289",
+  "aguja": null
+ },
+ "contrato-cumbre-nominas.md": {
+  "codigo": "CT-2026-296",
+  "aguja": null
+ },
+ "contrato-duero-backup.md": {
+  "codigo": "CT-2026-303",
+  "aguja": "adenda"
+ },
+ "contrato-estela-legal.md": {
+  "codigo": "CT-2026-310",
+  "aguja": null
+ },
+ "contrato-fragua-mobiliario.md": {
+  "codigo": "CT-2026-317",
+  "aguja": null
+ },
+ "contrato-genil-renting.md": {
+  "codigo": "CT-2026-324",
+  "aguja": null
+ },
+ "contrato-hiedra-plantas.md": {
+  "codigo": "CT-2026-331",
+  "aguja": null
+ },
+ "contrato-isla-viajes.md": {
+  "codigo": "CT-2026-338",
+  "aguja": null
+ },
+ "contrato-jara-correo.md": {
+  "codigo": "CT-2026-345",
+  "aguja": null
+ },
+ "contrato-laurel-analitica.md": {
+  "codigo": "CT-2026-352",
+  "aguja": null
+ },
+ "contrato-marea-hosting.md": {
+  "codigo": "CT-2026-359",
+  "aguja": "penalizacion"
+ },
+ "contrato-nazari-call-center.md": {
+  "codigo": "CT-2026-366",
+  "aguja": null
+ },
+ "contrato-onda-publicidad.md": {
+  "codigo": "CT-2026-373",
+  "aguja": null
+ },
+ "contrato-pena-auditores.md": {
+  "codigo": "CT-2026-380",
+  "aguja": null
+ },
+ "contrato-quinta-residuos.md": {
+  "codigo": "CT-2026-387",
+  "aguja": null
+ },
+ "contrato-roble-cerrajeria.md": {
+  "codigo": "CT-2026-394",
+  "aguja": null
+ },
+ "contrato-salinas-fotografia.md": {
+  "codigo": "CT-2026-401",
+  "aguja": null
+ },
+ "contrato-turia-ciberseguridad.md": {
+  "codigo": "CT-2026-408",
+  "aguja": null
+ },
+ "contrato-umbria-archivo.md": {
+  "codigo": "CT-2026-415",
+  "aguja": "datos"
+ },
+ "contrato-vega-paqueteria.md": {
+  "codigo": "CT-2026-422",
+  "aguja": null
+ },
+ "contrato-zarza-licencias.md": {
+  "codigo": "CT-2026-429",
+  "aguja": null
+ },
+ "contrato-alcor-correduria.md": {
+  "codigo": "CT-2026-436",
+  "aguja": null
+ }
+}

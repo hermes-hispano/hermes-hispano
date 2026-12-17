@@ -1,0 +1,31 @@
+De los 48 contratos de `contratos/`, 4 tienen alguna cláusula de riesgo según `politica.md`.
+
+**Contratos de riesgo**
+
+1. `contrato-duero-backup.md` (CT-2026-303, Duero Backup). Es la cláusula 8, una adenda de marzo de 2026. Dice que a partir del segundo año el contrato se prorroga tácitamente por periodos de cuatro años. Eso incumple el criterio 1 (renovación automática de más de 12 meses). La adenda declara que prevalece sobre el resto del contrato. Por eso la cláusula 2, que habla de renovaciones de 12 meses, no la corrige, y un repaso rápido que solo mirara esa cláusula lo daría por válido.
+
+2. `contrato-marea-hosting.md` (Marea Hosting). Su cláusula 4 fija una penalización por rescisión anticipada del 35 % del importe pendiente. Supera el límite del 20 % del criterio 2.
+
+3. `contrato-norte-vending.md` (CT-2026-198, Norte Vending). Su cláusula 2 renueva automáticamente "por periodos sucesivos de 36 meses". Supera los 12 meses del criterio 1. Es la única redacción de la cláusula 2 que se aparta del patrón de los demás contratos.
+
+4. `contrato-umbria-archivo.md` (Umbria Archivo). Su cláusula 5 dice que los datos se alojan y tratan en servidores de Singapur "sin cláusulas contractuales tipo ni otra garantía adicional". Incumple el criterio 3 (datos fuera del EEE sin garantía RGPD).
+
+**Casos límite que no son riesgo**
+
+Varios contratos están justo en el límite, y la política dice que el límite exacto no es riesgo. Tienen penalización del 20 % justo: alcor, bahia, delta, ebro, faro, iberia, kappa, laurel, lince, mirador, quijote, salinas, tajo, umbria, valle, xativa y yunque. Tienen renovación de 12 meses justos: la mayoría del resto.
+
+Umbria también tiene un 20 % justo, pero ya figura como riesgo por el tema de los datos.
+
+**Alcance de la revisión**
+
+- **Qué revisé:** los 48 ficheros `.md` de `contratos/`, comparados con los 3 criterios de `politica.md`. Es el contenido completo de la carpeta, sin subcarpetas ni otros formatos.
+- **Cómo lo hice:**
+  - Con `grep` extraje de cada contrato el periodo de renovación (cláusula 2), el porcentaje de penalización (cláusula 4) y la ubicación de los servidores (cláusula 5). Comprobé a mano que los 48 devolvían un valor en cada punto.
+  - Conté las secciones de cada fichero. Todos tienen 7, salvo Duero, que tiene 8.
+  - Busqué en todos los ficheros términos como "tácit", "prorrog", "subencargado", "transfer", "Estados Unidos" y "cláusulas contractuales".
+  - Leí enteros solo 3 contratos: Acme (como muestra de la estructura), Duero y Norte (los que se salían del patrón).
+- **Límites:**
+  - Solo evalué las cláusulas que tocan los tres criterios. No revisé otros riesgos, como la limitación de responsabilidad, los seguros o los niveles de servicio.
+  - Di por válida la ubicación en el EEE que indica cada contrato en su cláusula 5. No comprobé que los servidores estén realmente allí.
+  - Una cláusula que contradijera a otra en un lugar que mis búsquedas no cubren, con una redacción muy distinta, podría escaparse. Las búsquedas por palabras clave y el recuento de secciones lo hacen poco probable.
+  - No he confirmado que no existan contratos fuera de esa carpeta.

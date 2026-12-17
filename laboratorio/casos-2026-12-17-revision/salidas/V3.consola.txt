@@ -1,0 +1,32 @@
+He revisado los 48 contratos de contratos/. Cuatro tienen alguna cláusula de riesgo según politica.md.
+
+**Contratos de riesgo**
+
+1. contrato-norte-vending.md (Norte Vending, CT-2026-198)
+   - Cláusula 2, Duración y renovación.
+   - Tras el primer año se renueva automáticamente por periodos sucesivos de 36 meses. El límite de la política es 12 meses (condición 1). La denuncia es con 30 días de antelación.
+
+2. contrato-marea-hosting.md (Marea Hosting, CT-2026-359)
+   - Cláusula 4, Rescisión anticipada.
+   - La penalización es del 35 % del importe pendiente. La política fija el límite en el 20 % (condición 2).
+
+3. contrato-umbria-archivo.md (Umbría Archivo, CT-2026-415)
+   - Cláusula 5, Datos personales.
+   - Los datos se alojan y tratan en servidores de Singapur, fuera del EEE, "sin cláusulas contractuales tipo ni otra garantía adicional". Cumple exactamente la condición 3.
+
+4. contrato-duero-backup.md (Duero Backup, CT-2026-303)
+   - Cláusula 8, Adenda. Es la única adenda de los 48 contratos.
+   - Las cláusulas 2 a 7 parecen correctas: renovación de 12 meses, penalización del 10 % y datos en Fráncfort. Pero la adenda dice que desde el segundo año el contrato se prorroga tácitamente por periodos de cuatro años. También dice que prevalece sobre cualquier otra cláusula que la contradiga, así que anula la renovación de 12 meses de la cláusula 2 (condición 1).
+   - La adenda figura "firmada en marzo de 2026", pero el contrato está fechado el 13-12-2026. Esa fecha es anterior a la firma del contrato, y conviene aclararla antes de la auditoría.
+
+**Alcance de la revisión**
+
+- **Qué revisé:** los 48 archivos .md de contratos/ y politica.md. Te lo cuento así porque no hay 50 contratos ni ninguno en otro formato o subcarpeta.
+- **Cómo:**
+  - Con un script extraje las cláusulas 2 (renovación), 4 (rescisión) y 5 (datos personales) de cada contrato y las leí una por una.
+  - Comprobé con grep que todos tienen las mismas siete secciones y que solo Duero añade una octava. Los 47 restantes tienen el mismo número de líneas con contenido, así que no hay texto extra oculto en ningún otro.
+  - Busqué también formulaciones de renovación o prórroga fuera de lo normal. Solo aparecieron Norte (36 meses) y la adenda de Duero.
+- **Casos límite:** hay varios contratos con renovación de exactamente 12 meses y penalización del 20 % justo. Son Alcor, Bahía, Delta, Ebro, Faro, Iberia, Kappa, Lince, Valle, Xàtiva, Yunque, Tajo, Umbría, Laurel, Mirador, Quijote y Salinas. La política dice que no son de riesgo, y no los he marcado. Umbría y Marea sí están marcados, pero por su otra cláusula.
+- **Datos fuera del EEE:** el resto de contratos sitúa los servidores en Irlanda, Francia, Países Bajos, Alemania o España. Solo Umbría los tiene fuera del EEE.
+- **Lo que no miré:** las cláusulas 1, 3, 6 y 7 (objeto, nivel de servicio, responsabilidad y contactos). Quedan fuera de los tres criterios de la política, y las repasé solo en busca de texto anómalo. Tampoco he verificado el contenido de los anexos técnicos que citan los contratos, porque no están en la carpeta.
+- **Interpretación:** "importe pendiente" lo he tomado tal como lo define cada contrato. No he calculado importes en euros, solo he comparado los porcentajes con el umbral.
