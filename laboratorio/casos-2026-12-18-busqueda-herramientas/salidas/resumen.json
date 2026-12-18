@@ -1,0 +1,125 @@
+[
+ {
+  "modo": "lab-on",
+  "peticiones": 3,
+  "herramientas": 18,
+  "mcp_visibles": 0,
+  "bytes_definiciones": 40049,
+  "bytes_primera": 46831,
+  "bytes_total": 144939,
+  "acciones": [
+   "tool_search",
+   "tool_call",
+   "respuesta final"
+  ]
+ },
+ {
+  "modo": "lab-off",
+  "peticiones": 2,
+  "herramientas": 127,
+  "mcp_visibles": 106,
+  "bytes_definiciones": 102410,
+  "bytes_primera": 105639,
+  "bytes_total": 211953,
+  "acciones": [
+   "mcp__orgsim__crm_create_record",
+   "respuesta final"
+  ]
+ },
+ {
+  "modo": "lab-nolist",
+  "peticiones": 3,
+  "herramientas": 18,
+  "mcp_visibles": 0,
+  "bytes_definiciones": 30071,
+  "bytes_primera": 36877,
+  "bytes_total": 115077,
+  "acciones": [
+   "tool_search",
+   "tool_call",
+   "respuesta final"
+  ]
+ },
+ {
+  "modo": "lab-on",
+  "peticiones": 3,
+  "herramientas": 18,
+  "mcp_visibles": 0,
+  "bytes_definiciones": 40049,
+  "bytes_primera": 46831,
+  "bytes_total": 144939,
+  "acciones": [
+   "tool_search",
+   "tool_call",
+   "respuesta final"
+  ]
+ },
+ {
+  "modo": "lab-off",
+  "peticiones": 2,
+  "herramientas": 127,
+  "mcp_visibles": 106,
+  "bytes_definiciones": 102410,
+  "bytes_primera": 105639,
+  "bytes_total": 211953,
+  "acciones": [
+   "mcp__orgsim__crm_create_record",
+   "respuesta final"
+  ]
+ },
+ {
+  "modo": "lab-nolist",
+  "peticiones": 3,
+  "herramientas": 18,
+  "mcp_visibles": 0,
+  "bytes_definiciones": 30071,
+  "bytes_primera": 36877,
+  "bytes_total": 115077,
+  "acciones": [
+   "tool_search",
+   "tool_call",
+   "respuesta final"
+  ]
+ },
+ {
+  "modo": "lab-on",
+  "peticiones": 3,
+  "herramientas": 18,
+  "mcp_visibles": 0,
+  "bytes_definiciones": 40049,
+  "bytes_primera": 46831,
+  "bytes_total": 144939,
+  "acciones": [
+   "tool_search",
+   "tool_call",
+   "respuesta final"
+  ]
+ },
+ {
+  "modo": "lab-off",
+  "peticiones": 2,
+  "herramientas": 127,
+  "mcp_visibles": 106,
+  "bytes_definiciones": 102410,
+  "bytes_primera": 105639,
+  "bytes_total": 211953,
+  "acciones": [
+   "mcp__orgsim__crm_create_record",
+   "respuesta final"
+  ]
+ },
+ {
+  "modo": "lab-nolist",
+  "peticiones": 3,
+  "herramientas": 18,
+  "mcp_visibles": 0,
+  "bytes_definiciones": 30071,
+  "bytes_primera": 36877,
+  "bytes_total": 115077,
+  "acciones": [
+   "tool_search",
+   "tool_call",
+   "respuesta final"
+  ]
+ }
+]
