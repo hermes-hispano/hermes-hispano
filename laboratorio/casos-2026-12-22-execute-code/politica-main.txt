@@ -1,0 +1,2 @@
+{"code": "import shutil; shutil.rmtree('datos')", "verdict": "ask", "deciding_rules": ["execute_code"]}
+{"code": "print(1)", "verdict": "ask", "deciding_rules": ["execute_code"]}

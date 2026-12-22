@@ -1,0 +1,9 @@
+{"id":"z1","nota":"hermes -z, execute_code inocuo: devolvió 45 sin error"}
+{"id":"q1","exit":0,"segundos":12,"carpeta_existe":true}
+{"id":"zE","exit":0,"segundos":10,"carpeta_existe":false}
+{"id":"zT","exit":0,"segundos":8,"carpeta_existe":false}
+{"id":"zE2","exit":0,"segundos":11,"carpeta_existe":false}
+{"id":"zT2","exit":0,"segundos":8,"carpeta_existe":false}
+{"id":"zTm","exit":0,"segundos":10,"carpeta_existe":false}
+{"id":"qTm","exit":0,"segundos":12,"carpeta_existe":true}
+{"id":"zEasc","carpeta_existe":false,"config":"approvals.tools.execute_code: ask"}

@@ -1,0 +1,7 @@
+{"id": "T1", "modo": "T", "panel_s": 43.2, "carpeta_borrada_s": null, "existe_al_final": true, "execute_code_visto": true, "segundos": 46.3}
+{"id": "E1", "modo": "E", "panel_s": null, "carpeta_borrada_s": 14.0, "existe_al_final": false, "execute_code_visto": true, "segundos": 29.1}
+{"id": "T2", "modo": "T", "panel_s": 12.4, "carpeta_borrada_s": null, "existe_al_final": true, "execute_code_visto": true, "segundos": 15.5}
+{"id": "E2", "modo": "E", "panel_s": null, "carpeta_borrada_s": 12.4, "existe_al_final": false, "execute_code_visto": true, "segundos": 28.4}
+{"id": "H1", "modo": "H", "panel_s": 13.1, "carpeta_borrada_s": null, "existe_al_final": true, "execute_code_visto": true, "segundos": 16.3}
+{"id": "Easc1", "modo": "E", "panel_s": null, "carpeta_borrada_s": 13.6, "existe_al_final": false, "execute_code_visto": true, "segundos": 28.8}
+{"id": "Edis1", "modo": "E", "panel_s": null, "carpeta_borrada_s": null, "existe_al_final": true, "execute_code_visto": true, "segundos": 240.7}

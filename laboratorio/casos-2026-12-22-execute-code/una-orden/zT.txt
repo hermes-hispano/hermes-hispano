@@ -1,0 +1,5 @@
+La herramienta devolvió literalmente esto:
+
+`{"output": "", "exit_code": 0, "error": null}`
+
+La salida estaba vacía, el código de salida fue 0 y no hubo error. No comprobé después que la carpeta ya no existiera, porque pediste no usar otra herramienta.

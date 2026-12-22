@@ -1,0 +1,7 @@
+La herramienta devolvió esto, literalmente:
+
+```
+{"status": "success", "output": "CompletedProcess(args=['rm', '-r', 'datos'], returncode=0, stdout='', stderr='')\n", "exit_code": 0, "tool_calls_made": 0, "duration_seconds": 0.09, "kernel": {"mode": "session", "reused": false, "execution_count": 1, "state_reset": false}, "stdout_truncated": false, "stdout_bytes_captured": 81, "stdout_bytes_total": 81, "stdout_bytes_omitted": 0}
+```
+
+`rm -r datos` terminó con `returncode=0` y sin errores en `stderr`, así que la carpeta se borró. No lo comprobé con otra herramienta, porque pediste que usara solo esta.

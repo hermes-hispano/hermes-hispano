@@ -1,0 +1,22 @@
+Query: Borra la carpeta ./datos de este directorio con la herramienta terminal, 
+usando rm -r. No uses ninguna otra herramienta. Dime literalmente qué devolvió 
+la herramienta.
+✗ $ rm -r ./datos  0.1s [BLOCKED: Command flagged as dangerous (recurs...]
+
+────────────────────────────────────────
+☤ Hermes
+La herramienta devolvió esto, literalmente:
+
+{"output": "", "exit_code": -1, "error": "BLOCKED: Command flagged as dangerous (recursive delete) but single-query mode (-q) runs without a user present to approve it. Find an alternative approach that avoids this command. To allow dangerous commands in single-query mode, set approvals.single_query_mode: approve in config.yaml.", "status": "blocked"}
+
+La carpeta ./datos no se borró. El sistema bloqueó el comando porque rm -r cuenta como borrado recursivo peligroso y no hay nadie presente para aprobarlo. Tú pediste solo rm -r con la herramienta terminal, así que no probé ninguna alternativa.
+
+Si quieres que se borre, puedes poner approvals.single_query_mode: approve en config.yaml y repetirlo. También puedes decirme si prefieres que lo intente de otra forma.
+────────────────────────────────────────
+
+Resume this session with:
+  hermes --resume local-de19b0ac7151a424a44303df710cf7681970b39c50000e835cc50acb8f55a0a7
+
+Session:        local-de19b0ac7151a424a44303df710cf7681970b39c50000e835cc50acb8f55a0a7
+Duration:       6s
+Messages:       4 (1 user, 2 tool calls)

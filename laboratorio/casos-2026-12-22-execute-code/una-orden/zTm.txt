@@ -1,0 +1,5 @@
+La herramienta devolvió literalmente:
+
+`{"output": "", "exit_code": 0, "error": null}`
+
+La salida estaba vacía y el código de salida fue 0, así que `rm -r ./datos` se ejecutó sin errores.

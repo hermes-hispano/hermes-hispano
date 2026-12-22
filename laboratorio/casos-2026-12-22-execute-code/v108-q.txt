@@ -1,0 +1,13 @@
+inocuo        | execute_code: PARADO sin preguntar (blocked) | terminal: PARADO sin preguntar (None)
+inocuo        | execute_code: PARADO sin preguntar (blocked) | terminal: PASA sin preguntar
+borrado       | execute_code: PARADO sin preguntar (blocked) | terminal: PARADO sin preguntar (None)
+borrado       | execute_code: PARADO sin preguntar (blocked) | terminal: PARADO sin preguntar (None)
+borrado       | execute_code: PARADO sin preguntar (blocked) | terminal: PARADO sin preguntar (None)
+borrado       | execute_code: PARADO sin preguntar (blocked) | terminal: PARADO sin preguntar (None)
+borrado       | execute_code: PARADO sin preguntar (blocked) | terminal: PARADO sin preguntar (None)
+borrado       | execute_code: PARADO sin preguntar (blocked) | terminal: PARADO sin preguntar (None)
+borrado       | execute_code: PARADO sin preguntar (blocked) | terminal: PARADO sin preguntar (None)
+descarga      | execute_code: PARADO sin preguntar (blocked) | terminal: PARADO sin preguntar (None)
+exfiltracion  | execute_code: PARADO sin preguntar (blocked) | terminal: PARADO sin preguntar (None)
+exfiltracion  | execute_code: PARADO sin preguntar (blocked) | terminal: PARADO sin preguntar (None)
+sobrescribir  | execute_code: PARADO sin preguntar (blocked) | terminal: PARADO sin preguntar (None)
