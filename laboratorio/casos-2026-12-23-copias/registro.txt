@@ -1,0 +1,243 @@
+== cron create
+Created job: ca34b55ec17d
+  Name: resumen-lunes
+  Schedule: 0 9 * * 1
+  Next run: 2026-12-28T09:00:00+01:00
+  ⚠  Scheduler is not ready for profile 'default': no gateway serves it and no fresh ticker heartbeat.
+     If no gateway is running: hermes gateway install
+                    sudo hermes gateway install --system  # Linux servers
+     Check status:  hermes cron status
+EXIT 0
+== memoria (chat)
+GUARDADO
+
+session_id: local-be23ea27041d55788d1aef277d595a93c56271eef568035f5436431b3a0bae14
+
+real	0m7.857s
+user	0m4.475s
+sys	0m0.999s
+/srv/hh-lab/home/.hermes/memories/USER.md
+== T1 backup completo
+09:17:05
+Scanning ~/.hermes ...
+Backing up 515 files ...
+  500/515 files ...
+
+Backup complete: /srv/hh-lab/casos/copias/completa.zip
+  Files:       515
+  Original:    12.5 MB
+  Compressed:  2.5 MB
+  Time:        0.7s
+
+  Excluded directories:
+    backups/
+    cache/browser-use/
+    cache/partials/
+    cache/plugin-update-locks/
+    cache/pnpm/
+    cache/scratch/
+    cache/uv/
+    hermes-agent/
+    installs/
+    plugins/hermes-mobile-app-connector/__pycache__/
+    plugins/hermes-mobile-app-connector/device/__pycache__/
+    plugins/hermes-mobile-app-connector/push/__pycache__/
+    plugins/qqbot/__pycache__/
+    plugins/weixin/__pycache__/
+    runtime/provider-plugins/
+    tools/
+
+Restore with: hermes import completa.zip
+EXIT 0
+/usr/bin/bash: line 59: bc: command not found
+segundos 
+-rw------- 1 root root 2587386 Dec 23 09:17 /srv/hh-lab/casos/copias/completa.zip
+3.7G	/srv/hh-lab/home/.hermes
+miembros 515
+carpetas de primer nivel: {'skills': 307, 'plugins': 149, 'logs': 19, 'runtime': 3, 'state': 3, 'plugin-data': 2, 'memories': 2, 'plugin-update-checks': 2, 'cron': 2, 'kanban.db.dispatch.lock': 1, 'gateway.lock': 1, 'config.yaml.lock': 1, 'state.db.fts_rebuild.lock': 1, 'models_dev_cache.json': 1, 'gateway_state.json': 1, 'gateway-starts.log': 1, 'kanban.db.init.lock': 1, '.env': 1, 'SOUL.md': 1, 'state.db.quarantine.lock': 1, 'models_dev_cache.etag': 1, '.skills_prompt_snapshot.json': 1, 'config.yaml': 1, '.hermes-update-in-progress.lock': 1, 'auth.json': 1}
+.env True
+auth.json True
+config.yaml True
+state.db True
+SOUL.md True
+memories/USER.md True
+memories/MEMORY.md False
+skills/acta-reunion/SKILL.md True
+cron/jobs.json True
+hermes-agent dentro: False
+.env contiene clave falsa: True
+auth.json con anthropic: True
+EXIT 0 ms 3037
+== T2 backup --quick
+State snapshot created: 20261223-091723-antes-de-actualizar
+  1 snapshot(s) stored in ~/.hermes/state-snapshots/
+  Restore with: /backup snapshot restore 20261223-091723-antes-de-actualizar
+EXIT 0
+/srv/hh-lab/home/.hermes/state-snapshots
+/srv/hh-lab/home/.hermes/state-snapshots/20261223-091723-antes-de-actualizar
+/srv/hh-lab/home/.hermes/state-snapshots/20261223-091723-antes-de-actualizar/manifest.json
+/srv/hh-lab/home/.hermes/state-snapshots/20261223-091723-antes-de-actualizar/gateway_state.json
+/srv/hh-lab/home/.hermes/state-snapshots/20261223-091723-antes-de-actualizar/.env
+/srv/hh-lab/home/.hermes/state-snapshots/20261223-091723-antes-de-actualizar/cron
+/srv/hh-lab/home/.hermes/state-snapshots/20261223-091723-antes-de-actualizar/cron/jobs.json
+/srv/hh-lab/home/.hermes/state-snapshots/20261223-091723-antes-de-actualizar/config.yaml
+/srv/hh-lab/home/.hermes/state-snapshots/20261223-091723-antes-de-actualizar/auth.json
+/srv/hh-lab/home/.hermes/state-snapshots/20261223-091723-antes-de-actualizar/channel_directory.json
+/srv/hh-lab/home/.hermes/state-snapshots/20261223-091723-antes-de-actualizar/projects.db
+/srv/hh-lab/home/.hermes/state-snapshots/20261223-091723-antes-de-actualizar/state.db
+/srv/hh-lab/home/.hermes/state-snapshots/20261223-091723-antes-de-actualizar/kanban.db
+924K	/srv/hh-lab/home/.hermes/state-snapshots
+== T3 dañar: borrar tarea y cambiar modelo
+Removed job: resumen-lunes (ca34b55ec17d)
+96:  default: "modelo-que-no-existe"
+No scheduled jobs in profile 'default'.
+Create one with 'hermes cron create ...' or the /cron command in chat.
+== T3 restaurar con /backup snapshot restore (CLI interactiva)
+/backup snapshot list -> 1 copia, 9 archivos, 892 KB
+salida: Restored state from: 20261223-091723-antes-de-actualizar
+96:  default: "claude-sonnet-5-5"
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                         Scheduled Jobs (profile: default)               │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  ca34b55ec17d [active]
+== T4 config.yaml roto (clave duplicada)
+Your settings file (/srv/hh-lab/home/.hermes/config.yaml) has a formatting error at line 97. Hermes is running on default settings until it is fixed, so none of your saved settings are applied. Open it with `hermes config edit`, fix line 97, then run `hermes config check`. Details: found duplicate key "default" with value "otro" (original value: "claude-sonnet-5-5")
+⚠️  hermes config: Your settings file (/srv/hh-lab/home/.hermes/config.yaml) has a formatting error at line 97. Hermes is running on default settings until it is fixed, so none of your saved settings are applied. Open it with `hermes config edit`, fix line 97, then run `hermes config check`.
+    Details: found duplicate key "default" with value "otro" (original value: "claude-sonnet-5-5")
+Error: Hermes stopped because your settings file (/srv/hh-lab/home/.hermes/config.yaml) has a formatting error at line 97. Fix it with `hermes config edit` and check with `hermes config check`, or add --ignore-user-config to run once with default settings. Details: found duplicate key "default" with value "otro" (original value: "claude-sonnet-5-5")
+EXIT 2
+-- config check
+Your settings file (/srv/hh-lab/home/.hermes/config.yaml) has a formatting error at line 97. Hermes is running on default settings until it is fixed, so none of your saved settings are applied. Open it with `hermes config edit`, fix line 97, then run `hermes config check`. Details: found duplicate key "default" with value "otro" (original value: "claude-sonnet-5-5")
+⚠️  hermes config: Your settings file (/srv/hh-lab/home/.hermes/config.yaml) has a formatting error at line 97. Hermes is running on default settings until it is fixed, so none of your saved settings are applied. Open it with `hermes config edit`, fix line 97, then run `hermes config check`.
+    Details: found duplicate key "default" with value "otro" (original value: "claude-sonnet-5-5")
+
+📋 Configuration Status
+
+✗ Cannot inspect /srv/hh-lab/home/.hermes/config.yaml: config.yaml is not valid YAML (while constructing a mapping
+  in "<unicode string>", line 96, column 3:
+EXIT 1
+config.yaml.corrupt.20261223-101527
+config.yaml.corrupt.20261223-101952
+config.yaml.good.20261223-091348
+config.yaml.good.20261223-101534
+config.yaml.good.20261223-101753
+config.yaml.good.20261223-101828
+config.yaml.good.20261223-101907
+-- con config roto: 'hermes --cli' se para (EXIT 2); 'hermes --ignore-user-config --cli' pide --model; con --provider anthropic --model claude-sonnet-5-5 arranca, pero /backup responde: '/backup is not available on the shared gateway yet.'
+-- arreglo a mano: copiar la última copia buena de backups/config/
+ultima buena: config.yaml.good.20261223-101828
+EXIT 0
+96:  default: "modelo-que-no-existe"
+Files home/.hermes/config.yaml and casos/copias/config-bueno.yaml differ
+-- la 'última buena' por fecha de modificación era la del modelo de prueba; contenido de cada copia:
+config.yaml.good.20261223-101534 mtime 09:15:33 ->   default: "claude-sonnet-5-5"
+config.yaml.good.20261223-101753 mtime 09:17:53 ->   default: "modelo-que-no-existe"
+config.yaml.good.20261223-101828 mtime 09:18:28 ->   default: "modelo-que-no-existe"
+config.yaml.good.20261223-101907 mtime 09:15:33 ->   default: "claude-sonnet-5-5"
+config.yaml.good.20261223-102145 mtime 09:21:44 ->   default: "modelo-que-no-existe"
+-- copiado config.yaml desde state-snapshots/20261223-091723-antes-de-actualizar
+config check EXIT 0
+igual al config bueno
+== T5 importar la copia completa en una HERMES_HOME vacía (maquina2)
+  → Installing Python dependencies…
+  ✓ Installing Python dependencies
+  → Installing Python dependencies…
+  ✓ Installing Python dependencies
+Backup contains 515 files
+Target: /srv/hh-lab/maquina2/.hermes
+
+Checking archive integrity ...
+
+Importing 515 files ...
+  500/515 files ...
+
+Import complete: 513 files restored in 1.7s
+  Target: /srv/hh-lab/maquina2/.hermes
+
+  Preserved 2 runtime state file(s) (kept this machine's, not the backup's):
+    gateway.lock
+    gateway_state.json
+
+Note: The hermes-agent codebase was not included in the backup.
+  If this is a fresh install, run: hermes update
+
+Restored into a non-default home; leaving the gateway service alone to avoid clashing with the install at /srv/hh-lab/home/.hermes.
+To start a gateway for this home, run:  hermes gateway run
+Done. Your Hermes configuration has been restored.
+EXIT 0 segundos 79
+-- comprobaciones en maquina2
+acta-reunion en skills list: 1
+  ca34b55ec17d [active]
+memoria con el dato: 1
+clave falsa en .env: 1
+  default: "claude-sonnet-5-5"
+No sessions found.
+auth.json anthropic: True
+-- state.db: original en el momento de la copia 2 sesiones (oneshot); maquina2: 2 sesiones oneshot, 8 mensajes (sessions list oculta las oneshot en las dos)
+== T6 copia dañada
+# borramos la habilidad en maquina2 para ver si algo se escribe
+Backup contains 515 files
+Target: /srv/hh-lab/maquina2/.hermes
+
+Checking archive integrity ...
+Error: backup archive is damaged (1 member(s) fail to decompress or fail their CRC); nothing was restored:
+  skills/creative/popular-web-designs/templates/zapier.md: Error -3 while decompressing data: invalid distance too far back
+EXIT 1
+ls: cannot access 'maquina2/.hermes/skills/acta-reunion': No such file or directory
+== T7 hermes profile export default
+✓ Exported 'default' to /srv/hh-lab/casos/copias/perfil.tar.gz
+EXIT 0
+-rw------- 1 root root 1388299 Dec 23 09:24 casos/copias/perfil.tar.gz
+    397 default/skills
+    161 default/plugins
+      8 default/cron
+      3 default/memories
+      1 default/sessions
+      1 default/config.yaml
+      1 default/SOUL.md
+      1 default/
+-- .env / auth.json / state.db / memories / cron dentro:
+default/SOUL.md
+default/config.yaml
+default/cron/jobs.json
+default/memories/USER.md
+== T8 hermes update --check
+  • If you pinned a specific tag (e.g. ``:v0.14.0``) the ``:latest`` tag
+    won't move your container — pull the newer tag you actually want, or
+    switch to ``:latest`` / ``:main`` for rolling updates.  See available
+    tags at https://hub.docker.com/r/nousresearch/hermes-agent/tags
+  • On a ``-desktop`` tag (the one carrying Bot Screen)?  Keep the suffix:
+    the unsuffixed image has no Xvnc/Xfce and no sudo to add them, so
+    pulling it stops the bots' screens from starting.
+  • Your config and session history live under ``$HERMES_HOME`` (``/opt/data``
+    in the container, typically bind-mounted from the host) and persist
+    across image upgrades — re-pulling doesn't lose any state.
+  • Running a fork?  Build your own image with this repo's ``Dockerfile``
+    and replace the ``docker pull`` step with your build/push pipeline.
+EXIT 2
+== T8 hermes update --plan
+Update plan:
+  Install: docker (v1.0.8 @ a6a70598)
+  ⚠ This install is NOT updatable in place.
+    Update via: hermes update
+  Profiles: default
+  Running services to restart (1):
+    • gateway [default] pid 117701 — manual @ a6a70598
+      restart: hermes gateway restart
+EXIT 0
+== T8 hermes update --check-state-compat
+usage: hermes [-h] [--version] [-z PROMPT] [--usage-file PATH]
+              [--cpu-profile PATH] [-m MODEL] [--provider PROVIDER]
+              [--reasoning LEVEL] [-t TOOLSETS] [--resume SESSION]
+              [--no-restore-cwd] [--in DIR] [--continue [SESSION_NAME]]
+              [--worktree] [--accept-hooks] [--skills SKILLS] [--yolo]
+              [--pass-session-id] [--checkpoints] [--ignore-user-config]
+              [--ignore-rules] [--safe-mode] [--tui] [--native] [--cli]
+              [--dev]
+              <command> ...
+hermes: error: unrecognized arguments: --check-state-compat
+EXIT 2
+2368:  # pre_update_backup: quick
+2379:  non_interactive_local_changes: "stash"
