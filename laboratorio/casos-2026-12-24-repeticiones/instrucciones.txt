@@ -1,0 +1,2 @@
+A|Añade a la herramienta de esta carpeta una opción --max-length N que recorte el texto de salida a N caracteres. Añade tests y pásalos con python3 -m unittest. No hagas preguntas.
+B|La herramienta de esta carpeta tiene que poder limitar la longitud de lo que imprime: incorpora el parámetro --max-length N para que la salida tenga como máximo N caracteres. Escribe pruebas para ello y ejecútalas con python3 -m unittest. No preguntes nada.

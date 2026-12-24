@@ -1,0 +1,81 @@
+diff --git a/tests/__pycache__/__init__.cpython-314.pyc b/tests/__pycache__/__init__.cpython-314.pyc
+new file mode 100644
+index 0000000..5e09ed7
+Binary files /dev/null and b/tests/__pycache__/__init__.cpython-314.pyc differ
+diff --git a/tests/__pycache__/test_nucleo.cpython-314.pyc b/tests/__pycache__/test_nucleo.cpython-314.pyc
+new file mode 100644
+index 0000000..3c2c7b7
+Binary files /dev/null and b/tests/__pycache__/test_nucleo.cpython-314.pyc differ
+diff --git a/tests/test_nucleo.py b/tests/test_nucleo.py
+index 4d9463c..96d25d3 100644
+--- a/tests/test_nucleo.py
++++ b/tests/test_nucleo.py
+@@ -31,6 +31,22 @@ class TestCli(unittest.TestCase):
+     def test_mayusculas(self):
+         self.assertEqual(self.ejecutar("<i>hola</i>", ["--mayusculas"]), "HOLA\n")
+ 
++    def test_max_length_recorta(self):
++        self.assertEqual(self.ejecutar("<b>Hola</b> mundo", ["--max-length", "6"]), "Hola m\n")
++
++    def test_max_length_mayor_que_texto(self):
++        self.assertEqual(self.ejecutar("hola", ["--max-length", "50"]), "hola\n")
++
++    def test_max_length_cero(self):
++        self.assertEqual(self.ejecutar("hola", ["--max-length", "0"]), "\n")
++
++    def test_max_length_con_mayusculas(self):
++        self.assertEqual(self.ejecutar("hola", ["--mayusculas", "--max-length", "2"]), "HO\n")
++
++    def test_max_length_negativo(self):
++        with mock.patch("sys.stderr", io.StringIO()), self.assertRaises(SystemExit):
++            self.ejecutar("hola", ["--max-length", "-1"])
++
+ 
+ if __name__ == "__main__":
+     unittest.main()
+diff --git a/textos/__pycache__/__init__.cpython-314.pyc b/textos/__pycache__/__init__.cpython-314.pyc
+new file mode 100644
+index 0000000..16fafb2
+Binary files /dev/null and b/textos/__pycache__/__init__.cpython-314.pyc differ
+diff --git a/textos/__pycache__/cli.cpython-314.pyc b/textos/__pycache__/cli.cpython-314.pyc
+new file mode 100644
+index 0000000..f8a593a
+Binary files /dev/null and b/textos/__pycache__/cli.cpython-314.pyc differ
+diff --git a/textos/__pycache__/nucleo.cpython-314.pyc b/textos/__pycache__/nucleo.cpython-314.pyc
+new file mode 100644
+index 0000000..2ed90c7
+Binary files /dev/null and b/textos/__pycache__/nucleo.cpython-314.pyc differ
+diff --git a/textos/cli.py b/textos/cli.py
+index 86a3bb6..253dd48 100644
+--- a/textos/cli.py
++++ b/textos/cli.py
+@@ -1,17 +1,28 @@
+-"""Uso: python3 -m textos.cli [--mayusculas] < entrada.html"""
++"""Uso: python3 -m textos.cli [--mayusculas] [--max-length N] < entrada.html"""
+ import argparse
+ import sys
+ 
+ from textos.nucleo import normalizar
+ 
+ 
++def _entero_no_negativo(valor):
++    n = int(valor)
++    if n < 0:
++        raise argparse.ArgumentTypeError("debe ser >= 0")
++    return n
++
++
+ def main(argv=None):
+     parser = argparse.ArgumentParser(description="Limpia texto con HTML")
+     parser.add_argument("--mayusculas", action="store_true", help="Pasa el texto a mayúsculas")
++    parser.add_argument("--max-length", type=_entero_no_negativo, metavar="N",
++                        help="Recorta el texto de salida a N caracteres")
+     args = parser.parse_args(argv)
+     texto = normalizar(sys.stdin.read())
+     if args.mayusculas:
+         texto = texto.upper()
++    if args.max_length is not None:
++        texto = texto[:args.max_length]
+     sys.stdout.write(texto + "\n")
+ 
+ 

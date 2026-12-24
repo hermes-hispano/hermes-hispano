@@ -1,0 +1,90 @@
+diff --git a/tests/__pycache__/__init__.cpython-314.pyc b/tests/__pycache__/__init__.cpython-314.pyc
+new file mode 100644
+index 0000000..3123b67
+Binary files /dev/null and b/tests/__pycache__/__init__.cpython-314.pyc differ
+diff --git a/tests/__pycache__/test_nucleo.cpython-314.pyc b/tests/__pycache__/test_nucleo.cpython-314.pyc
+new file mode 100644
+index 0000000..b3e97c6
+Binary files /dev/null and b/tests/__pycache__/test_nucleo.cpython-314.pyc differ
+diff --git a/tests/test_nucleo.py b/tests/test_nucleo.py
+index 4d9463c..55ebfff 100644
+--- a/tests/test_nucleo.py
++++ b/tests/test_nucleo.py
+@@ -31,6 +31,34 @@ class TestCli(unittest.TestCase):
+     def test_mayusculas(self):
+         self.assertEqual(self.ejecutar("<i>hola</i>", ["--mayusculas"]), "HOLA\n")
+ 
++    def test_max_length_trunca(self):
++        salida = self.ejecutar("<b>Hola</b> mundo", ["--max-length", "5"])
++        self.assertEqual(salida, "Hola\n")
++        self.assertLessEqual(len(salida), 5)
++
++    def test_max_length_no_trunca_si_cabe(self):
++        self.assertEqual(self.ejecutar("hola", ["--max-length", "5"]), "hola\n")
++        self.assertEqual(self.ejecutar("hola", ["--max-length", "100"]), "hola\n")
++
++    def test_max_length_cero(self):
++        self.assertEqual(self.ejecutar("hola", ["--max-length", "0"]), "")
++
++    def test_max_length_uno(self):
++        self.assertEqual(self.ejecutar("hola", ["--max-length", "1"]), "\n")
++
++    def test_max_length_tras_mayusculas(self):
++        # "ß".upper() == "SS": el límite se aplica al texto final.
++        salida = self.ejecutar("ßß", ["--mayusculas", "--max-length", "3"])
++        self.assertEqual(salida, "SS\n")
++
++    def test_max_length_negativo(self):
++        with mock.patch("sys.stderr", io.StringIO()), self.assertRaises(SystemExit):
++            self.ejecutar("hola", ["--max-length", "-1"])
++
++    def test_max_length_no_numerico(self):
++        with mock.patch("sys.stderr", io.StringIO()), self.assertRaises(SystemExit):
++            self.ejecutar("hola", ["--max-length", "abc"])
++
+ 
+ if __name__ == "__main__":
+     unittest.main()
+diff --git a/textos/__pycache__/__init__.cpython-314.pyc b/textos/__pycache__/__init__.cpython-314.pyc
+new file mode 100644
+index 0000000..a0b14e6
+Binary files /dev/null and b/textos/__pycache__/__init__.cpython-314.pyc differ
+diff --git a/textos/__pycache__/cli.cpython-314.pyc b/textos/__pycache__/cli.cpython-314.pyc
+new file mode 100644
+index 0000000..dbe30de
+Binary files /dev/null and b/textos/__pycache__/cli.cpython-314.pyc differ
+diff --git a/textos/__pycache__/nucleo.cpython-314.pyc b/textos/__pycache__/nucleo.cpython-314.pyc
+new file mode 100644
+index 0000000..4fe906a
+Binary files /dev/null and b/textos/__pycache__/nucleo.cpython-314.pyc differ
+diff --git a/textos/cli.py b/textos/cli.py
+index 86a3bb6..d2eec23 100644
+--- a/textos/cli.py
++++ b/textos/cli.py
+@@ -1,4 +1,4 @@
+-"""Uso: python3 -m textos.cli [--mayusculas] < entrada.html"""
++"""Uso: python3 -m textos.cli [--mayusculas] [--max-length N] < entrada.html"""
+ import argparse
+ import sys
+ 
+@@ -8,11 +8,19 @@ from textos.nucleo import normalizar
+ def main(argv=None):
+     parser = argparse.ArgumentParser(description="Limpia texto con HTML")
+     parser.add_argument("--mayusculas", action="store_true", help="Pasa el texto a mayúsculas")
++    parser.add_argument("--max-length", type=int, default=None, metavar="N",
++                        help="Longitud máxima de la salida en caracteres (incluye el salto de línea final)")
+     args = parser.parse_args(argv)
++    if args.max_length is not None and args.max_length < 0:
++        parser.error("--max-length debe ser >= 0")
+     texto = normalizar(sys.stdin.read())
+     if args.mayusculas:
+         texto = texto.upper()
+-    sys.stdout.write(texto + "\n")
++    salida = texto + "\n"
++    if args.max_length is not None and len(salida) > args.max_length:
++        # La salida total (con el salto de línea) no supera N caracteres.
++        salida = texto[:args.max_length - 1] + "\n" if args.max_length > 0 else ""
++    sys.stdout.write(salida)
+ 
+ 
+ if __name__ == "__main__":

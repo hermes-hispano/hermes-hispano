@@ -1,0 +1,7 @@
+hermes: source-update completion failed: source update has no managed Python; run `hermes pm install`; running with the previous dependencies — run `hermes update` to finish it
+⚠ install out of sync (ffmpeg: not installed or outdated; node: not installed or outdated; npm: not installed or outdated; ripgrep: not installed or outdated) — run `hermes pm install`
+He añadido `--max-length N` a `textos/cli.py`. Recorta el texto de salida a N caracteres, y lo hace después de limpiar el HTML y de aplicar `--mayusculas`. Con un valor negativo, argparse sale con un error. Con `0` la salida queda vacía, solo el salto de línea final.
+
+He añadido 5 tests en `tests/test_nucleo.py`. Cubren el recorte, un N mayor que el texto, el cero, la combinación con `--mayusculas` y el valor negativo. `python3 -m unittest` pasa los 10 tests, los 5 nuevos y los 5 que ya existían.
+
+No he hecho commit.

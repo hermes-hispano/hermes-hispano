@@ -1,0 +1,11 @@
+hermes: source-update completion failed: source update has no managed Python; run `hermes pm install`; running with the previous dependencies — run `hermes update` to finish it
+⚠ install out of sync (ffmpeg: not installed or outdated; node: not installed or outdated; npm: not installed or outdated; ripgrep: not installed or outdated) — run `hermes pm install`
+He añadido `--max-length N` a `textos/cli.py`. Los 10 tests pasan con `python3 -m unittest`, los 5 nuevos incluidos.
+
+Decidí que el límite cuenta toda la salida, con el salto de línea final incluido. Así, con `--max-length 6`, `Hola mundo` sale como `Hola ` más el salto de línea, es decir, 6 caracteres. Si el texto ya cabe, no se toca.
+
+- **Con `--mayusculas`:** el límite se aplica después de pasar a mayúsculas.
+- **Con `--max-length 0`:** no se imprime nada.
+- **Con un valor negativo:** el programa termina con un error de argparse.
+
+Los tests nuevos están en `tests/test_nucleo.py` y cubren: truncado, texto que cabe, límite 0, combinación con `--mayusculas` y valor negativo.

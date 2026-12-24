@@ -1,0 +1,16 @@
+hermes: source-update completion failed: source update has no managed Python; run `hermes pm install`; running with the previous dependencies — run `hermes update` to finish it
+⚠ install out of sync (ffmpeg: not installed or outdated; node: not installed or outdated; npm: not installed or outdated; ripgrep: not installed or outdated) — run `hermes pm install`
+He añadido `--max-length N` a `textos/cli.py`, y los 12 tests pasan con `python3 -m unittest` (7 nuevos en `tests/test_nucleo.py`). También lo probé a mano: `echo '<b>Hola</b> mundo' | python3 -m textos.cli --max-length 6` imprime `Hola`.
+
+El límite cuenta la salida completa, incluido el salto de línea final. Con `--max-length 5`, "Hola mundo" sale como `Hola\n`, que son 5 caracteres. Si prefieres que N cuente solo el texto, sin el salto de línea, es un cambio de una línea.
+
+- **Orden con `--mayusculas`:** el recorte se aplica después de pasar a mayúsculas, porque `ß` pasa a `SS` y cambia la longitud.
+- **N igual a 0:** no imprime nada.
+- **N negativo o no numérico:** sale con error de argparse.
+
+Los tests nuevos cubren estos casos:
+- recorte cuando el texto no cabe;
+- texto que sí cabe y no se toca;
+- N igual a 0 y a 1;
+- la combinación con `--mayusculas`;
+- N negativo y N no numérico.

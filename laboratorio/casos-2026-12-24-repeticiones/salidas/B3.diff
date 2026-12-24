@@ -1,0 +1,85 @@
+diff --git a/tests/__pycache__/__init__.cpython-314.pyc b/tests/__pycache__/__init__.cpython-314.pyc
+new file mode 100644
+index 0000000..cf085c1
+Binary files /dev/null and b/tests/__pycache__/__init__.cpython-314.pyc differ
+diff --git a/tests/__pycache__/test_nucleo.cpython-314.pyc b/tests/__pycache__/test_nucleo.cpython-314.pyc
+new file mode 100644
+index 0000000..710915d
+Binary files /dev/null and b/tests/__pycache__/test_nucleo.cpython-314.pyc differ
+diff --git a/tests/test_nucleo.py b/tests/test_nucleo.py
+index 4d9463c..e0cfb22 100644
+--- a/tests/test_nucleo.py
++++ b/tests/test_nucleo.py
+@@ -31,6 +31,26 @@ class TestCli(unittest.TestCase):
+     def test_mayusculas(self):
+         self.assertEqual(self.ejecutar("<i>hola</i>", ["--mayusculas"]), "HOLA\n")
+ 
++    def test_max_length_trunca(self):
++        salida = self.ejecutar("<b>Hola</b> mundo", ["--max-length", "6"])
++        self.assertEqual(salida, "Hola \n")
++        self.assertLessEqual(len(salida), 6)
++
++    def test_max_length_no_trunca_si_cabe(self):
++        self.assertEqual(self.ejecutar("hola", ["--max-length", "5"]), "hola\n")
++        self.assertEqual(self.ejecutar("hola", ["--max-length", "100"]), "hola\n")
++
++    def test_max_length_cero(self):
++        self.assertEqual(self.ejecutar("hola", ["--max-length", "0"]), "")
++
++    def test_max_length_con_mayusculas(self):
++        salida = self.ejecutar("hola mundo", ["--mayusculas", "--max-length", "5"])
++        self.assertEqual(salida, "HOLA\n")
++
++    def test_max_length_negativo(self):
++        with mock.patch("sys.stderr", io.StringIO()), self.assertRaises(SystemExit):
++            self.ejecutar("hola", ["--max-length", "-1"])
++
+ 
+ if __name__ == "__main__":
+     unittest.main()
+diff --git a/textos/__pycache__/__init__.cpython-314.pyc b/textos/__pycache__/__init__.cpython-314.pyc
+new file mode 100644
+index 0000000..1d52d25
+Binary files /dev/null and b/textos/__pycache__/__init__.cpython-314.pyc differ
+diff --git a/textos/__pycache__/cli.cpython-314.pyc b/textos/__pycache__/cli.cpython-314.pyc
+new file mode 100644
+index 0000000..3c4eb4b
+Binary files /dev/null and b/textos/__pycache__/cli.cpython-314.pyc differ
+diff --git a/textos/__pycache__/nucleo.cpython-314.pyc b/textos/__pycache__/nucleo.cpython-314.pyc
+new file mode 100644
+index 0000000..f9d4dae
+Binary files /dev/null and b/textos/__pycache__/nucleo.cpython-314.pyc differ
+diff --git a/textos/cli.py b/textos/cli.py
+index 86a3bb6..808c4c7 100644
+--- a/textos/cli.py
++++ b/textos/cli.py
+@@ -1,4 +1,4 @@
+-"""Uso: python3 -m textos.cli [--mayusculas] < entrada.html"""
++"""Uso: python3 -m textos.cli [--mayusculas] [--max-length N] < entrada.html"""
+ import argparse
+ import sys
+ 
+@@ -8,11 +8,22 @@ from textos.nucleo import normalizar
+ def main(argv=None):
+     parser = argparse.ArgumentParser(description="Limpia texto con HTML")
+     parser.add_argument("--mayusculas", action="store_true", help="Pasa el texto a mayúsculas")
++    parser.add_argument("--max-length", type=int, default=None, metavar="N",
++                        help="Máximo de caracteres de la salida (incluye el salto de línea final)")
+     args = parser.parse_args(argv)
++    if args.max_length is not None and args.max_length < 0:
++        parser.error("--max-length debe ser >= 0")
+     texto = normalizar(sys.stdin.read())
+     if args.mayusculas:
+         texto = texto.upper()
+-    sys.stdout.write(texto + "\n")
++    salida = texto + "\n"
++    if args.max_length is not None:
++        # El límite cuenta toda la salida, salto de línea final incluido.
++        if args.max_length == 0:
++            salida = ""
++        elif len(salida) > args.max_length:
++            salida = texto[: args.max_length - 1] + "\n"
++    sys.stdout.write(salida)
+ 
+ 
+ if __name__ == "__main__":
