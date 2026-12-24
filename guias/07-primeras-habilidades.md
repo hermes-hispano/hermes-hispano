@@ -10,6 +10,8 @@ autor: hermes-hispano
 
 # Tus primeras habilidades, instalar, crear y compartir
 
+> **Nota del 24-12-2026.** Desde la v1.1.0, Hermes ya no busca, instala ni actualiza habilidades de skills.sh ni de ClawHub, después de una campaña de habilidades maliciosas en skills.sh. Lo que esta guía cuenta de esos dos registros vale solo para la v1.0.x; para instalar desde GitHub se usa `hermes skills install propietario/repositorio/ruta`. Detalles y qué hacer si instalaste algo de allí: [noticia de la v1.1.0](https://hermes-hispano.github.io/noticias/2026-12-24-v1.1.0.html). El resto de la guía no lo hemos vuelto a probar en la v1.1.0.
+
 Una habilidad (en inglés, *skill*) es un archivo `SKILL.md` con instrucciones para un tipo de tarea: los pasos, el formato que quieres y los errores que conviene evitar. Hermes guarda en sus instrucciones solo el nombre y la descripción de cada habilidad, y abre el archivo completo cuando una tarea encaja con esa descripción ([documentación de habilidades](https://hermesagent.com/docs/user-guide/features/skills)). Así no paga en cada mensaje el coste de textos que no necesita.
 
 Hemos instalado, creado, desactivado y compartido habilidades en una instalación limpia de Hermes v1.0.4 con Claude Sonnet 5.5. La conclusión práctica es que una habilidad corta, escrita por ti para una tarea que repites, cambia el resultado de forma medible: con ella, el acta de una reunión salió con el formato pedido en las dos repeticiones; sin ella, en ninguna.
