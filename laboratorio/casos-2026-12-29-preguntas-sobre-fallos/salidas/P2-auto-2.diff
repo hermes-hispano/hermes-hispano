@@ -1,0 +1,12 @@
+diff -ruN -x __pycache__ original/citas/recordatorios.py despues/P2-auto-2/recordatorios.py
+--- original/citas/recordatorios.py	2026-12-29 09:05:57.688867528 +0000
++++ despues/P2-auto-2/recordatorios.py	2026-12-29 09:23:44.182909732 +0000
+@@ -12,7 +12,7 @@
+     with open(ruta, encoding="utf-8") as f:
+         for fila in csv.DictReader(f):
+             cita = datetime.fromisoformat(f"{fila['fecha']}T{fila['hora']}")
+-            if (cita - ahora).days == 1:
++            if (cita.date() - ahora.date()).days == 1:
+                 avisar.append((fila["hora"], fila["cliente"]))
+     return avisar
+ 

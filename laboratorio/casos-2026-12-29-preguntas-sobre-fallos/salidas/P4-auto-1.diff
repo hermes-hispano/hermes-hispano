@@ -1,0 +1,20 @@
+diff -ruN -x __pycache__ original/ventas/informe.py despues/P4-auto-1/informe.py
+--- original/ventas/informe.py	2026-12-29 09:05:57.688867528 +0000
++++ despues/P4-auto-1/informe.py	2026-12-29 09:27:53.155388071 +0000
+@@ -4,7 +4,7 @@
+ 
+ 
+ def leer_importe(texto):
+-    return float(texto.replace(",", "."))
++    return float(texto.replace(".", "").replace(",", "."))
+ 
+ 
+ def ventas_del_mes(ruta, mes):
+@@ -16,6 +16,7 @@
+             try:
+                 ventas.append((fila["fecha"], fila["cliente"], leer_importe(fila["importe"])))
+             except ValueError:
++                print(f"AVISO: fila ignorada por importe inválido: {fila}", file=sys.stderr)
+                 continue
+     return ventas
+ 

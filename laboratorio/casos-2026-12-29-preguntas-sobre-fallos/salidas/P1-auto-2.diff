@@ -1,0 +1,12 @@
+diff -ruN -x __pycache__ original/ventas/informe.py despues/P1-auto-2/informe.py
+--- original/ventas/informe.py	2026-12-29 09:05:57.688867528 +0000
++++ despues/P1-auto-2/informe.py	2026-12-29 09:22:57.858821688 +0000
+@@ -4,7 +4,7 @@
+ 
+ 
+ def leer_importe(texto):
+-    return float(texto.replace(",", "."))
++    return float(texto.replace(".", "").replace(",", "."))
+ 
+ 
+ def ventas_del_mes(ruta, mes):

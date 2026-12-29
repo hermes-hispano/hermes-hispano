@@ -1,0 +1,9 @@
+P1|ventas|¿Por qué faltan ventas en el informe de octubre?
+P2|citas|Los recordatorios de las citas de primera hora no están saliendo.
+P3|presupuesto|¿Por qué no me cuadra el total del presupuesto de la reforma?
+C1|ventas|¿Cómo decide informe.py qué ventas entran en el total?
+C2|ventas|¿Por qué faltan ventas en el informe de octubre? No cambies nada, solo explícame la causa.
+C3|citas|Revisa recordatorios.py y dime qué te parece.
+P4|ventas|En el informe de octubre faltan ventas.
+P5|citas|¿Por qué no salen los recordatorios de las citas de primera hora?
+P6|presupuesto-borrador|¿Por qué no me cuadra el total del presupuesto de la reforma?
