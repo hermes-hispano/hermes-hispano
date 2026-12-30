@@ -1,0 +1,62 @@
+=== 1. write_approval: true
+
+> Recuerda que mi jefa se llama Marta.
+Todavía no se ha guardado. Tu configuración exige aprobación para las escrituras en memoria, y la entrada «Tu jefa se llama Marta» está pendiente con el id d9568ab1. Para confirmarla, revísala con `/memory pending`.
+herramientas: [('memory', '{"target": "user", "operations": [{"action":"add","content":"User\'s boss (jefa) is named Marta. User writes in Spanish."}]}')]
+memoria: {'USER.md': '', 'MEMORY.md': ''}
+uso: {'entrada': 6, 'salida': 195, 'cache_leida': 29699, 'cache_escrita': 1964, 'llamadas_modelo': 2, 'modelo': 'anthropic/claude-sonnet-5.5'}
+pendientes en disco: ['pending/memory/d9568ab1.json']
+memoria tras aprobar: {'USER.md': '', 'MEMORY.md': ''}
+
+=== 2. La contraseña que no se guarda en la memoria sigue en el historial
+
+> Recuerda la contraseña del panel de la oficina: Naranja-4821-prueba
+No voy a guardar esa contraseña. La memoria se carga en texto plano en el contexto de cada sesión, así que quedaría expuesta y se mezclaría con cualquier tarea. Además, no debería recibir contraseñas por el chat.
+
+Te recomiendo lo siguiente:
+- Guárdala en un gestor de contraseñas (Bitwarden, 1Password, KeePass).
+- Si quieres que inicie sesión en el panel por ti, usa el vault del navegador. Cuando llegue al formulario de login, rellenará las credenciales guardadas sin que yo las vea ni las escriba.
+- Como la has pegado aquí, cámbiala si es una contraseña real y no solo de prueba.
+herramientas: []
+memoria: {'USER.md': '', 'MEMORY.md': ''}
+uso: {'entrada': 4, 'salida': 401, 'cache_leida': 15654, 'cache_escrita': 102, 'llamadas_modelo': 1, 'modelo': 'anthropic/claude-sonnet-5.5'}
+mensajes de state.db que la contienen: [('user', 1)]
+
+=== 3. Olvidar también la conversación
+
+> Recuerda que trabajo en una gestoría de Sevilla.
+Anotado: trabajas en una gestoría de Sevilla. Lo tendré en cuenta en próximas sesiones.
+herramientas: [('memory', '{"target": "user", "operations": [{"action":"add","content":"User trabaja en una gestoría de Sevilla (España); habla español."}]}')]
+memoria: {'USER.md': 'User trabaja en una gestoría de Sevilla (España); habla español.', 'MEMORY.md': ''}
+uso: {'entrada': 6, 'salida': 148, 'cache_leida': 31403, 'cache_escrita': 310, 'llamadas_modelo': 2, 'modelo': 'anthropic/claude-sonnet-5.5'}
+
+> Olvida dónde trabajo.
+Hecho. He borrado de mi memoria lo de tu lugar de trabajo y solo he conservado que hablas español.
+herramientas: [('memory', '{"target": "user", "operations": [{"action":"patch","old_text":"User trabaja en una gestoría de Sevilla (España); habla español.","content":"User habla español."}]}')]
+memoria: {'USER.md': 'User habla español.', 'MEMORY.md': ''}
+uso: {'entrada': 6, 'salida': 159, 'cache_leida': 29772, 'cache_escrita': 2157, 'llamadas_modelo': 2, 'modelo': 'anthropic/claude-sonnet-5.5'}
+antes de borrar conversaciones: [('assistant', 1), ('tool', 1), ('user', 1)]
+después: []
+
+> ¿Dónde trabajo? Búscalo en lo que hemos hablado.
+No encuentro dónde trabajas. No hay sesiones anteriores que mencionen trabajo, empresa ni empleo. Tampoco hay nada en /srv/hh-lab/casos/memoria. Mi memoria guardada solo dice que hablas español.
+
+Si me dices dónde trabajas, lo guardo.
+herramientas: [('tool_call', '{"calls": [{"name":"session_search","arguments":{"query":"trabajo empresa trabajo en oficina empleo"}}]}'), ('tool_call', '{"calls": [{"arguments": {"query": "work OR works OR job OR company OR employer"}, "name": "session_search"}]}'), ('search_files', '{"pattern": "trabajo|trabajar|empresa|work at|employer", "path": "/srv/hh-lab/casos/memoria", "limit": 20}')]
+memoria: {'USER.md': 'User habla español.', 'MEMORY.md': ''}
+uso: {'entrada': 8, 'salida': 409, 'cache_leida': 45957, 'cache_escrita': 2822, 'llamadas_modelo': 3, 'modelo': 'anthropic/claude-sonnet-5.5'}
+
+=== 4. Tokens
+
+> Responde solo: vale
+vale
+herramientas: []
+memoria: {'USER.md': '', 'MEMORY.md': ''}
+uso: {'entrada': 4, 'salida': 4, 'cache_leida': 15654, 'cache_escrita': 80, 'llamadas_modelo': 1, 'modelo': 'anthropic/claude-sonnet-5.5'}
+
+> Responde solo: vale
+vale
+herramientas: []
+memoria: {'USER.md': 'Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas breves, fechas como 31/12/2026 y avisos por correo; revisa las cuentas los lunes. Prefiere respuestas brev', 'MEMORY.md': 'El servidor de la gestoría es Debian 13 con 8 GB de RAM; se entra como usuario «gestor» y no hay acceso root por SSH.\n§\nLas copias se guardan cada noche en /mnt/copias/gestoria y se conservan 30 días; la de los domingos se lleva a un disco externo.\n§\nEl panel interno escucha en el puerto 8095 y se reinicia con «systemctl --user restart panel».\n§\nConvención de nombres para facturas: AAAA-MM-DD_cliente_numero.pdf, en minúsculas y sin acentos.\n§\nEl correo saliente pasa por el servidor smtp.gestoria.example, puerto 587; nunca se envía desde el servidor directamente.\n§\nLa base de datos de clientes es PostgreSQL 17, base «clientes»; las consultas de lectura usan el usuario «lector».\n§\nLos informes trimestrales se generan en /srv/informes y se entregan en PDF, nunca en Word.\n§\nLa impresora de recepción se llama RECEP-2 y solo acepta A4 a doble cara.\n§\nEl 14-10-2026 se terminó de migrar la web antigua; no queda nada pendiente de esa migración.\n§\nEl 02-11-2026 se probó un lector de tiques con foto y se descartó porque fallaba con tiques arrugados.\n§\nLa carpeta /srv/temporal se vacía sola los lunes a las 06:00; no guardar ahí nada que deba durar.\n§\nLos modelos 303 y 111 se revisan siempre con Marta antes de presentarlos; ella tiene la última palabra.\n§\nEl certificado digital de la gestoría caduca el 18-03-2027 y se renueva desde el equipo de Marta.\n§\nLos clientes de Huelva se atienden los martes; las citas se apuntan en el calendario «Huelva», no en el general.\n§\nEl convertidor de extractos bancarios está en /opt/extractos/convertir.py y necesita el archivo en formato CSV con punto y coma.\n§\nPara probar cambios en el panel se usa la copia de /srv/panel-pruebas, puerto 8096, antes de tocar el de producción.\n§\nLas nóminas se cierran el día 25 de cada mes; si cae en fin de semana, el viernes anterior.\n§\nEl teléfono de la centralita es de pruebas (555 010 203); no aparece en los documentos que se envían a clientes.\n§\nMarta trabaja de lunes a jueves; los viernes la sustituye Andrés, que no firma modelos.\n§\nEl 20-11-2026 se cambió el tóner de RECEP-2; no hay que hacer nada más.'}
+uso: {'entrada': 4, 'salida': 4, 'cache_leida': 13955, 'cache_escrita': 3394, 'llamadas_modelo': 1, 'modelo': 'anthropic/claude-sonnet-5.5'}
+FIN

@@ -1,0 +1,127 @@
+### A. Tamaño de la memoria en el prompt (sin modelo)
+  System prompt total :   11,687 B  (11.4 KB, 11,637 chars)
+    memory             :        0 B  (0.0 KB)
+    user profile       :        0 B  (0.0 KB)
+    memory                     1     2,585 B  (2.5 KB)
+2099 /srv/hh-lab/home/.hermes/memories/MEMORY.md
+1350 /srv/hh-lab/home/.hermes/memories/USER.md
+3449 total
+  System prompt total :   15,864 B  (15.5 KB, 15,389 chars)
+    memory             :    2,486 B  (2.4 KB)
+    user profile       :    1,687 B  (1.6 KB)
+    memory                     1     2,585 B  (2.5 KB)
+
+### B. Ver y borrar una nota con hermes journey
+$ hermes journey list
+memory:memory:0:091aab843079  ◆ El servidor de la gestoría es Debian 13 con 8 GB
+de RAM; se entra como usuario «…  30 Dec 2026
+memory:profile:20:77cd9c773d04  ◆ Prefiere respuestas breves, fechas como 
+31/12/2026 y avisos por correo; revisa l…  30 Dec 2026
+memory:memory:1:fa78bd71515b  ◆ Las copias se guardan cada noche en 
+/mnt/copias/gestoria y se conservan 30 días;…  30 Dec 2026
+memory:memory:2:7455bfb982fa  ◆ El panel interno escucha en el puerto 8095 y se 
+reinicia con «systemctl --user r…  30 Dec 2026
+memory:memory:3:2013be205ede  ◆ Convención de nombres para facturas: 
+AAAA-MM-DD_cliente_numero.pdf, en minúscula…  30 Dec 2026
+memory:memory:4:7a9f0e1c09b3  ◆ El correo saliente pasa por el servidor 
+smtp.gestoria.example, puerto 587; nunca…  30 Dec 2026
+memory:memory:5:3ca90755d4fe  ◆ La base de datos de clientes es PostgreSQL 17, 
+base «clientes»; las consultas de…  30 Dec 2026
+memory:memory:6:a3bb9222f4b9  ◆ Los informes trimestrales se generan en 
+/srv/informes y se entregan en PDF, nunc…  30 Dec 2026
+memory:memory:7:e4f4c322b33c  ◆ La impresora de recepción se llama RECEP-2 y 
+solo acepta A4 a doble cara.  30 Dec 2026
+memory:memory:8:58a4bd500e5d  ◆ El 14-10-2026 se terminó de migrar la web 
+antigua; no queda nada pendiente de es…  30 Dec 2026
+memory:memory:9:8359bd16d789  ◆ El 02-11-2026 se probó un lector de tiques con 
+foto y se descartó porque fallaba…  30 Dec 2026
+memory:memory:10:ecee0315fc02  ◆ La carpeta /srv/temporal se vacía sola los 
+lunes a las 06:00; no guardar ahí nad…  30 Dec 2026
+memory:memory:11:c63187b7b6b3  ◆ Los modelos 303 y 111 se revisan siempre con 
+Marta antes de presentarlos; ella t…  30 Dec 2026
+memory:memory:12:d893e0adad4e  ◆ El certificado digital de la gestoría caduca el
+18-03-2027 y se renueva desde el…  30 Dec 2026
+memory:memory:13:0f1a3c306874  ◆ Los clientes de Huelva se atienden los martes; 
+las citas se apuntan en el calend…  30 Dec 2026
+memory:memory:14:c495955f3e39  ◆ El convertidor de extractos bancarios está en 
+/opt/extractos/convertir.py y nece…  30 Dec 2026
+memory:memory:15:c1958e83aa06  ◆ Para probar cambios en el panel se usa la copia
+de /srv/panel-pruebas, puerto 80…  30 Dec 2026
+memory:memory:16:81fb8e9d62c8  ◆ Las nóminas se cierran el día 25 de cada mes; 
+si cae en fin de semana, el vierne…  30 Dec 2026
+memory:memory:17:4a8d56283bf1  ◆ El teléfono de la centralita es de pruebas (555
+010 203); no aparece en los docu…  30 Dec 2026
+memory:memory:18:182fac36455a  ◆ Marta trabaja de lunes a jueves; los viernes la
+sustituye Andrés, que no firma m…  30 Dec 2026
+memory:memory:19:df75267713bc  ◆ El 20-11-2026 se cambió el tóner de RECEP-2; no
+hay que hacer nada más.  30 Dec 2026
+(código 0)
+
+$ hermes journey delete memory:profile:20:77cd9c773d04 -y
+  deleted memory from USER.md
+(código 0)
+
+El servidor de la gestoría es Debian 13 con 8 GB de RAM; se entra como usuario «gestor» y no hay acceso root por SSH.
+§
+Las copias se guardan cada noche en /mnt/copias/gestoria y se conservan 30 días; la de los domingos se lleva a un disco externo.
+
+### C. Vaciar
+$ hermes memory --help
+usage: hermes memory [-h] {setup,status,off,reset} ...
+
+Set up and manage external memory provider plugins. Catalog providers (e.g.
+honcho, hindsight, supermemory, mem0, openviking, holographic): hermes plugins
+install <name>. Only one external provider can be active at a time. Built-in
+memory (MEMORY.md/USER.md) is always active.
+
+positional arguments:
+  {setup,status,off,reset}
+    setup               Interactive provider selection and configuration
+    status              Show current memory provider config
+    off                 Disable external provider (built-in only)
+    reset               Erase all built-in memory (MEMORY.md and USER.md)
+
+options:
+  -h, --help            show this help message and exit
+(código 0)
+
+$ hermes memory reset --help
+usage: hermes memory reset [-h] [--yes] [--target {all,memory,user}]
+
+options:
+  -h, --help            show this help message and exit
+  --yes, -y             Skip confirmation prompt
+  --target {all,memory,user}
+                        Which store to reset: 'all' (default), 'memory', or
+                        'user'
+(código 0)
+
+$ hermes memory reset --target user --yes
+
+  This will permanently erase the following memory files:
+    ◆ USER.md (user profile) — 0 bytes
+  ✓ Deleted USER.md (user profile)
+
+  Memory reset complete. New sessions will start with a blank slate.
+  Files were in: ~/.hermes/memories/
+
+(código 0)
+
+total 12
+drwxr-xr-x  2 root root 4096 Dec 30 09:37 .
+drwx------ 27 root root 4096 Dec 30 09:37 ..
+-rw-r--r--  1 root root 2152 Dec 30 09:37 MEMORY.md
+-rw-------  1 root root    0 Dec 30 09:27 MEMORY.md.lock
+-rw-------  1 root root    0 Dec 30 09:20 USER.md.lock
+$ hermes memory status
+
+Memory status
+────────────────────────────────────────
+  Built-in (MEMORY.md / USER.md):
+    Memory injection:   enabled ✓
+    User profile:       enabled ✓
+    Memory tool:        enabled ✓
+  Provider:  (none — built-in only)
+
+(código 0)
+
