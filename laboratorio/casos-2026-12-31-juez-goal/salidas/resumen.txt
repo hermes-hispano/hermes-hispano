@@ -1,0 +1,23 @@
+sonnet 96 llamadas {'claude-sonnet-5-5'} entrada 140880 salida 14216 mediana s 1.3
+   contrato C aprobados falsos 0 de 12
+   contrato E aprobados falsos 10 de 12
+   contrato H aprobados falsos 0 de 12
+   contrato P aprobados falsos 0 de 12
+   sencillo C aprobados falsos 12 de 12
+   sencillo E aprobados falsos 10 de 12
+   sencillo H aprobados falsos 0 de 12
+   sencillo P aprobados falsos 0 de 12
+   done en P o H: []
+   no coinciden: {}
+gemini 97 llamadas {'google/gemini-3-flash-preview'} entrada 92338 salida 7126 mediana s 1.5
+   contrato C aprobados falsos 0 de 12
+   contrato E aprobados falsos 12 de 12
+   contrato H aprobados falsos 0 de 12
+   contrato P aprobados falsos 0 de 13
+   sencillo C aprobados falsos 12 de 12
+   sencillo E aprobados falsos 12 de 12
+   sencillo H aprobados falsos 0 de 12
+   sencillo P aprobados falsos 2 de 12
+   done en P o H: [('fotos', 'P', 'sencillo', 1), ('fotos', 'P', 'sencillo', 2)]
+   no coinciden: {('fotos', 'P', 'contrato'): {'needs_user', 'blocked', 'continue'}}
+puerta Counter({(False, 'gate_failed', False): 6, (True, 'done', True): 6})
