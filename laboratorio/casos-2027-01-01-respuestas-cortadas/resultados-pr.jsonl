@@ -1,0 +1,48 @@
+{"id": "prmistral-81-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-81-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-95-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-95-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-129-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": ""}
+{"id": "prmistral-129-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": ""}
+{"id": "prmistral-20-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-20-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-140-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": "AssertionError: This prints if this assert fails 3 (good for debugging!)"}
+{"id": "prmistral-140-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": "AssertionError: This prints if this assert fails 3 (good for debugging!)"}
+{"id": "prmistral-124-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-124-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-148-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-148-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-132-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": "AssertionError"}
+{"id": "prmistral-132-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": "AssertionError"}
+{"id": "prmistral-153-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-153-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-1-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-1-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-127-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": "AssertionError"}
+{"id": "prmistral-127-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": "AssertionError"}
+{"id": "prmistral-75-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prmistral-75-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-81-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-81-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-95-1", "cortada": false, "peticiones": 1, "turno_abierto": false, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-95-2", "cortada": false, "peticiones": 1, "turno_abierto": false, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-129-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": "TypeError: '<' not supported between instances of 'list' and 'float'"}
+{"id": "prllama-129-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": "AssertionError"}
+{"id": "prllama-20-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-20-2", "cortada": false, "peticiones": 1, "turno_abierto": false, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-140-1", "cortada": false, "peticiones": 1, "turno_abierto": false, "fin": "stop", "pasa": false, "error": "AssertionError: This prints if this assert fails 2 (good for debugging!)"}
+{"id": "prllama-140-2", "cortada": false, "peticiones": 1, "turno_abierto": false, "fin": "stop", "pasa": false, "error": "AssertionError: This prints if this assert fails 3 (good for debugging!)"}
+{"id": "prllama-124-1", "cortada": false, "peticiones": 1, "turno_abierto": false, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-124-2", "cortada": false, "peticiones": 1, "turno_abierto": false, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-148-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-148-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-132-1", "cortada": false, "peticiones": 1, "turno_abierto": false, "fin": "stop", "pasa": false, "error": "AssertionError"}
+{"id": "prllama-132-2", "cortada": false, "peticiones": 1, "turno_abierto": false, "fin": "stop", "pasa": false, "error": "AssertionError"}
+{"id": "prllama-153-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-153-2", "cortada": false, "peticiones": 1, "turno_abierto": false, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-1-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-1-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": true, "error": ""}
+{"id": "prllama-127-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": "AssertionError"}
+{"id": "prllama-127-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": "AssertionError"}
+{"id": "prllama-75-1", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": ""}
+{"id": "prllama-75-2", "cortada": true, "peticiones": 2, "turno_abierto": true, "fin": "stop", "pasa": false, "error": ""}

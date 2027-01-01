@@ -1,0 +1,72 @@
+{"id": "amistral-81-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "amistral-81-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 2, "repite_llamada": true, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-95-1", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-95-2", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-129-1", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-129-2", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-20-1", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-20-2", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-140-1", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-140-2", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-124-1", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-124-2", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-148-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 2, "repite_llamada": true, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-148-2", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-132-1", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-132-2", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-153-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 2, "repite_llamada": true, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-153-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "amistral-1-1", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-1-2", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-127-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": false, "error": "AssertionError"}
+{"id": "amistral-127-2", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "amistral-75-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": false, "error": "AssertionError"}
+{"id": "amistral-75-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "allama-81-1", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-81-2", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-95-1", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-95-2", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-129-1", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-129-2", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-20-1", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-20-2", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-140-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 2, "repite_llamada": false, "pasa": false, "error": "AssertionError: This prints if this assert fails 3 (good for debugging!)"}
+{"id": "allama-140-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 2, "repite_llamada": false, "pasa": false, "error": "AssertionError: This prints if this assert fails 3 (good for debugging!)"}
+{"id": "allama-124-1", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-124-2", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-148-1", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-148-2", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-132-1", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-132-2", "primera_fin": "stop", "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-153-1", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-153-2", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-1-1", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-1-2", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-127-1", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-127-2", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-75-1", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "allama-75-2", "primera_fin": null, "primera_herramienta": false, "peticiones": 1, "repite_llamada": false, "pasa": false, "error": "sin archivo"}
+{"id": "aqwen-81-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": false, "error": "TypeError: '>=' not supported between instances of 'list' and 'float'"}
+{"id": "aqwen-81-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-95-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": false, "error": "AssertionError: Fifth test error: False"}
+{"id": "aqwen-95-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": false, "error": "AssertionError: Second test error: True"}
+{"id": "aqwen-129-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-129-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-20-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-20-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-140-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": false, "error": "AssertionError: This prints if this assert fails 2 (good for debugging!)"}
+{"id": "aqwen-140-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-124-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-124-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-148-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-148-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-132-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": false, "error": "AssertionError"}
+{"id": "aqwen-132-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": false, "error": "AssertionError: This prints if this assert fails 1 (good for debugging!)"}
+{"id": "aqwen-153-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-153-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-1-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-1-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-127-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": false, "error": "AssertionError"}
+{"id": "aqwen-127-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": false, "error": "AssertionError"}
+{"id": "aqwen-75-1", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
+{"id": "aqwen-75-2", "primera_fin": "tool_calls", "primera_herramienta": true, "peticiones": 3, "repite_llamada": true, "pasa": true, "error": ""}
